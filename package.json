@@ -10,7 +10,8 @@
     "deploy:built": "wrangler deploy --config dist/server/wrangler.json",
     "preview": "astro preview",
     "astro": "astro",
-    "check:links": "node scripts/check-links.mjs"
+    "check:links": "node scripts/check-links.mjs",
+    "check:season": "node scripts/check-season-calendar.ts"
   },
   "dependencies": {
     "@fontsource/anton": "^5.2.7",

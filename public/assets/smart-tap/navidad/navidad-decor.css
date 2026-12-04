@@ -1,0 +1,59 @@
+/* Navidad · yourbizupgraded.com (kit aprobado: /workspace/temporadas/navidad-2026/).
+   Solo se carga y solo actúa con [data-season="navidad"] en <html> (calendario NY:
+   30-nov → 6-ene, ver src/lib/season-calendar.ts). Todo es decoración:
+   aria-hidden / pointer-events:none, sin tapar texto ni botones. */
+
+/* Guirnalda de pino bajo el menú */
+[data-season="navidad"] .site-nav{position:relative}
+[data-season="navidad"] .site-nav::after{
+  content:"";position:absolute;pointer-events:none;left:0;right:0;bottom:-30px;height:44px;z-index:5;
+  background:url(/assets/smart-tap/navidad/guirnalda-pino.webp) repeat-x center/550px 44px;
+}
+
+/* Sección Smart Tap: nieve sutil + halo dorado sobre la cuadrícula azul de siempre */
+[data-season="navidad"] .st-home{
+  background:
+    url(/assets/smart-tap/navidad/patron-nieve-claro.webp) 0 0/240px 240px,
+    radial-gradient(1100px 520px at 92% 0%, rgba(242,204,128,.28), transparent 60%),
+    linear-gradient(rgba(0,82,204,.08) 1px,transparent 1px) 0 0/32px 32px,
+    linear-gradient(90deg,rgba(0,82,204,.08) 1px,transparent 1px) 0 0/32px 32px,
+    #eaf1fc;
+}
+/* Adornos colgantes (esfera roja, estrella, esfera dorada) arriba a la derecha, sin tocar el texto */
+[data-season="navidad"] .st-home::before{
+  content:"";position:absolute;pointer-events:none;top:10px;right:max(24px,calc(50% - 560px));width:150px;height:46px;z-index:2;
+  background:
+    url(/assets/smart-tap/navidad/esfera-roja.svg) left top/32px 40px no-repeat,
+    url(/assets/smart-tap/navidad/estrella-dorada.svg) center top/35px 35px no-repeat,
+    url(/assets/smart-tap/navidad/esfera-dorada.svg) right top/32px 40px no-repeat;
+}
+/* Moño rojo sobre el marco del teléfono (solo escritorio) */
+[data-season="navidad"] .st-phone::before{
+  content:"";position:absolute;pointer-events:none;width:80px;height:50px;top:-34px;left:24px;z-index:4;
+  background:url(/assets/smart-tap/navidad/mono-rojo.svg) center/contain no-repeat;
+}
+
+/* Nieve que cae (JS) */
+.xmas-snow-layer{position:fixed;inset:0;pointer-events:none;z-index:45;overflow:hidden;contain:strict}
+.xmas-snow-flake{
+  position:absolute;top:-10%;width:var(--flake-size,8px);height:var(--flake-size,8px);border-radius:50%;
+  background:#fff;box-shadow:0 0 0 1px rgba(0,82,204,.22),0 0 5px rgba(0,82,204,.35);opacity:0;
+  animation:xmas-drift var(--dur,12s) linear var(--delay,0s) infinite;will-change:transform,opacity;
+}
+@keyframes xmas-drift{
+  0%{transform:translate3d(0,-6vh,0) rotate(0);opacity:0}
+  10%{opacity:var(--op,.8)}
+  85%{opacity:var(--op,.8)}
+  100%{transform:translate3d(var(--drift,40px),108vh,0) rotate(var(--rot1,90deg));opacity:0}
+}
+
+@media(max-width:850px){
+  [data-season="navidad"] .st-phone::before{display:none}
+}
+@media(max-width:700px){
+  [data-season="navidad"] .site-nav::after{height:32px;bottom:-22px;background-size:400px 32px}
+  [data-season="navidad"] .st-home::before{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+  .xmas-snow-layer{display:none!important}
+}

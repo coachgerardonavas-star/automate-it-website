@@ -276,10 +276,12 @@ const websiteSchema = {
     {
       season && (
         <script is:inline>
-          // Setea [data-season="otono"] en <html> ANTES del primer paint, para
-          // que la cinta y los adornos de Otoño no parpadeen. Duplica a mano
-          // (sin imports) la lógica pura de src/lib/season-calendar.ts — ver
-          // el comentario de ese archivo. Mantener ambos sincronizados.
+          // Setea [data-season] ("otono" o "navidad") en <html> ANTES del primer
+          // paint, para que la cinta y los adornos de temporada no parpadeen.
+          // Duplica a mano (sin imports) la lógica pura de
+          // src/lib/season-calendar.ts — ver el comentario de ese archivo y
+          // scripts/check-season-calendar.ts, que ejecuta ESTE script contra las
+          // mismas fechas. Mantener ambos sincronizados.
           (function () {
             function fallRangeForYear(year) {
               if (year === 2026) return { start: "2026-11-02", end: "2026-11-24" };
@@ -301,9 +303,13 @@ const websiteSchema = {
             }
 
             var date = localDateString(new Date());
-            var range = fallRangeForYear(Number(date.slice(0, 4)));
-            var active = date >= range.start && date <= range.end;
-            if (active) document.documentElement.setAttribute("data-season", "otono");
+            var year = Number(date.slice(0, 4));
+            var fall = fallRangeForYear(year);
+            var season = null;
+            if (date >= fall.start && date <= fall.end) season = "otono";
+            // Navidad: 30-nov → 6-ene del año siguiente (una fecha de enero pertenece a la Navidad que empezó el año anterior).
+            else if (date >= year + "-11-30" || date <= year + "-01-06") season = "navidad";
+            if (season) document.documentElement.setAttribute("data-season", season);
           })();
         </script>
       )

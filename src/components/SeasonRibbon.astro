@@ -1,5 +1,9 @@
 ---
 /**
+ * Cintas de temporada de la home ES: Otoño y Navidad (calendario NY en
+ * src/lib/season-calendar.ts). Cada una solo se pinta con su
+ * [data-season] en <html>; sin atributo ninguna se ve.
+ *
  * Cinta de Otoño, aprobada por el CEO. Copy palabra por palabra de
  * /workspace/website-automateit/smarttap-seccion/ribbon.html — no editar el
  * texto visible.
@@ -26,6 +30,19 @@
     height="20"
   /><b>Feliz otoño</b><span class="long">Temporada de volver: que tus clientes regresen una y otra vez.</span><span
     class="short">Feliz otoño de parte de Automate IT</span
+  >
+</div>
+
+<div class="xmas-ribbon" role="note" data-season-ribbon-navidad>
+  <img
+    class="star"
+    src="/assets/smart-tap/navidad/estrella-dorada.svg"
+    alt=""
+    aria-hidden="true"
+    width="20"
+    height="20"
+  /><b>Felices fiestas</b><span class="long">Que esta temporada tu negocio se llene de clientes que vuelven.</span><span
+    class="short">Felices fiestas de parte de Automate IT</span
   >
 </div>
 
@@ -86,6 +103,63 @@
       display: inline;
     }
   }
+  /* ---- Navidad (kit aprobado, tokens en /assets/smart-tap/navidad/) ---- */
+  .xmas-ribbon {
+    display: none;
+  }
+  [data-season="navidad"] .xmas-ribbon {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    background: #123326;
+    color: #fff;
+    font: 600 15px/1.3 "Open Sans", sans-serif;
+    padding: 11px 24px;
+    letter-spacing: 0.01em;
+    z-index: 60;
+  }
+  .xmas-ribbon b {
+    font-family: "Manifold CF", Montserrat, system-ui, sans-serif;
+    font-weight: 800;
+    color: #f2cc80;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    font-size: 13px;
+  }
+  .xmas-ribbon .star {
+    width: 20px;
+    height: 20px;
+    flex: none;
+  }
+  .xmas-ribbon .short {
+    display: none;
+  }
+  .xmas-ribbon::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -2px;
+    height: 3px;
+    background: linear-gradient(90deg, #a4152c, #d9a85a 50%, #a4152c);
+  }
+  @media (max-width: 760px) {
+    [data-season="navidad"] .xmas-ribbon {
+      font-size: 13px;
+      padding: 9px 20px;
+      gap: 8px;
+      text-align: center;
+    }
+    .xmas-ribbon b,
+    .xmas-ribbon .long {
+      display: none;
+    }
+    .xmas-ribbon .short {
+      display: inline;
+    }
+  }
   @media (prefers-reduced-motion: reduce) {
     [data-season] * {
       animation: none !important;
@@ -95,9 +169,16 @@
 </style>
 
 <script is:inline>
-if(document.documentElement.dataset.season === "otono") {
-  const css=document.createElement("link"); css.rel="stylesheet"; css.href="/assets/smart-tap/fall/otono-decor.css"; document.head.appendChild(css);
-  const js=document.createElement("script"); js.src="/assets/smart-tap/fall/otono-decor.js"; js.dataset.assetBase="/assets/smart-tap/fall/"; js.defer=true;
-  window.addEventListener("DOMContentLoaded",()=>document.body.appendChild(js),{once:true});
-}
+(function () {
+  var season = document.documentElement.dataset.season;
+  if (season === "otono") {
+    var css = document.createElement("link"); css.rel = "stylesheet"; css.href = "/assets/smart-tap/fall/otono-decor.css"; document.head.appendChild(css);
+    var js = document.createElement("script"); js.src = "/assets/smart-tap/fall/otono-decor.js"; js.dataset.assetBase = "/assets/smart-tap/fall/"; js.defer = true;
+    window.addEventListener("DOMContentLoaded", function () { document.body.appendChild(js); }, { once: true });
+  } else if (season === "navidad") {
+    var ncss = document.createElement("link"); ncss.rel = "stylesheet"; ncss.href = "/assets/smart-tap/navidad/navidad-decor.css"; document.head.appendChild(ncss);
+    var njs = document.createElement("script"); njs.src = "/assets/smart-tap/navidad/navidad-decor.js"; njs.defer = true;
+    window.addEventListener("DOMContentLoaded", function () { document.body.appendChild(njs); }, { once: true });
+  }
+})();
 </script>
