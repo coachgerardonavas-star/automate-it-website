@@ -4,29 +4,102 @@ import Nav from "../components/Nav.astro";
 import Footer from "../components/Footer.astro";
 import DiagnosticoForm from "../components/DiagnosticoForm.astro";
 const lang = "es" as const;
+
+const title = "Diagnóstico gratis para tu negocio en Orlando | Automate IT";
+const description =
+  "Diagnóstico gratis para tu negocio en Orlando y Kissimmee. En español. Te decimos dónde se pierden clientes. Te escribimos por WhatsApp en 24 horas.";
+
+const faqs = [
+  {
+    q: "¿El diagnóstico es de verdad gratis?",
+    a: "Sí. No tiene costo. Sirve para entender tu operación y decirte qué convendría mirar primero.",
+  },
+  {
+    q: "¿Qué recibo?",
+    a: "Un mapa de dónde se traba el trabajo o se pueden perder clientes o información, una recomendación de primer paso y una llamada con Gerardo en un plazo de 2 días.",
+  },
+  {
+    q: "¿En cuánto tiempo me responden?",
+    a: "Te escribimos por WhatsApp en menos de 24 horas.",
+  },
+  {
+    q: "¿Atienden en español en Kissimmee, Meadow Woods y Hunter's Creek?",
+    a: "Sí, y también en Orlando. El horario es todos los días, de 9:00 a. m. a 6:00 p. m., hora de Nueva York. No publicamos una dirección de calle.",
+  },
+  {
+    q: "¿Tengo que contratar un plan después?",
+    a: "No. Sales con claridad de qué mirar primero, lo hagas con nosotros o no.",
+  },
+  {
+    q: "¿Tengo que saber de tecnología o de IA?",
+    a: "No. Hablamos de tu negocio en lenguaje claro. La tecnología, si hace falta, viene después y solo como medio.",
+  },
+];
 ---
 
-<BaseLayout
-  lang={lang}
-  title="Diagnóstico gratuito de tu operación · Automate IT"
-  description="Cuéntanos cómo funciona hoy tu negocio. Revisamos dónde se traba el trabajo, qué impacto tiene y qué cambio vale la pena evaluar primero."
->
-  <Nav lang={lang} />
+<BaseLayout lang={lang} title={title} description={description}>
+  <Nav lang={lang} omitLabels={["Agentes"]} />
   <main class="min-h-[60vh] pt-10 pb-24">
     <div class="max-w-2xl mx-auto px-5 lg:px-8">
       <a href="/" class="inline-block text-sm text-[var(--color-text-muted)] hover:text-[var(--color-navy)] transition-colors mb-8">← Volver a la home</a>
       <header class="mb-8">
-        <h1 class="font-heading text-3xl sm:text-5xl leading-tight mb-4">Diagnóstico gratuito de tu operación</h1>
-        <p class="text-base sm:text-lg text-[var(--color-text-secondary)] leading-relaxed">Cuéntanos cómo funciona hoy tu negocio y qué se complica cuando aumenta el trabajo. Revisamos el proceso, buscamos la causa y vemos qué cambio tendría más impacto.</p>
+        <h1 class="font-heading text-3xl sm:text-5xl leading-tight mb-4">Diagnóstico gratuito para tu negocio en Orlando y Kissimmee</h1>
+        <p class="text-base sm:text-lg text-[var(--color-text-secondary)] leading-relaxed">Cuéntanos cómo trabaja hoy tu negocio y qué se complica cuando aumenta el trabajo. Revisamos el proceso, buscamos la causa y te decimos dónde se pierden clientes o información, y qué cambio convendría mirar primero para vender más y mejor. El diagnóstico es gratis y en español. Atendemos a dueños en Orlando, Kissimmee, Meadow Woods y Hunter's Creek, y también a distancia.</p>
       </header>
-      <div class="mb-5 flex flex-col sm:flex-row gap-4 text-sm text-[var(--color-text-muted)]">
-        <span>— Sin costo.</span>
-        <span>— Primero entendemos el problema; después evaluamos qué vale la pena cambiar.</span>
-      </div>
-      <p class="mb-4 text-sm sm:text-base text-[var(--color-text-secondary)] leading-relaxed">Tus respuestas son el punto de partida para preparar tu diagnóstico. Te contactaremos por WhatsApp en menos de 24 horas y recibirás el resultado en una llamada con Gerardo en un plazo de 2 días.</p>
+      <ul class="mb-6 space-y-3 text-base text-[var(--color-text-primary)] leading-relaxed">
+        <li class="flex gap-3"><span class="text-[var(--color-blue)] font-semibold" aria-hidden="true">—</span><span>Sin costo.</span></li>
+        <li class="flex gap-3"><span class="text-[var(--color-blue)] font-semibold" aria-hidden="true">—</span><span>Primero entendemos el problema; después evaluamos qué vale la pena cambiar.</span></li>
+        <li class="flex gap-3"><span class="text-[var(--color-blue)] font-semibold" aria-hidden="true">—</span><span>Te contactamos por WhatsApp en menos de 24 horas y recibes el resultado en una llamada con Gerardo en un plazo de 2 días.</span></li>
+      </ul>
       <p class="mb-8 text-sm sm:text-base text-[var(--color-text-secondary)] leading-relaxed">Si primero quieres entender cómo detectar cuellos de botella, elegir un CRM, mejorar WhatsApp Business o decidir qué proceso conviene cambiar, revisa nuestra <a href="/guia-operacion/" class="text-[var(--color-blue)] font-semibold hover:underline">guía para mejorar procesos y operaciones</a>.</p>
       <DiagnosticoForm lang={lang} />
+
+      <section class="mt-16">
+        <h2 class="font-heading text-2xl sm:text-3xl leading-tight mb-4">Qué recibes</h2>
+        <ul class="space-y-3 text-base text-[var(--color-text-secondary)] leading-relaxed list-disc pl-5">
+          <li>Un mapa claro de dónde se traba el trabajo y dónde se pueden estar perdiendo clientes o información.</li>
+          <li>Una recomendación de qué mirar primero, lo hagas con nosotros o no. El diagnóstico puede concluir que no hace falta automatizar, o que conviene un cambio simple.</li>
+          <li>Una llamada con Gerardo en un plazo de 2 días para recorrerlo juntos.</li>
+        </ul>
+      </section>
+
+      <section class="mt-14">
+        <h2 class="font-heading text-2xl sm:text-3xl leading-tight mb-4">Cómo funciona</h2>
+        <ol class="space-y-3 text-base text-[var(--color-text-secondary)] leading-relaxed list-decimal pl-5">
+          <li>Completas el formulario (unos minutos).</li>
+          <li>Te escribimos por WhatsApp en menos de 24 horas.</li>
+          <li>En un plazo de 2 días, recorres el resultado en una llamada con Gerardo.</li>
+        </ol>
+      </section>
+
+      <section class="mt-14">
+        <h2 class="font-heading text-2xl sm:text-3xl leading-tight mb-4">Para quién es / para quién no</h2>
+        <h3 class="font-semibold text-lg mb-2">Es para ti si</h3>
+        <p class="text-base text-[var(--color-text-secondary)] leading-relaxed mb-6">Eres dueño o responsable de la operación, el trabajo se complica cuando tú no estás encima y quieres vender más y mejor con más claridad, no con más herramientas por tenerlas.</p>
+        <h3 class="font-semibold text-lg mb-2">Tal vez no encaje si</h3>
+        <p class="text-base text-[var(--color-text-secondary)] leading-relaxed">Buscas una solución instantánea sin revisar el proceso, quieres cambiar todo el sistema de una vez o no hay nadie responsable de decidir.</p>
+      </section>
+
+      <section class="mt-14">
+        <h2 class="font-heading text-2xl sm:text-3xl leading-tight mb-4">Preguntas frecuentes</h2>
+        <div class="divide-y divide-[var(--color-border)] border-y border-[var(--color-border)]">
+          {faqs.map((item) => (
+            <details class="group py-4">
+              <summary class="cursor-pointer font-semibold text-base leading-snug list-none flex justify-between gap-4">
+                {item.q}
+                <span class="text-[var(--color-blue)]" aria-hidden="true">+</span>
+              </summary>
+              <p class="mt-3 text-base text-[var(--color-text-secondary)] leading-relaxed">{item.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
     </div>
   </main>
-  <Footer lang={lang} />
+  <Footer
+    lang={lang}
+    description="Automate IT ayuda a dueños de negocio a vender más y mejor: revisamos tu operación, encontramos dónde se pierden clientes o información y construimos la mejora."
+    location="Orlando, Florida. Atendemos en español en Orlando, Kissimmee, Meadow Woods y Hunter's Creek, y también a distancia. Horario: todos los días, de 9:00 a. m. a 6:00 p. m., hora de Nueva York."
+    omitProductLabels={["Agentes"]}
+  />
 </BaseLayout>

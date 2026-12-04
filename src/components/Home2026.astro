@@ -10,17 +10,20 @@ const diagnostic = lang === "en" ? "/en/diagnostic/" : "/diagnostico/";
 const pageCopy = lang === "en"
   ? {
       heroTitle: "Automate the processes that make your business depend on you",
+      heroLead: t.hero.body,
       problemTitle: "How can your business run without you having to stay on top of everything?",
       processTitle: "How can you organize your business better?",
       brandEyebrow: "THE RESULT",
       brandStatement: "We build systems so you take control of your business.",
     }
   : {
-      heroTitle: "Automatiza los procesos que hacen que tu negocio dependa de ti",
-      problemTitle: "¿Cómo hacer que tu negocio funcione sin que estés pendiente de todo?",
+      heroTitle: "Automatización para negocios hispanos en Orlando y Kissimmee",
+      heroLead:
+        "Somos Automate IT. Ayudamos a dueños de negocio que hablan español en Orlando, Kissimmee, Meadow Woods y Hunter's Creek a vender más y mejor. Entramos en tu operación, encontramos dónde se pierden clientes o información y construimos la mejora. El diagnóstico es gratis y en español.",
+      problemTitle: "Cuando el trabajo se acumula, ¿dónde se te escapan los clientes o la información?",
       processTitle: "¿Cómo organizar mejor tu negocio?",
       brandEyebrow: "EL RESULTADO",
-      brandStatement: "Creamos sistemas para que tomes el control de tu negocio.",
+      brandStatement: "Creamos sistemas para que tomes el control y vendas más y mejor.",
     };
 ---
 
@@ -72,17 +75,18 @@ const pageCopy = lang === "en"
 </header>
 
 <main>
-  {lang === "es" && <SmartTapHome />}
   <section class="hero shell">
     <div class="hero-copy">
       <p class="eyebrow">{t.hero.eyebrow}</p>
-      {lang === "es" ? <h2>{pageCopy.heroTitle}</h2> : <h1>{pageCopy.heroTitle}</h1>}
-      <p class="lead">{t.hero.body}</p>
+      <h1>{pageCopy.heroTitle}</h1>
+      <p class="lead">{pageCopy.heroLead}</p>
       <div class="hero-actions">
         <a class="button" href={diagnostic}>{t.hero.primary}<span aria-hidden="true">→</span></a>
       </div>
     </div>
   </section>
+
+  {lang === "es" && <SmartTapHome />}
 
   <section class="section shell problem">
     <div class="section-intro"><p class="eyebrow">{t.problem.eyebrow}</p><h2>{pageCopy.problemTitle}</h2><p>{t.problem.body}</p></div>
