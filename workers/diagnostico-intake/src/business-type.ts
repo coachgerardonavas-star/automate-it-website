@@ -15,7 +15,6 @@ export function norm(v?: string): string {
   return (v || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim().toLowerCase();
 }
 
-export function toBusinessTypeOption(v?: string): string {
-  const match = BUSINESS_TYPE_OPTIONS.find((o) => norm(o) === norm(v));
-  return match || "Otro";
+export function matchBusinessType(v?: string): string | undefined {
+  return BUSINESS_TYPE_OPTIONS.find((o) => norm(o) === norm(v));
 }
