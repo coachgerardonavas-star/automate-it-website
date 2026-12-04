@@ -5,11 +5,13 @@ import { switchLangPath } from "../i18n/utils";
 
 interface Props {
   lang?: Lang;
+  omitLabels?: string[];
 }
 
-const { lang = "es" } = Astro.props;
+const { lang = "es", omitLabels = [] } = Astro.props;
 const copy = getCopy(lang);
 const t = copy.nav;
+const links = t.links.filter((link) => !omitLabels.includes(link.label));
 const footerT = copy.footer;
 const ctaHref = "/diagnostico/";
 const homeHref = lang === "en" ? "/en/" : "/";
@@ -48,7 +50,7 @@ const enHref = switchLangPath(currentPath, "en");
 
     <ul class="hidden md:flex items-center gap-7 text-sm">
       {
-        t.links.map((l) => (
+        links.map((l) => (
           <li>
             <a
               href={l.href}
@@ -161,7 +163,7 @@ const enHref = switchLangPath(currentPath, "en");
   >
     <ul class="px-5 py-3">
       {
-        t.links.map((l) => (
+        links.map((l) => (
           <li>
             <a
               href={l.href}

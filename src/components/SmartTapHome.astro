@@ -1,12 +1,8 @@
 ---
 /**
- * Sección "Smart Tap", aprobada por el CEO (ver
- * /workspace/website-automateit/smarttap-seccion/ESPEC_PARA_LINUS.md).
- * El copy es palabra por palabra el de fragmento.html — no editar el texto
- * visible.
- *
- * Va solo en la home en español, entre la franja "EL RESULTADO" + su ticker
- * y `#como-funciona` (ver Home2026.astro).
+ * Sección "Smart Tap" de la home en español. Va después del H1 de Automate IT
+ * (ver Home2026.astro): el producto es una entrada, no la definición de la
+ * empresa. El texto visible salió de la tanda 2 de SEO, aprobada el 4-dic-2026.
  *
  * La capa de Otoño (guirnalda, hojas, ramillete, calabaza/bellota) cuelga
  * de [data-season="otono"] en <html>, seteado por el script inline en
@@ -25,15 +21,13 @@
   <div class="st-inner">
     <div class="st-copy">
       <span class="st-tag">Smart Tap · tus datos</span>
-      <h1 id="smart-tap-titulo">Conoce a <em>cada</em> cliente que <span class="mark">entra por tu puerta.</span></h1>
+      <h2 id="smart-tap-titulo">Smart Tap, el club de recompensas para restaurantes, cafés y panaderías</h2>
       <p class="st-sub">
-        <b>Hoy tus clientes pagan y se van sin dejar rastro.</b> Con Smart Tap, cada visita te dice quién es, cada cuánto
-        viene y cuánto te deja tu club. Con esos datos decides cómo vender más.
+        Hoy muchos clientes pagan en el POS y se van sin dejar rastro. Smart Tap, de Automate IT, es el club de recompensas con NFC para restaurantes, cafés, panaderías y food trucks en Orlando, Kissimmee, Meadow Woods y Hunter's Creek. El cliente toca, se registra con su correo y un código, y tú ves en tu panel quién vuelve y cómo avanza en las recompensas. Con esos datos decides cómo vender más y mejor.
       </p>
       <ul class="st-list">
         <li>Quién viene y cada cuánto vuelve</li>
         <li>Su última visita</li>
-        <li>Quién se te está yendo</li>
         <li>Lo que tu club te trajo</li>
       </ul>
       <div class="st-ctas">
@@ -246,22 +240,14 @@
     border-radius: 6px;
     text-transform: uppercase;
   }
-  .st-home h1 {
+  .st-home h2 {
     font-family: "Fraunces", Georgia, serif;
     font-weight: 800;
-    font-size: 60px;
-    line-height: 1.04;
+    font-size: clamp(28px, 3.2vw, 40px);
+    line-height: 1.15;
     color: var(--st-ink);
     margin: 16px 0 18px;
     letter-spacing: -0.02em;
-  }
-  .st-home h1 em {
-    font-style: italic;
-    font-weight: 600;
-    color: var(--st-blue);
-  }
-  .st-home h1 .mark {
-    background: linear-gradient(transparent 62%, var(--st-yellow) 62%);
   }
   .st-sub {
     font-size: 18px;
@@ -506,8 +492,8 @@
     .st-copy {
       order: 2;
     }
-    .st-home h1 {
-      font-size: 42px;
+    .st-home h2 {
+      font-size: 28px;
     }
     .st-sub {
       font-size: 17px;

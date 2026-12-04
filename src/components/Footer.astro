@@ -4,10 +4,16 @@ import { switchLangPath } from "../i18n/utils";
 
 interface Props {
   lang?: Lang;
+  description?: string;
+  location?: string;
+  omitProductLabels?: string[];
 }
 
-const { lang = "es" } = Astro.props;
+const { lang = "es", description, location, omitProductLabels = [] } = Astro.props;
 const t = translations[lang].footer;
+const footerDescription = description ?? t.description;
+const footerLocation = location ?? t.location;
+const productLinks = t.productLinks.filter((link) => !omitProductLabels.includes(link.label));
 const year = new Date().getFullYear();
 const currentPath = Astro.url.pathname;
 const esHref = lang === "es" ? null : switchLangPath(currentPath, "es");
@@ -37,7 +43,7 @@ const copyright = t.copyright.replace("{year}", String(year));
           {t.tagline}
         </p>
         <p class="text-sm text-white/55 leading-relaxed max-w-sm">
-          {t.description}
+          {footerDescription}
         </p>
       </div>
 
@@ -47,7 +53,7 @@ const copyright = t.copyright.replace("{year}", String(year));
         </h3>
         <ul class="space-y-2.5">
           {
-            t.productLinks.map((link) => (
+            productLinks.map((link) => (
               <li>
                 <a
                   href={link.href}
@@ -98,7 +104,7 @@ const copyright = t.copyright.replace("{year}", String(year));
           automateit@<br class="hidden md:inline" />yourbizupgraded.com
         </a>
         <p class="text-xs text-white/45 leading-relaxed">
-          {t.location}
+          {footerLocation}
         </p>
       </div>
     </div>

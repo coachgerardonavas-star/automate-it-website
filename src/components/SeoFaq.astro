@@ -2,22 +2,19 @@
 import type { Lang } from "../i18n/translations";
 
 interface Props { lang: Lang }
+interface FaqItem { q: string; a: string; href?: string; linkLabel?: string }
 const { lang } = Astro.props;
 
-const es = [
-  { q: "¿Qué es un CRM y para qué sirve en un negocio pequeño?", a: "Un CRM reúne contactos, oportunidades y próximos pasos en un solo lugar. Ayuda cuando el seguimiento vive entre WhatsApp, correo, hojas de cálculo y la memoria del equipo.", href: "/guia-operacion/#crm" },
-  { q: "¿Cómo sé qué CRM elegir para mi negocio?", a: "Empieza por tu proceso real de venta: cómo entra un lead, quién responde, qué datos se guardan, cuándo se cotiza y cómo se da seguimiento. La herramienta debe apoyar ese flujo con la menor carga posible.", href: "/guia-operacion/#crm" },
-  { q: "¿Qué es HubSpot y cuándo tiene sentido usarlo?", a: "HubSpot incluye CRM y herramientas de ventas, marketing y servicio. Tiene sentido cuando necesitas ordenar contactos, oportunidades y seguimiento, siempre que encaje con el proceso que ya debes controlar.", href: "/guia-operacion/#crm" },
-  { q: "¿Cómo usar WhatsApp Business para atender mejor a los clientes?", a: "Define qué debe pasar después de cada mensaje: quién responde, dónde se guarda la información, cuándo se crea una tarea y cuándo debe intervenir una persona.", href: "/guia-operacion/#whatsapp" },
-  { q: "¿Qué es WhatsApp Business API?", a: "Permite conectar WhatsApp con otros sistemas y flujos de trabajo. Suele tener sentido cuando el volumen o la coordinación del equipo supera lo que puede manejar la aplicación normal.", href: "/guia-operacion/#whatsapp" },
-  { q: "¿Qué significa workflow automation?", a: "Es automatizar pasos dentro de un flujo de trabajo, como mover datos, crear tareas o enviar avisos. Funciona mejor cuando las reglas del proceso ya están claras.", href: "/guia-operacion/#procesos" },
-  { q: "¿Qué es business process management?", a: "Es entender, ordenar, medir y mejorar cómo se completa un trabajo de principio a fin. Incluye personas, decisiones, herramientas, datos y excepciones.", href: "/guia-operacion/#procesos" },
-  { q: "¿Para qué sirve un business dashboard?", a: "Sirve para ver qué está pendiente, qué lleva demasiado tiempo detenido, dónde se acumula trabajo y qué necesita atención sin buscar datos en varias herramientas.", href: "/guia-operacion/#dashboard" },
-  { q: "¿Qué debe tener una landing page para generar leads?", a: "Una promesa clara, una acción principal, señales de confianza y un formulario fácil. También importa el proceso posterior: respuesta, registro y seguimiento del lead.", href: "/guia-operacion/#landing" },
-  { q: "¿Cómo sé si debo automatizar un proceso?", a: "Mide frecuencia, tiempo, errores, retrasos, impacto y riesgo. Después revisa la causa. La mejora puede ser automatizar, quitar un paso, aclarar una responsabilidad, ajustar un formulario o conectar herramientas.", href: "/guia-operacion/#automatizar" },
+const es: FaqItem[] = [
+  { q: "¿Atienden en español en Orlando, Kissimmee, Meadow Woods y Hunter's Creek?", a: "Sí. Trabajamos en español con dueños de negocio en Orlando, Kissimmee, Meadow Woods y Hunter's Creek. También podemos atender a distancia. Nuestro horario es todos los días, de 9:00 a. m. a 6:00 p. m., hora de Nueva York. No publicamos una dirección de calle: somos un negocio que atiende en su zona de servicio." },
+  { q: "¿El diagnóstico tiene costo?", a: "No. El diagnóstico es gratis. Lo usamos para entender cómo trabaja tu operación y decirte qué convendría mirar primero, lo hagas con nosotros o no." },
+  { q: "¿Qué pasa después de pedir el diagnóstico?", a: "Completas un formulario breve. Te escribimos por WhatsApp en menos de 24 horas y te entregamos el resultado en una llamada con Gerardo en un plazo de 2 días." },
+  { q: "¿Qué es Smart Tap?", a: "Smart Tap es un producto de Automate IT: un club de recompensas con NFC para restaurantes, cafés y panaderías. Te ayuda a conocer a los clientes que ya entran, ver quién vuelve y decidir cómo vender más y mejor.", href: "https://smarttap.yourbizupgraded.com/inicio", linkLabel: "La explicación completa está en la página de Smart Tap." },
+  { q: "¿Tengo que cambiar las herramientas que ya uso?", a: "En muchos casos, no. Primero evaluamos tu operación y buscamos aprovechar lo que ya funciona. La tecnología es un medio, no el fin." },
+  { q: "¿Necesito saber de tecnología?", a: "No. Hablamos de tu operación en lenguaje claro y nos encargamos de la parte técnica." },
 ];
 
-const en = [
+const en: FaqItem[] = [
   { q: "What is a CRM and what does it do for a small business?", a: "A CRM keeps contacts, opportunities, and next steps in one place. It helps when follow-up is spread across WhatsApp, email, spreadsheets, and the team's memory.", href: "/en/operations-guide/#crm" },
   { q: "How do I choose the right CRM for my business?", a: "Start with your real sales process: how a lead enters, who responds, what data gets saved, when you quote, and how follow-up works. The tool should support that flow with as little extra work as possible.", href: "/en/operations-guide/#crm" },
   { q: "What is HubSpot and when does it make sense to use it?", a: "HubSpot includes CRM, sales, marketing, and service tools. It can fit when you need to organize contacts, opportunities, and follow-up around a process you already understand.", href: "/en/operations-guide/#crm" },
@@ -42,7 +39,7 @@ const schema = {
   mainEntity: items.map((item) => ({
     "@type": "Question",
     name: item.q,
-    acceptedAnswer: { "@type": "Answer", text: item.a },
+    acceptedAnswer: { "@type": "Answer", text: item.linkLabel ? `${item.a} ${item.linkLabel}` : item.a },
   })),
 };
 ---
@@ -58,7 +55,7 @@ const schema = {
         <summary>{item.q}<span>+</span></summary>
         <div class="answer">
           <p>{item.a}</p>
-          <a href={item.href}>{lang === "en" ? "See the full explanation" : "Ver la explicación completa"} →</a>
+          {item.href && <a href={item.href}>{item.linkLabel ?? (lang === "en" ? "See the full explanation" : "Ver la explicación completa")}{item.linkLabel ? "" : " →"}</a>}
         </div>
       </details>
     ))}

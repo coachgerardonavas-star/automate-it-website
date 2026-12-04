@@ -13,9 +13,9 @@ export const translations = {
     // necesita además decir qué se hace y dónde, porque es la etiqueta que más
     // pesa para un buscador. Sin "IA" a propósito: es una capacidad de entrega,
     // no el posicionamiento (Manual Maestro §2).
-    homeTitle: "Automatización de procesos en Orlando | Automate IT",
+    homeTitle: "Automatización para negocios en Orlando | Automate IT",
     homeDescription:
-      "Revisamos cómo fluye el trabajo en tu negocio, encontramos dónde se pierde tiempo o información y construimos la mejora. Diagnóstico sin costo.",
+      "Automatización para dueños hispanos en Orlando, Kissimmee, Meadow Woods y Hunter's Creek. Vende más y mejor. Diagnóstico gratis, en español.",
 
     home2026: {
       nav: { how: "Cómo funciona", plans: "Planes", about: "Quiénes somos", blog: "Blog", diagnostic: "Diagnóstico" },
@@ -97,7 +97,7 @@ export const translations = {
       },
       plans: {
         eyebrow: "FORMAS DE TRABAJAR JUNTOS",
-        title: "Elige cuánto trabajo quieres delegar.",
+        title: "Elige cómo quieres que te acompañemos.",
         items: [
           { name: "Asistente", tag: "Un flujo esencial", body: "Para resolver una tarea repetitiva y liberar tiempo rápidamente.", bullets: ["Un proceso priorizado", "Implementación y pruebas", "Acompañamiento inicial"] },
           { name: "Estratega", tag: "Varios puntos conectados", body: "Para ordenar una parte completa de la operación y conectar sus herramientas.", bullets: ["Mapa operativo", "Flujos coordinados", "Panel de seguimiento"] },
