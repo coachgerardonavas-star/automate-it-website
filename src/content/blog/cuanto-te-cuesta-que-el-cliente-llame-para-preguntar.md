@@ -1,7 +1,7 @@
 ---
 title: "Cuánto te cuesta cada vez que el cliente tiene que llamar para preguntar"
 seoTitle: "Cuánto te cuesta que el cliente llame a preguntar"
-description: "Cada llamada para preguntar cómo va un pedido es una señal de que la información no está fluyendo. Cómo calcular lo que te cuesta y por dónde empezar a cortarlo."
+description: "Cada llamada para preguntar cómo va un pedido muestra que la información no fluye. Cómo calcular lo que te cuesta y por dónde cortarlo."
 pubDate: 2026-05-25
 lang: es
 author: Gerardo · Automate IT
@@ -63,4 +63,4 @@ No contestamos tus llamadas por ti. Lo que hacemos es que haya menos llamadas qu
 
 Si quieres revisar dónde se está escapando la información en tu operación y qué vale la pena automatizar primero, empieza con el diagnóstico.
 
-[Hacer el diagnóstico](/diagnostico)
+[Hacer el diagnóstico](/diagnostico/)

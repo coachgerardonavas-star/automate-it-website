@@ -1,7 +1,7 @@
 ---
 title: "Lo que descubres cuando tu persona clave no está por una semana"
 seoTitle: "Cuando tu persona clave no está: lo que falla y por qué"
-description: "Cuando la persona que coordina tu operación sale por unos días, el negocio te muestra algo importante: qué parte corre sola y qué parte depende de que una persona específica esté presente."
+description: "Cuando quien coordina tu operación sale unos días, el negocio muestra qué corre solo y qué depende de que una persona específica esté."
 pubDate: 2026-10-13
 lang: "es"
 author: "Gerardo · Automate IT"
@@ -71,4 +71,4 @@ Lo que para es candidato a tener un proceso definido. No necesariamente automati
 
 En Automate IT entramos en la operación para entender dónde vive el conocimiento del negocio y qué parte depende de una persona específica para funcionar. A partir de eso, diseñamos la intervención adecuada: puede ser documentar un proceso, organizar cómo fluye la información, conectar herramientas que ya usan, o crear un sistema de seguimiento. Sin propuesta antes de entender el problema.
 
-[Haz tu diagnóstico gratuito en yourbizupgraded.com/diagnostico](/diagnostico)
+[Haz tu diagnóstico gratuito en yourbizupgraded.com/diagnostico](/diagnostico/)

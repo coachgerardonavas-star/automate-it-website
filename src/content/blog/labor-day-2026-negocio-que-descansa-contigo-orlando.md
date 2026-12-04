@@ -1,7 +1,7 @@
 ---
 title: "Labor Day 2026: ¿tu negocio puede descansar el fin de semana largo?"
 seoTitle: "Labor Day 2026: un negocio que descansa contigo"
-description: "Un fin de semana largo muestra qué parte de tu operación depende de que tú estés. Cómo encontrar dónde se pierden el trabajo y la información, y automatizar solo lo que vale la pena para que tu negocio en Orlando siga andando sin ti."
+description: "Un fin de semana largo muestra qué de tu operación depende de ti. Dónde se pierden trabajo e información, y qué automatizar para que siga sin ti."
 pubDate: 2026-08-25
 lang: es
 author: Gerardo · Automate IT
@@ -63,4 +63,4 @@ Este Labor Day, usa los tres días como diagnóstico. Anota cada vez que alguien
 
 Si quieres revisar dónde se pierden el trabajo y la información en tu negocio, y qué vale la pena automatizar para que siga andando sin ti, empieza con el diagnóstico.
 
-[Haz tu diagnóstico](/diagnostico)
+[Haz tu diagnóstico](/diagnostico/)

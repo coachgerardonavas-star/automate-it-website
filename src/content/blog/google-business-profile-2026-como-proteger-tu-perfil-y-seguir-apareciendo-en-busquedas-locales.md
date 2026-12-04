@@ -1,7 +1,7 @@
 ---
 title: "Google Business Profile en 2026: cómo proteger tu perfil y seguir apareciendo en búsquedas locales"
 seoTitle: "Google Business Profile: cómo proteger tu perfil en 2026"
-description: "Google suspendió miles de perfiles en abril de 2026. Los AI Overviews están reduciendo el map pack a dos o tres negocios. Si tienes un servicio local en Florida, aquí tienes lo que cambió y lo que tienes que hacer esta semana."
+description: "Google suspendió miles de perfiles en abril de 2026 y AI Overviews achica el map pack. Si das servicio en Florida, esto cambió y qué hacer esta semana."
 pubDate: 2026-06-15
 lang: es
 author: Gerardo · Automate IT
@@ -92,6 +92,6 @@ No se trata de estar en el top 3 de hace tres años. Se trata de ser el negocio 
 
 Si tienes un negocio de servicios en Florida y quieres saber cómo está posicionado tu sistema de atención al cliente frente a lo que Google está priorizando hoy, el diagnóstico de Automate IT no tiene costo.
 
-[Haz tu diagnóstico aquí](/diagnostico)
+[Haz tu diagnóstico aquí](/diagnostico/)
 
 No necesitas un consultor de SEO para esto. Necesitas saber exactamente qué tiene tu perfil, qué le falta, y qué riesgo corre. Eso es lo que revisamos en el diagnóstico.

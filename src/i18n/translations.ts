@@ -133,7 +133,7 @@ export const translations = {
       // footer del home apuntaba a `/privacidad` y `/terminos`, que en español
       // solo funcionan por redirección 301 y en inglés (`/en/privacidad`) no
       // existen en absoluto — eran dos 404.
-      footer: { line: "Sistemas prácticos para operaciones más claras.", privacy: "Privacidad", privacyHref: "/privacy-policy", terms: "Términos", termsHref: "/terms", rights: "Automate IT LLC. Todos los derechos reservados." },
+      footer: { line: "Sistemas prácticos para operaciones más claras.", privacy: "Privacidad", privacyHref: "/privacy-policy/", terms: "Términos", termsHref: "/terms/", rights: "Automate IT LLC. Todos los derechos reservados." },
     },
 
     nav: {
@@ -143,7 +143,7 @@ export const translations = {
         { label: "Agentes", href: "/#agentes" },
         { label: "Planes", href: "/#planes" },
         { label: "Para quién", href: "/#para-quien" },
-        { label: "Blog", href: "/blog" },
+        { label: "Blog", href: "/blog/" },
       ],
       cta: "Diagnóstico gratuito",
     },
@@ -735,17 +735,17 @@ export const translations = {
         { label: "Para quién", href: "/#para-quien" },
       ],
       empresaLinks: [
-        { label: "Quiénes somos", href: "/quienes-somos" },
-        { label: "Diagnóstico", href: "/diagnostico" },
-        { label: "Blog", href: "/blog" },
+        { label: "Quiénes somos", href: "/quienes-somos/" },
+        { label: "Diagnóstico", href: "/diagnostico/" },
+        { label: "Blog", href: "/blog/" },
         // Páginas por industria. Van en el pie para que existan enlaces
         // internos hacia ellas desde todo el sitio: una página a la que no
         // apunta nada se rastrea tarde y mal. Solo en el pie español: son
         // páginas que solo existen en español.
-        { label: "Para empresas de HVAC", href: "/automatizacion/hvac-orlando" },
-        { label: "Para plomeros", href: "/automatizacion/plomeria-orlando" },
-        { label: "Privacidad", href: "/privacy-policy" },
-        { label: "Términos", href: "/terms" },
+        { label: "Para empresas de HVAC", href: "/automatizacion/hvac-orlando/" },
+        { label: "Para plomeros", href: "/automatizacion/plomeria-orlando/" },
+        { label: "Privacidad", href: "/privacy-policy/" },
+        { label: "Términos", href: "/terms/" },
       ],
       // NAP visible: mismo nombre, ciudad y teléfono que el schema y que el
       // perfil de Google. Si cambia uno, tienen que cambiar los tres.
@@ -912,7 +912,7 @@ export const translations = {
       about: { eyebrow: "PEOPLE BEHIND THE SYSTEM", title: "Technology should support the way you work.", quote: "We work inside your operation, find where time, information, or money is being lost, and leave the improvement running with you.", name: "Gerardo Navas", role: "Founder of Automate IT" },
       faq: { eyebrow: "FREQUENTLY ASKED QUESTIONS", title: "What to know before we start.", items: [{ q: "Do I need to replace the tools I already use?", a: "In many cases, no. We first assess your current operation and look for ways to build on what already works." }, { q: "Where do we begin?", a: "With a short diagnostic. We identify the most costly friction and propose a concrete first scope." }, { q: "How long does implementation take?", a: "It depends on the process and integrations. Before starting, we define scope, stages, and dates so you know what to expect." }, { q: "Do I need technical knowledge?", a: "No. We discuss your operation in plain language and handle the technical work." }] },
       final: { eyebrow: "FIRST STEP", title: "Find the point costing your business the most time.", body: "Tell us how your operation works today. We’ll contact you on WhatsApp in less than 24 hours, and Gerardo will share your diagnostic results on a call within 2 days.", cta: "Start diagnostic" },
-      footer: { line: "Practical systems for clearer operations.", privacy: "Privacy", privacyHref: "/en/privacy-policy", terms: "Terms", termsHref: "/en/terms", rights: "Automate IT LLC. All rights reserved." },
+      footer: { line: "Practical systems for clearer operations.", privacy: "Privacy", privacyHref: "/en/privacy-policy/", terms: "Terms", termsHref: "/en/terms/", rights: "Automate IT LLC. All rights reserved." },
     },
 
     nav: {
@@ -922,7 +922,7 @@ export const translations = {
         { label: "Agents", href: "/en/#agentes" },
         { label: "Plans", href: "/en/#planes" },
         { label: "Who it's for", href: "/en/#para-quien" },
-        { label: "Blog", href: "/en/blog" },
+        { label: "Blog", href: "/en/blog/" },
       ],
       cta: "Free diagnostic",
     },
@@ -1499,11 +1499,11 @@ export const translations = {
         { label: "Who it's for", href: "/en/#para-quien" },
       ],
       empresaLinks: [
-        { label: "About us", href: "/en/about" },
-        { label: "Diagnostic", href: "/en/diagnostic" },
-        { label: "Blog", href: "/en/blog" },
-        { label: "Privacy", href: "/en/privacy-policy" },
-        { label: "Terms", href: "/en/terms" },
+        { label: "About us", href: "/en/about/" },
+        { label: "Diagnostic", href: "/en/diagnostic/" },
+        { label: "Blog", href: "/en/blog/" },
+        { label: "Privacy", href: "/en/privacy-policy/" },
+        { label: "Terms", href: "/en/terms/" },
       ],
       phoneHref: "+14074049495",
       phonePretty: "(407) 404-9495",

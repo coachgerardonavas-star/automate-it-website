@@ -1,7 +1,7 @@
 ---
 title: "El seguimiento que nunca haces: por que el 80% de los prospectos se pierde despues del primer contacto"
 seoTitle: "El 80% de los prospectos se pierde sin seguimiento"
-description: "El 80% de las ventas en negocios de servicios requiere cinco o mas contactos con el prospecto. El 44% de los duenos de negocio se rinde despues del primero. Aqui esta la logica detras del gap y como un sistema automatizado cierra esa brecha sin que tengas que recordarlo tu."
+description: "El 80% de las ventas en servicios pide cinco contactos o más. El 44% de los dueños se rinde al primero. Un sistema cierra el hueco sin que tú lo recuerdes."
 pubDate: 2026-08-03
 lang: "es"
 author: "Gerardo · Automate IT"
@@ -106,7 +106,7 @@ La mayoria de los negocios con los que hablo descubren que ese numero es mas gra
 
 Si quieres hacer ese calculo con datos reales de tu negocio y revisar que sistema de seguimiento tiene sentido para tu operacion, el diagnostico es gratuito.
 
-[Haz tu diagnostico en yourbizupgraded.com/diagnostico](/diagnostico)
+[Haz tu diagnostico en yourbizupgraded.com/diagnostico](/diagnostico/)
 
 ---
 

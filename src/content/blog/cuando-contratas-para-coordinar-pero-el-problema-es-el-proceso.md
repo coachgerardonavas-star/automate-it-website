@@ -1,7 +1,7 @@
 ---
 title: "Cuando contratas a alguien para coordinar pero el problema es el proceso"
 seoTitle: "Contratas a alguien para coordinar y el problema es otro"
-description: "Muchos duenos de negocios de servicios contratan a un coordinador para manejar el volumen. Si la informacion sigue fragmentada entre WhatsApp, correo y Excel, el coordinador trabaja igual de limitado que trabajaba el dueno. Como distinguir cuando necesitas una persona y cuando necesitas un proceso."
+description: "Si contratas un coordinador y los datos siguen en WhatsApp, correo y Excel, queda igual de limitado que tú. Cómo saber si falta una persona o un proceso."
 pubDate: 2026-09-01
 lang: "es"
 author: "Gerardo · Automate IT"
@@ -69,7 +69,7 @@ La respuesta a esa pregunta no siempre apunta a automatizar. A veces apunta a co
 
 Si quieres hacer ese análisis con datos reales de tu operación, el diagnóstico de Automate IT es gratuito.
 
-[Haz tu diagnóstico en yourbizupgraded.com/diagnostico](/diagnostico)
+[Haz tu diagnóstico en yourbizupgraded.com/diagnostico](/diagnostico/)
 
 ---
 
