@@ -1,6 +1,7 @@
 ---
 title: "Qué hacer con la semana entre Navidad y Año Nuevo si eres dueño de un negocio de servicios"
-description: "Para la mayoría de los negocios de servicios en Florida, la semana del 24 al 31 de diciembre es la más tranquila del año. Con un poco de dirección, esos días pueden cambiar cómo entra tu operación a 2027."
+seoTitle: "Qué hacer entre Navidad y Año Nuevo"
+description: "Del 24 al 31 de diciembre es, para la mayoría de negocios de servicios en Florida, la semana más tranquila. Puede cambiar cómo entra tu operación a 2027."
 pubDate: 2026-11-24
 lang: "es"
 author: "Gerardo · Automate IT"
@@ -64,4 +65,4 @@ Ese es el punto de partida de cualquier mejora real.
 
 ---
 
-Si quieres entender cuáles son los puntos de mayor impacto en tu operación antes de que empiece 2027, el [diagnóstico gratuito de Automate IT](/diagnostico) empieza exactamente por ahí: cómo entra el trabajo, cómo fluye y dónde se detiene porque el proceso todavía depende de que el dueño esté disponible.
+Si quieres entender cuáles son los puntos de mayor impacto en tu operación antes de que empiece 2027, el [diagnóstico gratuito de Automate IT](/diagnostico/) empieza exactamente por ahí: cómo entra el trabajo, cómo fluye y dónde se detiene porque el proceso todavía depende de que el dueño esté disponible.

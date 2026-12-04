@@ -1,7 +1,7 @@
 ---
 title: "Cuantas horas a la semana gastas contestando mensajes y llamadas — y cuanto vale ese tiempo"
 seoTitle: "Cuántas horas pierdes contestando y cuánto valen"
-description: "El dueno promedio de un negocio de servicios en Florida gasta entre 10 y 15 horas semanales en comunicacion con clientes. Si cobras $75 la hora por tu servicio, eso son entre $750 y $1,125 de tiempo tuyo que no aparece en ningun reporte de perdidas."
+description: "Un dueño de servicios en Florida gasta 10 a 15 horas semanales con clientes. A $75 la hora, son $750 a $1,125 que no salen en ningún reporte."
 pubDate: 2026-06-29
 lang: es
 author: Gerardo · Automate IT
@@ -90,4 +90,4 @@ El numero que sale de ese ejercicio suele sorprender.
 
 Si quieres saber si tu negocio tiene el perfil para automatizar la comunicacion y cuanto tiempo podrias recuperar, el diagnostico es gratis.
 
-[Agenda tu diagnostico en yourbizupgraded.com/diagnostico](/diagnostico)
+[Agenda tu diagnostico en yourbizupgraded.com/diagnostico](/diagnostico/)

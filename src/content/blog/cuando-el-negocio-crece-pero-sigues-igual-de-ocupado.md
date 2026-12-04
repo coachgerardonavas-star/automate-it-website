@@ -1,6 +1,6 @@
 ---
 title: "Cuando el negocio crece pero tú sigues igual de ocupado"
-description: "Más clientes, más ingresos, mismas horas. El problema no eres tú: los procesos manuales crecen al mismo ritmo que el volumen, y eso tiene un costo que no aparece en ninguna factura."
+description: "Más clientes, más ingresos, las mismas horas. No eres tú: lo manual crece con el volumen y ese costo no aparece en ninguna factura."
 pubDate: 2026-09-22
 lang: "es"
 author: "Gerardo · Automate IT"
@@ -70,4 +70,4 @@ La diferencia no está en trabajar más o menos —está en qué parte del traba
 
 ---
 
-Si terminaste el verano con la sensación de que el negocio funcionó, pero a un costo de horas que no es sostenible, el [diagnóstico gratuito de Automate IT](/diagnostico) es un punto de partida concreto. Revisamos cómo entra el trabajo, cómo se entrega y dónde se pierde tiempo —sin herramientas que vender por adelantado y sin propuesta antes de entender el problema.
+Si terminaste el verano con la sensación de que el negocio funcionó, pero a un costo de horas que no es sostenible, el [diagnóstico gratuito de Automate IT](/diagnostico/) es un punto de partida concreto. Revisamos cómo entra el trabajo, cómo se entrega y dónde se pierde tiempo —sin herramientas que vender por adelantado y sin propuesta antes de entender el problema.

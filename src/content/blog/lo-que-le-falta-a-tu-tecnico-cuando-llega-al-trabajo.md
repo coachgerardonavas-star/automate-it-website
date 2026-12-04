@@ -1,6 +1,6 @@
 ---
 title: "Lo que le falta a tu técnico cuando llega al trabajo"
-description: "Uno de cada cuatro trabajos de home services necesita una segunda visita. La causa más frecuente no es la habilidad del técnico: es la información que no llegó completa desde que el cliente la dio hasta que el trabajo fue asignado."
+description: "Uno de cada cuatro trabajos de home services pide una segunda visita. Casi nunca es el técnico: es información que no llegó completa al asignar el trabajo."
 pubDate: 2026-09-07
 lang: "es"
 author: "Gerardo · Automate IT"
@@ -48,4 +48,4 @@ Si pasa más de una o dos veces por semana, hay un punto en el flujo donde la in
 
 Si quieres revisar dónde se pierde la información en tu operación, el diagnóstico gratuito hace exactamente eso: seguir el trabajo desde que entra hasta que el técnico sale, y encontrar dónde se interrumpe el flujo.
 
-[Descubre dónde se pierde la información en tu negocio →](/diagnostico)
+[Descubre dónde se pierde la información en tu negocio →](/diagnostico/)

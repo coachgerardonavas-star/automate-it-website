@@ -41,4 +41,4 @@ No empezamos instalando nada. Empezamos mirando cómo fluye el trabajo en tu neg
 
 El objetivo es uno: que el negocio deje de depender de ti para funcionar.
 
-Si quieres saber dónde empezarías tú específicamente, llena el [diagnóstico](/diagnostico). Sales con un mapa, no con una cotización.
+Si quieres saber dónde empezarías tú específicamente, llena el [diagnóstico](/diagnostico/). Sales con un mapa, no con una cotización.

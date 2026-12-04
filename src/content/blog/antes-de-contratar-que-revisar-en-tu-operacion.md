@@ -1,7 +1,7 @@
 ---
 title: "Antes de contratar a alguien más: qué revisar primero en tu operación"
 seoTitle: "Antes de contratar: qué revisar en tu operación"
-description: "Contratar parece la salida natural cuando el trabajo no alcanza. A veces lo es. Otras veces la nueva persona hereda el mismo desorden. Cómo saber cuál es tu caso."
+description: "Contratar parece la salida cuando el trabajo no alcanza. A veces lo es. Otras, la nueva persona hereda el mismo desorden. Cómo saber cuál es tu caso."
 pubDate: 2026-08-11
 lang: es
 author: Gerardo · Automate IT
@@ -50,4 +50,4 @@ No se trata de reemplazar personas. Se trata de que las personas que tienes, y l
 
 Si estás pensando en contratar y quieres saber primero qué parte del trabajo es proceso y qué parte es capacidad, empieza con el diagnóstico.
 
-[Haz tu diagnóstico](/diagnostico)
+[Haz tu diagnóstico](/diagnostico/)

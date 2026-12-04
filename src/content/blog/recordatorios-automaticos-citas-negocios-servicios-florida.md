@@ -1,7 +1,7 @@
 ---
 title: "No-shows: cuanto te cuesta cada cita que nadie llega a cumplir"
 seoTitle: "No-shows: cuánto te cuesta cada cita que nadie cumple"
-description: "El 23% de las citas en negocios de servicios termina en no-show. A $200 por slot vacio, un salon de belleza con 25 citas semanales pierde mas de $31,000 al ano. Los recordatorios automaticos reducen esa tasa por debajo del 5%."
+description: "El 23% de las citas en servicios es no-show. A $200, un salón con 25 citas semanales pierde más de $31,000 al año. Los recordatorios la dejan bajo el 5%."
 pubDate: 2026-06-22
 lang: es
 author: Gerardo · Automate IT
@@ -135,7 +135,7 @@ Si ese numero supera el 10%, tienes un sistema de atencion que esta operando por
 
 Si quieres saber exactamente cuanto estas perdiendo en no-shows y que canal funciona mejor para tu tipo de negocio, el diagnostico es gratuito.
 
-[Haz tu diagnostico en yourbizupgraded.com/diagnostico](/diagnostico)
+[Haz tu diagnostico en yourbizupgraded.com/diagnostico](/diagnostico/)
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Los hispanos se adaptan mejor a la I.A"
-description: "Solo el 0.78% de los negocios hispanos reporta uso alto de IA, aunque los latinos la adoptan 30% más rápido. El problema no es miedo: es dónde ponerla primero."
+description: "Solo el 0.78% de los negocios hispanos reporta uso alto de IA; los latinos la adoptan 30% más rápido. No es miedo: es dónde ponerla primero."
 pubDate: 2026-06-22
 lang: es
 author: Equipo Automate IT

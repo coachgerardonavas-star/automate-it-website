@@ -28,6 +28,8 @@ const blogPostingSchema = {
   headline: post.data.title,
   description: post.data.description,
   datePublished: post.data.pubDate.toISOString(),
+  // No hay fecha de revisión distinta: la única fecha del artículo es pubDate.
+  dateModified: post.data.pubDate.toISOString(),
   inLanguage: post.data.lang === "en" ? "en-US" : "es-MX",
   author: {
     "@type": "Person",
@@ -93,7 +95,7 @@ const { Content } = await render(post);
 <article class="py-16 sm:py-24">
   <div class="max-w-3xl mx-auto px-5 lg:px-8">
     <a
-      href={blogBase}
+      href={`${blogBase}/`}
       class="inline-flex items-center gap-2 text-xs sm:text-sm text-[var(--color-text-muted)] hover:text-[var(--color-navy)] transition-colors duration-200 ease-brand mb-10"
     >
       {t.backToBlog}

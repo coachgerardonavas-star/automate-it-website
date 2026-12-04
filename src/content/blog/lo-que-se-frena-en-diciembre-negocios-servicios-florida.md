@@ -1,7 +1,7 @@
 ---
 title: "Lo que se frena en diciembre aunque tu trabajo no pare"
 seoTitle: "Lo que diciembre frena en tu negocio de servicios en Florida"
-description: "Cuando diciembre llega, el trabajo sigue — pero el seguimiento de prospectos, el cobro de facturas y la comunicación con clientes del año se detienen solos. No porque nadie quiera hacerlos, sino porque el sistema que los ejecuta eres tú."
+description: "En diciembre el trabajo sigue, pero seguimiento, cobro y comunicación con clientes se detienen: el sistema que los ejecuta eres tú."
 pubDate: 2026-11-30
 lang: "es"
 author: "Gerardo · Automate IT"
@@ -57,7 +57,7 @@ Cuando esos procesos no dependen de que tú los recuerdes, diciembre pierde su p
 
 Si quieres revisar cuántos prospectos y facturas tienes pendientes ahora mismo y qué tiene sentido implementar antes de que el mes tome su ritmo completo, el diagnóstico es gratuito y toma menos de quince minutos.
 
-[Haz tu diagnóstico en yourbizupgraded.com/diagnostico](/diagnostico)
+[Haz tu diagnóstico en yourbizupgraded.com/diagnostico](/diagnostico/)
 
 ---
 

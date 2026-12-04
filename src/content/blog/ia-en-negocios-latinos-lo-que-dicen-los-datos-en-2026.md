@@ -1,7 +1,7 @@
 ---
 title: "IA en negocios latinos: lo que dicen los datos en 2026 (y lo que aun falta)"
 seoTitle: "IA en negocios latinos: lo que dicen los datos en 2026"
-description: "El 82% de los pequenos negocios ya usa IA. Entre los empresarios latinos, la adopcion se duplico desde 2024. Aqui estan los numeros reales y el punto ciego que la mayoria todavia no ha cubierto."
+description: "El 82% de los pequeños negocios ya usa IA y, entre latinos, la adopción se duplicó desde 2024. Los números reales y el punto ciego que casi nadie cubrió."
 pubDate: 2026-06-08
 lang: es
 author: Equipo Automate IT
@@ -82,4 +82,4 @@ Esos son problemas de sistema. Y tienen solución de sistema.
 
 Si quieres saber exactamente cuánto está costando ese punto ciego en tu negocio, el diagnóstico es gratuito.
 
-[Haz tu diagnóstico en yourbizupgraded.com/diagnostico](/diagnostico)
+[Haz tu diagnóstico en yourbizupgraded.com/diagnostico](/diagnostico/)

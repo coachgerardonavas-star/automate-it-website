@@ -46,14 +46,13 @@ export function switchLangPath(currentPath: string, target: Lang): string {
   const trimmed = currentPath.replace(/\/+$/, "") || "/";
 
   const uiOnly = UI_ONLY_PAIRS[trimmed];
-  if (uiOnly) return uiOnly;
+  if (uiOnly) return uiOnly.endsWith("/") ? uiOnly : `${uiOnly}/`;
 
   const alternates = getAlternates(trimmed);
   if (alternates) {
-    const next = target === "es" ? alternates.es : alternates.en;
-    // La tabla guarda las rutas con barra final para que coincidan con el
-    // canonical. En un href de navegación esa barra sobra salvo en la raíz.
-    return next === "/" || next === "/en/" ? next : next.replace(/\/$/, "");
+    // La tabla ya trae barra final, que es la URL canónica. Quitarla manda
+    // el clic por un 307 hasta que Cloudflare vuelve a poner la barra.
+    return target === "es" ? alternates.es : alternates.en;
   }
 
   // Un artículo sin traducción cae al listado del blog del otro idioma, que sí
@@ -61,7 +60,7 @@ export function switchLangPath(currentPath: string, target: Lang): string {
   const isEnglish = trimmed === "/en" || trimmed.startsWith("/en/");
   const stripped = isEnglish ? trimmed.replace(/^\/en/, "") || "/" : trimmed;
   if (stripped.startsWith("/blog/")) {
-    return target === "es" ? "/blog" : "/en/blog";
+    return target === "es" ? "/blog/" : "/en/blog/";
   }
 
   return target === "es" ? "/" : "/en/";

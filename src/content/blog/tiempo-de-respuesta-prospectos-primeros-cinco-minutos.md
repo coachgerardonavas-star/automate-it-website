@@ -1,7 +1,7 @@
 ---
 title: "Tiempo de respuesta: lo que pasa entre que el prospecto te escribe y alguien le contesta"
 seoTitle: "Tiempo de respuesta: dónde se pierde el prospecto"
-description: "El prospecto que espera, compara. Antes de pensar en contestar más rápido, vale la pena ver por dónde pasa ese mensaje dentro de tu negocio y dónde se queda parado."
+description: "El prospecto que espera, compara. Antes de contestar más rápido, mira por dónde pasa ese mensaje en tu negocio y dónde se para."
 pubDate: 2026-07-21
 lang: "es"
 author: "Gerardo · Automate IT"
@@ -52,4 +52,4 @@ Ese mapa te dice más que cualquier promedio de la industria: te dice dónde se 
 
 Si quieres hacer ese mapa con nosotros y ver qué parte vale la pena automatizar, empieza con el diagnóstico.
 
-[Haz tu diagnóstico](/diagnostico)
+[Haz tu diagnóstico](/diagnostico/)

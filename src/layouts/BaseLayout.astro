@@ -69,8 +69,8 @@ const organizationSchema = {
   description: pageDescription,
   email: "automateit@yourbizupgraded.com",
   telephone: "+1-407-404-9495",
-  // Negocio de área de servicio: se declara la ciudad sede sin dirección de
-  // calle, que es el patrón que Google espera cuando no hay local al público.
+  // Negocio de área de servicio: ciudad y estado, sin calle. La dirección
+  // de casa no se publica.
   address: {
     "@type": "PostalAddress",
     addressLocality: "Orlando",
@@ -78,29 +78,33 @@ const organizationSchema = {
     addressCountry: "US",
   },
   areaServed: [
-    { "@type": "City", name: "Orlando" },
+    { "@type": "City", name: "Orlando", addressRegion: "FL", addressCountry: "US" },
+    { "@type": "City", name: "Kissimmee", addressRegion: "FL", addressCountry: "US" },
+    {
+      "@type": "AdministrativeArea",
+      name: "Osceola County",
+      addressRegion: "FL",
+      addressCountry: "US",
+    },
+    { "@type": "City", name: "Meadow Woods", addressRegion: "FL", addressCountry: "US" },
+    { "@type": "City", name: "Hunter's Creek", addressRegion: "FL", addressCountry: "US" },
     { "@type": "State", name: "Florida" },
     { "@type": "Country", name: "United States" },
   ],
+  availableLanguage: ["es", "en"],
   serviceType: [
     "Business Process Improvement",
     "Systems Integration",
     "Workflow Automation",
     "Operational Dashboards",
   ],
-  // sameAs es el campo por el que un buscador confirma que estos perfiles y
-  // este dominio son la misma entidad. Agregar aquí LinkedIn en cuanto exista.
-  //
-  // El perfil de Google Business se creó el 20-sep-2026 sobre "Automate IT
-  // LLC", que ya venía verificado en el Business Manager — no sobre el
-  // duplicado sin verificar que se creó por error al inicio del flujo. El
-  // nombre público se cambió a "Automate IT" ahí mismo; ese cambio queda
-  // pendiente de revisión de Google (puede tardar y, si no coincide con el
-  // registro legal público, puede rechazarse — si eso pasa, no es este link
-  // el que hay que tocar).
+  // sameAs confirma que estos perfiles y este dominio son la misma entidad.
+  // El de Google es la URL canónica del perfil (g.page), no un enlace corto.
+  // LinkedIn se agrega aquí cuando exista un perfil público de la empresa.
   sameAs: [
     "https://www.instagram.com/automateit.usa/",
-    "https://share.google/pIpFbx0iQxY8MyyaO",
+    "https://x.com/automateit_usa",
+    "https://g.page/r/CU4pMZQqpvJXEBM",
   ],
 };
 
@@ -109,11 +113,7 @@ const websiteSchema = {
   "@type": "WebSite",
   name: "Automate IT",
   url: "https://yourbizupgraded.com",
-  potentialAction: {
-    "@type": "SearchAction",
-    target: "https://yourbizupgraded.com/?s={search_term_string}",
-    "query-input": "required name=search_term_string",
-  },
+  publisher: { "@id": "https://yourbizupgraded.com/#organization" },
 };
 ---
 
