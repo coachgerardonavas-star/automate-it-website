@@ -6,8 +6,10 @@ import { jsonLd } from "../lib/jsonld";
 import WhatsAppButton from "../components/WhatsAppButton.astro";
 import {
   GA_ID,
+  META_PIXEL_ID,
   SEARCH_CONSOLE_VERIFICATION,
   isGAEnabled,
+  isMetaPixelEnabled,
   isSearchConsoleEnabled,
 } from "../config/site";
 
@@ -36,6 +38,7 @@ const pageDescription = description ?? t.siteDescription;
 const ogLocale = lang === "en" ? "en_US" : "es_MX";
 const htmlLang = lang === "en" ? "en" : "es";
 const enableGA = analytics && isGAEnabled();
+const enableMetaPixel = analytics && isMetaPixelEnabled();
 const enableSC = isSearchConsoleEnabled();
 const canonicalUrl = Astro.url.href;
 // Los `hreflang` salen de la tabla de equivalencias reales, no de asumir que
@@ -241,6 +244,24 @@ const websiteSchema = {
       )
     }
 
+    {
+      enableMetaPixel && (
+        <script is:inline define:vars={{ META_PIXEL_ID }}>
+          // Cola oficial de Meta: queda disponible antes de cargar la librería.
+          (function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+          n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+          n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+          t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s);
+          })(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+          try {
+            window.fbq('set', 'autoConfig', false, META_PIXEL_ID);
+            window.fbq('init', META_PIXEL_ID);
+            window.fbq('track', 'PageView');
+          } catch (_) {}
+        </script>
+      )
+    }
+
     <script
       type="application/ld+json"
       is:inline
@@ -291,7 +312,37 @@ const websiteSchema = {
     <title>{pageTitle}</title>
   </head>
   <body class="bg-[var(--color-bg)] text-[var(--color-text-primary)]">
+    <aside id="cookie-notice" class:list={["cookie-notice", chatbot && "cookie-notice--with-chat"]} hidden aria-label={lang === "en" ? "Cookie notice" : "Aviso de cookies"}>
+      <p>{lang === "en" ? "We use Google Analytics cookies and the Meta Pixel to measure visits and improve the site." : "Usamos cookies de Google Analytics y del píxel de Meta para medir visitas y mejorar el sitio."} <a href={lang === "en" ? "/en/privacy-policy/" : "/privacy-policy/"}>{lang === "en" ? "Learn more" : "Más información"}</a></p>
+      <button id="cookie-notice-dismiss" type="button">{lang === "en" ? "Got it" : "Entendido"}</button>
+    </aside>
+    <script is:inline>
+      (function(){
+        var notice=document.getElementById('cookie-notice');
+        if(!notice)return;
+        try { if(localStorage.getItem('ait_cookie_notice_dismissed')==='1')return; } catch (_) {}
+        notice.hidden=false;
+        document.getElementById('cookie-notice-dismiss')?.addEventListener('click',function(){
+          try { localStorage.setItem('ait_cookie_notice_dismissed','1'); } catch (_) {}
+          notice.hidden=true;
+        });
+      })();
+    </script>
     <slot />
     {chatbot && <WhatsAppButton lang={lang} />}
   </body>
 </html>
+
+<style>
+  .cookie-notice { position:fixed; z-index:65; left: max(12px, env(safe-area-inset-left)); right: max(12px, env(safe-area-inset-right)); bottom: calc(16px + env(safe-area-inset-bottom)); display:flex; align-items:center; gap:14px; padding:14px; padding-right:90px; border:1px solid #334155; border-radius:12px; background:#050A18; color:#fff; box-shadow:0 8px 32px #0008; font-size:14px; line-height:1.45; }
+  .cookie-notice--with-chat { bottom: calc(92px + env(safe-area-inset-bottom)); }
+  .cookie-notice[hidden] { display:none; }
+  .cookie-notice p { margin:0; flex:1; }
+  .cookie-notice a { color:#67e8f9; text-decoration:underline; }
+  .cookie-notice button { position:absolute; right:16px; top:50%; transform:translateY(-50%); min-height:44px; padding:10px 14px; border:0; border-radius:8px; background:#67e8f9; color:#050A18; font-weight:700; cursor:pointer; }
+  @media (max-width:560px) {
+    .cookie-notice { left:12px; right:12px; bottom:calc(12px + env(safe-area-inset-bottom)); padding:12px 82px 12px 12px; font-size:13px; }
+    .cookie-notice--with-chat { bottom:calc(82px + env(safe-area-inset-bottom)); }
+    .cookie-notice button { right:10px; padding:10px; }
+  }
+</style>

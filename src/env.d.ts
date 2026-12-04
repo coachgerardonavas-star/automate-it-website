@@ -1,6 +1,8 @@
 /// <reference path="../.astro/types.d.ts" />
 
 interface Window {
+  fbq?: (...args: unknown[]) => void;
+  _fbq?: (...args: unknown[]) => void;
   /**
    * Envío de eventos de conversión a GA4. La define el bloque inline de
    * `src/layouts/BaseLayout.astro`, que solo se emite cuando `isGAEnabled()`

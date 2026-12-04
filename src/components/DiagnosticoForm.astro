@@ -65,7 +65,7 @@ const opts = {
  form?.addEventListener("submit",async(e)=>{e.preventDefault(); if(!form||!error||!success)return; error.classList.add("hidden"); validatePhone(); if(!form.checkValidity()){form.reportValidity();return;}
  const btn=form.querySelector('button[type="submit"]') as HTMLButtonElement|null; if(btn){btn.disabled=true;btn.textContent="…"}
  const fd=new FormData(form); const entry=fd.getAll("entry_channels").map(String); const payload=Object.fromEntries(fd) as Record<string,string>; delete payload.entry_channels;
- try{const res=await fetch(DIAGNOSTICO_WORKER_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({...payload,entry_channels:entry,lang:form.dataset.lang??"es"})}); if(!res.ok)throw new Error(`worker ${res.status}`); window.trackEvent?.("generate_lead",{form_name:"diagnostico",urgency:payload.urgency??"",friction:payload.friction??""}); form.classList.add("hidden");success.classList.remove("hidden");}
+ try{const res=await fetch(DIAGNOSTICO_WORKER_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({...payload,entry_channels:entry,lang:form.dataset.lang??"es"})}); if(!res.ok)throw new Error(`worker ${res.status}`); window.trackEvent?.("generate_lead",{form_name:"diagnostico",urgency:payload.urgency??"",friction:payload.friction??""}); try { window.fbq?.("track", "Lead"); } catch (_) {} form.classList.add("hidden");success.classList.remove("hidden");}
  catch(err){console.error("[lead] diagnostic worker error",err);error.textContent=form.dataset.error??"";error.classList.remove("hidden");if(btn){btn.disabled=false;btn.textContent=form.dataset.submit??""}}
  });
 </script>
