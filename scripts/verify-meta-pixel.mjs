@@ -36,8 +36,10 @@ for (const path of ['dist/client/index.html', 'dist/client/en/index.html']) {
 }
 const es = html.get('dist/client/privacy-policy/index.html');
 const en = html.get('dist/client/en/privacy-policy/index.html');
-for (const phrase of ['diciembre de 2026', 'Cookies y herramientas de medición', 'Cómo limitar o desactivar estas herramientas', 'No mandamos al píxel de Meta el contenido de tus respuestas del formulario']) assert(es.includes(phrase), `ES privacy missing: ${phrase}`);
-for (const phrase of ['December 2026', 'Cookies and measurement tools', 'How to limit or turn these tools off', 'We do not send the Meta Pixel the content of your form answers']) assert(en.includes(phrase), `EN privacy missing: ${phrase}`);
+for (const phrase of ['diciembre de 2026', 'Cookies y herramientas de medición', 'Cómo limitar o desactivar estas herramientas', 'Si escribes tu correo o tu teléfono en el formulario, el píxel de Meta los envía cifrados (hash) para medir y mostrar anuncios.', 'Si no quieres que el píxel de Meta envíe tu correo o tu teléfono cifrados']) assert(es.includes(phrase), `ES privacy missing: ${phrase}`);
+for (const phrase of ['No mandamos al píxel de Meta el contenido de tus respuestas del formulario', 'No les enviamos el contenido de lo que escribes en el formulario', 'No usamos el contenido de tus respuestas del formulario para crear esos anuncios.']) assert(!es.includes(phrase), `ES privacy still has outdated claim: ${phrase}`);
+for (const phrase of ['December 2026', 'Cookies and measurement tools', 'How to limit or turn these tools off', 'If you enter your email or phone number in the form, the Meta Pixel sends them hashed (encrypted) to measure activity and show ads.', 'If you do not want the Meta Pixel to send your email or phone number in hashed form']) assert(en.includes(phrase), `EN privacy missing: ${phrase}`);
+for (const phrase of ['We do not send the Meta Pixel the content of your form answers', 'We do not send them the content of what you write in the form', 'We do not use the content of your form answers to build those ads.']) assert(!en.includes(phrase), `EN privacy still has outdated claim: ${phrase}`);
 console.log('Meta Pixel, privacy copy, and cookie notice checks passed.');
 
 let browser;

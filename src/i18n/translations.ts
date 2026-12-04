@@ -780,21 +780,21 @@ export const translations = {
             heading: "Qué datos recopilamos",
             body: [
               "Recopilamos los datos que tú nos das: nombre, teléfono, correo electrónico, el nombre de tu negocio y lo que nos escribes por el formulario del sitio (por ejemplo, /diagnostico) o por WhatsApp.",
-              "También usamos herramientas automáticas que recogen datos técnicos de tu visita, como las páginas que abres, el tipo de aparato y si enviaste el formulario o tocaste el botón de WhatsApp. Eso se explica en la sección «Cookies y herramientas de medición».",
+              "También usamos herramientas automáticas que recogen datos técnicos de tu visita, como las páginas que abres, el tipo de aparato y si enviaste el formulario o tocaste el botón de WhatsApp. Si escribes tu correo o tu teléfono en el formulario, el píxel de Meta los envía cifrados (hash) para medir y mostrar anuncios. Eso se explica en la sección «Cookies y herramientas de medición».",
             ],
           },
           {
             heading: "Para qué usamos tus datos",
             body: [
               "Usamos tus datos para responderte, coordinar el diagnóstico u otra consulta, enviarte información sobre nuestros servicios y mejorar el sitio.",
-              "Los datos técnicos de la visita nos sirven para entender cómo se usa la web (por ejemplo, si se envió el formulario de /diagnostico o si se tocó el botón de WhatsApp) y, más adelante, para mostrar anuncios a gente que ya mostró interés. No usamos el contenido de tus respuestas del formulario para crear esos anuncios.",
+              "Los datos técnicos de la visita nos sirven para entender cómo se usa la web (por ejemplo, si se envió el formulario de /diagnostico o si se tocó el botón de WhatsApp) y, más adelante, para mostrar anuncios a gente que ya mostró interés. Si escribes tu correo o tu teléfono en el formulario, el píxel de Meta los envía cifrados (hash) para medir y mostrar anuncios.",
             ],
           },
           {
             heading: "No vendemos tus datos",
             body: [
               "No vendemos, alquilamos ni entregamos tu nombre, teléfono ni correo para que otros te vendan algo.",
-              "Para medir el sitio y, más adelante, mostrar anuncios a gente interesada, usamos herramientas de Google y de Meta. Esas empresas pueden recibir datos técnicos de tu visita, según sus propias políticas. No les enviamos el contenido de lo que escribes en el formulario.",
+              "Para medir el sitio y, más adelante, mostrar anuncios a gente interesada, usamos herramientas de Google y de Meta. Esas empresas pueden recibir datos técnicos de tu visita, según sus propias políticas. Si escribes tu correo o tu teléfono en el formulario, el píxel de Meta los envía cifrados (hash) para medir y mostrar anuncios.",
             ],
           },
           {
@@ -802,13 +802,14 @@ export const translations = {
             body: [
               "En este sitio usamos Google Analytics 4, que ya está activo, para saber qué páginas se visitan y cómo se usa la web.",
               "También usamos el píxel de Meta para medir visitas, el envío del formulario de /diagnostico y cuando alguien toca el botón de WhatsApp. Eso nos ayuda a mejorar el sitio y, más adelante, a mostrar anuncios a personas que ya mostraron interés en Automate IT.",
-              "Estas herramientas pueden guardar cookies o datos similares en tu navegador. No mandamos al píxel de Meta el contenido de tus respuestas del formulario (por ejemplo, qué vende tu negocio o por qué pides ayuda).",
+              "Estas herramientas pueden guardar cookies o datos similares en tu navegador. Si escribes tu correo o tu teléfono en el formulario, el píxel de Meta los envía cifrados (hash) para medir y mostrar anuncios.",
             ],
           },
           {
             heading: "Cómo limitar o desactivar estas herramientas",
             body: [
-              "Puedes bloquear o borrar cookies en la configuración de tu navegador. Si las bloqueas, algunas partes del sitio pueden funcionar peor, pero el formulario y WhatsApp siguen disponibles.",
+              "Puedes bloquear o borrar cookies o rastreadores en la configuración de tu navegador. Si las bloqueas, algunas partes del sitio pueden funcionar peor, pero el formulario y WhatsApp siguen disponibles.",
+              "Si no quieres que el píxel de Meta envíe tu correo o tu teléfono cifrados, puedes bloquear cookies o rastreadores, usar la configuración de anuncios de Meta o escribirnos por correo. Los enlaces están más abajo.",
               "Para dejar de ser medido por Google Analytics puedes instalar el complemento de exclusión de Google: https://tools.google.com/dlpage/gaoptout",
               "Para limitar los anuncios de Google: https://adssettings.google.com/",
               "Para limitar los anuncios de Meta: https://www.facebook.com/adpreferences/ad_settings",
@@ -1531,21 +1532,21 @@ export const translations = {
             heading: "What data we collect",
             body: [
               "We collect the information you give us: your name, phone number, email address, business name, and what you send us through the website form (for example, /diagnostico) or WhatsApp.",
-              "We also use automated tools that collect technical data about your visit, such as the pages you open, your device type, and whether you submitted the form or tapped the WhatsApp button. This is explained in “Cookies and measurement tools.”",
+              "We also use automated tools that collect technical data about your visit, such as the pages you open, your device type, and whether you submitted the form or tapped the WhatsApp button. If you enter your email or phone number in the form, the Meta Pixel sends them hashed (encrypted) to measure activity and show ads. This is explained in “Cookies and measurement tools.”",
             ],
           },
           {
             heading: "How we use your data",
             body: [
               "We use your data to reply to you, coordinate a diagnostic or other inquiry, send you information about our services, and improve the site.",
-              "Technical visit data helps us understand how the website is used (for example, whether the /diagnostico form was submitted or the WhatsApp button was tapped) and, later, to show ads to people who have already shown interest. We do not use the content of your form answers to build those ads.",
+              "Technical visit data helps us understand how the website is used (for example, whether the /diagnostico form was submitted or the WhatsApp button was tapped) and, later, to show ads to people who have already shown interest. If you enter your email or phone number in the form, the Meta Pixel sends them hashed (encrypted) to measure activity and show ads.",
             ],
           },
           {
             heading: "We don't sell your data",
             body: [
               "We do not sell, rent, or give others your name, phone number, or email so they can market to you.",
-              "To measure the site and, later, show ads to people who are interested, we use tools from Google and Meta. Those companies may receive technical data about your visit, under their own policies. We do not send them the content of what you write in the form.",
+              "To measure the site and, later, show ads to people who are interested, we use tools from Google and Meta. Those companies may receive technical data about your visit, under their own policies. If you enter your email or phone number in the form, the Meta Pixel sends them hashed (encrypted) to measure activity and show ads.",
             ],
           },
           {
@@ -1553,13 +1554,14 @@ export const translations = {
             body: [
               "We use Google Analytics 4, which is already active on this site, to see which pages are visited and how the website is used.",
               "We also use the Meta Pixel to measure visits, submissions of the /diagnostico form, and taps on the WhatsApp button. This helps us improve the site and, later, show ads to people who have already shown interest in Automate IT.",
-              "These tools may store cookies or similar data in your browser. We do not send the Meta Pixel the content of your form answers (for example, what your business sells or why you are asking for help).",
+              "These tools may store cookies or similar data in your browser. If you enter your email or phone number in the form, the Meta Pixel sends them hashed (encrypted) to measure activity and show ads.",
             ],
           },
           {
             heading: "How to limit or turn these tools off",
             body: [
-              "You can block or delete cookies in your browser settings. If you block them, some parts of the site may work less well, but the form and WhatsApp will still be available.",
+              "You can block or delete cookies or trackers in your browser settings. If you block them, some parts of the site may work less well, but the form and WhatsApp will still be available.",
+              "If you do not want the Meta Pixel to send your email or phone number in hashed form, you can block cookies or trackers, use Meta’s ad settings, or write to us by email. The links are below.",
               "To opt out of Google Analytics measurement, you can install Google’s opt-out add-on: https://tools.google.com/dlpage/gaoptout",
               "To limit Google ads: https://adssettings.google.com/",
               "To limit Meta ads: https://www.facebook.com/adpreferences/ad_settings",
