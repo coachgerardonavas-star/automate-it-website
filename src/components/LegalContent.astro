@@ -39,9 +39,17 @@ const backLabel = lang === "en" ? "← Back to home" : "← Volver al inicio";
             <h2 class="font-heading text-xl sm:text-2xl mb-3 text-white">
               {section.heading}
             </h2>
-            <p class="text-sm sm:text-base text-white/80 leading-relaxed">
-              {section.body}
-            </p>
+            {(Array.isArray(section.body) ? section.body : [section.body]).map((paragraph) => (
+              <p class="text-sm sm:text-base text-white/80 leading-relaxed mb-3 last:mb-0">
+                {paragraph.split(/(https:\/\/[^\s]+|[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,})/g).map((part) =>
+                  part.startsWith("https://") ? (
+                    <a href={part} target="_blank" rel="noopener noreferrer" class="underline">{part}</a>
+                  ) : part.includes("@") ? (
+                    <a href={`mailto:${part}`} class="underline">{part}</a>
+                  ) : part
+                )}
+              </p>
+            ))}
           </section>
         ))
       }

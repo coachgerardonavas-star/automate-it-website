@@ -10,6 +10,7 @@
  */
 
 export const GA_ID = "G-PCJWLQ97K6"; // active — propiedad del CEO (reemplaza a la vieja G-82JWGNDTLG, 23-jul-2026)
+export const META_PIXEL_ID = "1488061776612654"; // active — dataset Automate IT Web
 export const SEARCH_CONSOLE_VERIFICATION =
   "HEhyqCcIvI_0Rvx4GSThqCx9NbfhE7i9Ktu1PjgJQqw"; // active
 
@@ -56,10 +57,14 @@ export const isStripeCheckoutEnabled = (): boolean =>
   STRIPE_CHECKOUT_WORKER_URL !== PLACEHOLDER_STRIPE;
 
 const PLACEHOLDER_GA = "G-XXXXXXXXXX";
+const PLACEHOLDER_META_PIXEL = "0000000000000000";
 const PLACEHOLDER_SC = "REPLACE_WITH_GOOGLE_SEARCH_CONSOLE_TOKEN";
 
 export const isGAEnabled = (): boolean =>
   Boolean(GA_ID) && GA_ID !== PLACEHOLDER_GA;
+
+export const isMetaPixelEnabled = (): boolean =>
+  Boolean(META_PIXEL_ID) && META_PIXEL_ID !== PLACEHOLDER_META_PIXEL;
 
 export const isSearchConsoleEnabled = (): boolean =>
   Boolean(SEARCH_CONSOLE_VERIFICATION) &&
