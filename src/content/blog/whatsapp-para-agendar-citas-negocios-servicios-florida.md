@@ -1,7 +1,7 @@
 ---
 title: "WhatsApp para agendar citas: lo que los numeros dicen sobre negocios de servicios en Florida"
 seoTitle: "WhatsApp para agendar citas: qué dicen los números"
-description: "El 98% de los mensajes de WhatsApp se abren. Los recordatorios automatizados reducen las citas perdidas hasta un 60%. Si tu negocio de servicios todavia agenda por telefono o formulario web, aqui estan los numeros que cambian el calculo."
+description: "El 98% de los mensajes de WhatsApp se abren y los recordatorios bajan las citas perdidas hasta un 60%. Si agendas por teléfono o web, cambia el cálculo."
 pubDate: 2026-06-01
 lang: es
 author: Gerardo · Automate IT
@@ -106,7 +106,7 @@ Si quieres calcular el impacto especifico para tu negocio — cuantas citas perd
 
 Sales con un mapa de lo que tiene sentido implementar. No con una cotizacion genenca.
 
-[Hacer el diagnostico gratuito](/diagnostico)
+[Hacer el diagnostico gratuito](/diagnostico/)
 
 ---
 

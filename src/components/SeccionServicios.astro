@@ -8,7 +8,7 @@ interface Props {
 
 const { lang = "es" } = Astro.props;
 const t = translations[lang].servicios;
-const diagPath = lang === "en" ? "/en/diagnostic" : "/diagnostico";
+const diagPath = lang === "en" ? "/en/diagnostic/" : "/diagnostico/";
 
 // El sitio ya no vende por autoservicio: el modelo es diagnóstico → SOW
 // firmado → 50% al firmar → instalación → suscripción a los 30 días con

@@ -1,6 +1,7 @@
 ---
 title: "Cuando la demanda sube en noviembre: lo que revela sobre cómo opera tu negocio"
-description: "El Q4 no es solo más trabajo. Es el momento en que los procesos que funcionaban a volumen normal dejan de funcionar. Cómo reconocer dónde está la fricción antes de que el pico llegue."
+seoTitle: "Cuando la demanda sube en noviembre"
+description: "El Q4 no es solo más trabajo: los procesos que aguantaban el volumen normal dejan de funcionar. Cómo ver la fricción antes del pico."
 pubDate: 2026-10-19
 lang: "es"
 author: "Gerardo · Automate IT"

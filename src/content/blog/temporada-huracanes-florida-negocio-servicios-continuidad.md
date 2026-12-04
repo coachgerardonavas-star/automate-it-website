@@ -1,7 +1,7 @@
 ---
 title: "Temporada de huracanes: ¿tu negocio sabe operar si tú no puedes estar?"
 seoTitle: "Temporada de huracanes: tu negocio sin ti"
-description: "Un huracán pone a prueba lo mismo que una semana de vacaciones, pero sin aviso: qué parte de tu operación depende de que tú estés. Cómo prepararla antes de que llegue la tormenta."
+description: "Un huracán prueba lo mismo que unas vacaciones, pero sin aviso: qué parte de tu operación depende de ti. Cómo prepararla antes de la tormenta."
 pubDate: 2026-07-13
 lang: es
 author: Gerardo · Automate IT
@@ -52,4 +52,4 @@ La pregunta no es si va a haber interrupciones; las hay todos los años. La preg
 
 Si quieres revisar qué parte de tu operación depende de que tú estés, y qué conviene ordenar antes de la próxima tormenta, empieza con el diagnóstico.
 
-[Haz tu diagnóstico](/diagnostico)
+[Haz tu diagnóstico](/diagnostico/)

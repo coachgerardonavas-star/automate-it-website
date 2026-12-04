@@ -1,7 +1,7 @@
 ---
 title: "Por qué el snowbird se va en abril y tu caja lo siente en mayo: estacionalidad de negocios en Florida"
 seoTitle: "El snowbird se va en abril y tu caja lo siente en mayo"
-description: "Los snowbirds representan un 5% más de población en Florida. Cuando se van entre abril y mayo, muchos negocios hispanos enfrentan el golpe de caja más duro del año."
+description: "Los snowbirds son un 5% más de población en Florida. Al irse entre abril y mayo, muchos negocios hispanos reciben el golpe de caja más duro del año."
 pubDate: 2026-06-01
 lang: es
 author: Gerardo · Automate IT
@@ -85,7 +85,7 @@ Lo más importante que pueden hacer las pequeñas empresas — sean de temporada
 
 El snowbird no tiene la culpa. El ciclo es lo que es. Lo que sí puedes controlar es si llegas a mayo con reserva o con pánico.
 
-[Hacer el diagnóstico gratuito](/diagnostico)
+[Hacer el diagnóstico gratuito](/diagnostico/)
 
 ---
 

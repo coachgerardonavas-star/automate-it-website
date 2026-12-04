@@ -36,4 +36,4 @@ Sabes quién vino hoy. Es más difícil saber quién venía cada mes y lleva tre
 
 Ninguna de estas señales se arregla instalando más herramientas. Se arregla revisando cómo fluye el trabajo, encontrando dónde se pierde tiempo o información, y automatizando solo lo que vale la pena.
 
-Si reconoces tres o más en tu negocio, vale los minutos del [diagnóstico](/diagnostico). Si no, tampoco está mal: al menos ya sabes qué buscar.
+Si reconoces tres o más en tu negocio, vale los minutos del [diagnóstico](/diagnostico/). Si no, tampoco está mal: al menos ya sabes qué buscar.

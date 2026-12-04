@@ -1,7 +1,7 @@
 ---
 title: "Por qué los negocios de servicios cobran tarde y cuánto dinero dejan en el aire cada semana"
 seoTitle: "Por qué los negocios de servicios cobran tarde"
-description: "El 59% de los pequeños negocios en EE.UU. carga facturas con más de 30 días de retraso, según el reporte de QuickBooks 2026. En servicios, el retraso no empieza cuando el cliente no paga. Empieza antes, en los pasos manuales que van del trabajo terminado a la factura enviada."
+description: "El 59% de los pequeños negocios en EE.UU. arrastra facturas de más de 30 días (QuickBooks 2026). En servicios, el atraso nace antes de enviar la factura."
 pubDate: 2026-09-15
 lang: "es"
 author: "Gerardo · Automate IT"
@@ -61,4 +61,4 @@ Cada uno de esos cuellos de botella tiene una solución distinta. Entender cuál
 
 Si quieres hacer ese análisis, nuestro diagnóstico gratuito empieza por mapear cómo fluye el trabajo desde el servicio terminado hasta el pago recibido — dónde hay pasos que dependen de que alguien recuerde, y dónde un sistema puede cerrarlos solo.
 
-[Descubre dónde se te va el tiempo — sin costo →](/diagnostico)
+[Descubre dónde se te va el tiempo — sin costo →](/diagnostico/)

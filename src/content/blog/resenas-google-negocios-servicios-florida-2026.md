@@ -1,7 +1,7 @@
 ---
 title: "Resenas de Google en 2026: por que son tu mejor vendedor y como conseguirlas sin pedirlas manualmente"
 seoTitle: "Reseñas de Google: cómo conseguirlas sin pedirlas a mano"
-description: "Google cambio sus reglas en marzo 2026: ahora pesa la consistencia, no la cantidad acumulada. Para negocios de servicios en Florida, 4 a 8 resenas nuevas por mes son la diferencia entre aparecer en el Map Pack o ser invisible. Aqui tienes el mecanismo."
+description: "Desde marzo de 2026 Google pesa la constancia, no el total. En servicios en Florida, 4 a 8 reseñas nuevas al mes separan el Map Pack de no aparecer."
 pubDate: 2026-06-16
 lang: es
 author: Gerardo · Automate IT
@@ -94,7 +94,7 @@ Cuando quieras dar ese paso — conectar el seguimiento con el calendario de cit
 
 Si quieres ver como funcionaria este flujo en tu tipo de negocio y que canal tiene mas tasa de respuesta para tu industria, el diagnostico es gratuito.
 
-[Hacer el diagnostico gratuito](/diagnostico)
+[Hacer el diagnostico gratuito](/diagnostico/)
 
 ---
 

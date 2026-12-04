@@ -1,6 +1,7 @@
 ---
 title: "Tu negocio en Thanksgiving: lo que puede funcionar sin ti y lo que todavía no"
-description: "El 27 de noviembre llega en 18 días. Para un negocio de servicios, Thanksgiving no es un día libre: es la primera prueba real de qué tan independiente es tu operación."
+seoTitle: "Thanksgiving: qué puede funcionar sin ti"
+description: "El 27 de noviembre, Thanksgiving no es un día libre para un negocio de servicios: es la primera prueba de qué tan independiente es tu operación."
 pubDate: 2026-11-10
 lang: "es"
 author: "Gerardo · Automate IT"
@@ -62,4 +63,4 @@ Esa pregunta tiene respuestas concretas. Empieza con saber exactamente dónde es
 
 ---
 
-Si quieres mapear cuáles son los puntos donde tu negocio todavía te necesita a ti, el diagnóstico es gratuito. [Empieza aquí.](/diagnostico)
+Si quieres mapear cuáles son los puntos donde tu negocio todavía te necesita a ti, el diagnóstico es gratuito. [Empieza aquí.](/diagnostico/)

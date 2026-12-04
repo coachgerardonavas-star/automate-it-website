@@ -1,7 +1,7 @@
 ---
 title: "Florida sube el salario mínimo a $15 en septiembre: lo que cambia para tu negocio de servicios"
 seoTitle: "Salario mínimo de $15 en Florida: qué cambia para ti"
-description: "El 30 de septiembre de 2026, el salario mínimo en Florida sube de $14 a $15 la hora. Cada empleado en esa banda te cuesta entre $2,600 y $2,900 más al año con impuestos incluidos. Aquí están los números y tres decisiones que puedes tomar antes de que llegue el cambio."
+description: "El 30 de septiembre de 2026 el mínimo en Florida pasa de $14 a $15. Cada empleado en esa banda cuesta $2,600 a $2,900 más al año, impuestos incluidos."
 pubDate: 2026-07-28
 lang: es
 author: Gerardo · Automate IT
@@ -92,7 +92,7 @@ Ese número es lo que entra automáticamente a tu costo de nómina el 1 de octub
 
 Si además quieres saber qué parte de ese costo podría migrar a automatización — y si tu negocio tiene el perfil para que eso tenga sentido — el diagnóstico de Automate IT no tiene costo.
 
-[Haz tu diagnóstico en yourbizupgraded.com/diagnostico](/diagnostico)
+[Haz tu diagnóstico en yourbizupgraded.com/diagnostico](/diagnostico/)
 
 ---
 

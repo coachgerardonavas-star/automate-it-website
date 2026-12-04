@@ -1,6 +1,7 @@
 ---
 title: "Qué revisar en tu negocio de servicios antes de que termine el año"
-description: "Octubre es buen momento para revisar qué procesos dependieron de ti todo el año. Estas son las preguntas concretas para saberlo antes de que llegue diciembre."
+seoTitle: "Qué revisar en tu negocio antes de fin de año"
+description: "Octubre sirve para revisar qué procesos dependieron de ti todo el año. Preguntas concretas para saberlo antes de diciembre."
 pubDate: 2026-10-26
 lang: "es"
 author: "Gerardo · Automate IT"
@@ -40,4 +41,4 @@ El punto de partida siempre es el mismo: saber con precisión cuál es el paso q
 
 ---
 
-Si quieres hacer esa revisión con alguien que ya ha visto ese tipo de fricción en negocios de servicios, el [diagnóstico gratuito de Automate IT](/diagnostico) empieza exactamente ahí: cómo entra el trabajo, cómo fluye y dónde se detiene. Sin propuesta antes de entender el problema.
+Si quieres hacer esa revisión con alguien que ya ha visto ese tipo de fricción en negocios de servicios, el [diagnóstico gratuito de Automate IT](/diagnostico/) empieza exactamente ahí: cómo entra el trabajo, cómo fluye y dónde se detiene. Sin propuesta antes de entender el problema.

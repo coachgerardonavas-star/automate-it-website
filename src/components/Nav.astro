@@ -11,7 +11,7 @@ const { lang = "es" } = Astro.props;
 const copy = getCopy(lang);
 const t = copy.nav;
 const footerT = copy.footer;
-const ctaHref = "/diagnostico";
+const ctaHref = "/diagnostico/";
 const homeHref = lang === "en" ? "/en/" : "/";
 const currentPath = Astro.url.pathname;
 const otherLang: Lang = lang === "en" ? "es" : "en";

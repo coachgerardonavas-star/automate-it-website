@@ -1,7 +1,7 @@
 ---
 title: "Cómo aparecer cuando alguien busca tu servicio en ChatGPT o Google en 2026"
 seoTitle: "Cómo aparecer cuando te buscan en ChatGPT o Google"
-description: "El 45% de los consumidores ya usa IA para encontrar negocios locales, pero solo el 1.2% de los negocios aparece en esas respuestas. Aquí están los cuatro factores que determinan quién aparece — y qué puedes hacer esta semana."
+description: "El 45% ya usa IA para encontrar negocios locales, pero solo el 1.2% aparece. Cuatro factores deciden quién sale, y qué puedes hacer esta semana."
 pubDate: 2026-07-06
 lang: es
 author: Gerardo · Automate IT
@@ -83,4 +83,4 @@ El detalle práctico: si alguien llega desde una respuesta de IA y llama a tu n�
 
 Si quieres revisar exactamente cómo está posicionado tu negocio en búsquedas de IA y qué necesitas para que el cliente que llega lo encuentre atendido, el diagnóstico no tiene costo.
 
-[Haz tu diagnóstico en yourbizupgraded.com/diagnostico](/diagnostico)
+[Haz tu diagnóstico en yourbizupgraded.com/diagnostico](/diagnostico/)

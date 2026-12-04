@@ -41,4 +41,4 @@ We don't start by installing anything. We start by looking at how work flows thr
 
 The goal is one thing: your business stops depending on you to run.
 
-If you want to know where you specifically should start, fill out the [diagnostic](/en/diagnostic). You leave with a map, not a sales pitch.
+If you want to know where you specifically should start, fill out the [diagnostic](/en/diagnostic/). You leave with a map, not a sales pitch.

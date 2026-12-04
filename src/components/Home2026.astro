@@ -6,7 +6,7 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = translations[lang].home2026;
 const root = lang === "en" ? "/en" : "";
-const diagnostic = lang === "en" ? "/en/diagnostic" : "/diagnostico";
+const diagnostic = lang === "en" ? "/en/diagnostic/" : "/diagnostico/";
 const pageCopy = lang === "en"
   ? {
       heroTitle: "Automate the processes that make your business depend on you",
@@ -31,7 +31,7 @@ const pageCopy = lang === "en"
     <img src="/assets/logo-lockup.webp" width="1084" height="246" alt="Automate IT — Your Biz. Upgraded." />
   </a>
   <nav aria-label={lang === "en" ? "Main" : "Principal"}>
-    <a href="#como-funciona">{t.nav.how}</a><a href="#planes">{t.nav.plans}</a><a href="#quienes-somos">{t.nav.about}</a><a href={`${root}/blog`}>{t.nav.blog}</a>
+    <a href="#como-funciona">{t.nav.how}</a><a href="#planes">{t.nav.plans}</a><a href="#quienes-somos">{t.nav.about}</a><a href={`${root}/blog/`}>{t.nav.blog}</a>
   </nav>
   <div class="nav-actions">
     <div class="lang-toggle lang-toggle--bar" data-active={lang} role="group" aria-label={lang === "en" ? "Language switch" : "Selector de idioma"}>
@@ -53,7 +53,7 @@ const pageCopy = lang === "en"
   <details class="mobile-menu">
     <summary aria-label={lang === "en" ? "Open menu" : "Abrir menú"}><span></span><span></span><span></span></summary>
     <nav aria-label={lang === "en" ? "Mobile navigation" : "Navegación móvil"}>
-      <a href="#como-funciona">{t.nav.how}</a><a href="#planes">{t.nav.plans}</a><a href="#quienes-somos">{t.nav.about}</a><a href={`${root}/blog`}>{t.nav.blog}</a>
+      <a href="#como-funciona">{t.nav.how}</a><a href="#planes">{t.nav.plans}</a><a href="#quienes-somos">{t.nav.about}</a><a href={`${root}/blog/`}>{t.nav.blog}</a>
       <div class="lang-toggle lang-toggle--menu" data-active={lang} role="group" aria-label={lang === "en" ? "Language switch" : "Selector de idioma"}>
         <span class="lang-toggle-pill" aria-hidden="true"></span>
         {lang === "es" ? (
@@ -135,7 +135,7 @@ const pageCopy = lang === "en"
   <section class="final-cta"><div class="shell"><p class="eyebrow">{t.final.eyebrow}</p><h2>{t.final.title}</h2><p>{t.final.body}</p><a class="button light" href={diagnostic}>{t.final.cta}<span>→</span></a></div></section>
 </main>
 
-<footer><div class="shell footer-inner"><div><img src="/assets/logo-lockup-light.webp" width="1084" height="246" alt="Automate IT"/><p>{t.footer.line}</p></div><div class="footer-links"><a href={`${root}/blog`}>{t.nav.blog}</a><a href={t.footer.privacyHref}>{t.footer.privacy}</a><a href={t.footer.termsHref}>{t.footer.terms}</a></div><p class="copyright">© {new Date().getFullYear()} {t.footer.rights}</p></div></footer>
+<footer><div class="shell footer-inner"><div><img src="/assets/logo-lockup-light.webp" width="1084" height="246" alt="Automate IT"/><p>{t.footer.line}</p></div><div class="footer-links"><a href={`${root}/blog/`}>{t.nav.blog}</a><a href={t.footer.privacyHref}>{t.footer.privacy}</a><a href={t.footer.termsHref}>{t.footer.terms}</a></div><p class="copyright">© {new Date().getFullYear()} {t.footer.rights}</p></div></footer>
 
 <style>
   :global(body){background:#fff;background-image:none;color:#0a0e1a}
