@@ -4,13 +4,14 @@ import { translations, type Lang } from "../i18n/translations";
 interface Props { lang?: Lang }
 const { lang = "es" } = Astro.props;
 const t = translations[lang].home2026;
+const contact = translations[lang].footer;
 const root = lang === "en" ? "/en" : "";
 const year = new Date().getFullYear();
 ---
 
-<footer><div class="footer-inner"><div><img src="/assets/logo-lockup-light.webp" width="1084" height="246" alt="Automate IT"/><p>{t.footer.line}</p></div><div class="footer-links"><a href={`${root}/blog/`}>{t.nav.blog}</a><a href={t.footer.privacyHref}>{t.footer.privacy}</a><a href={t.footer.termsHref}>{t.footer.terms}</a></div><p class="copyright">© {year} {t.footer.rights}</p></div></footer>
+<footer><div class="footer-inner"><div><img src="/assets/logo-lockup-light.webp" width="1084" height="246" alt="Automate IT"/><p>{t.footer.line}</p></div><div class="footer-contact"><a href={`tel:${contact.phoneHref}`}>{contact.phonePretty}</a><span aria-hidden="true">·</span><a href="mailto:automateit@yourbizupgraded.com">automateit@yourbizupgraded.com</a></div><div class="footer-links"><a href="https://smarttap.yourbizupgraded.com/inicio">Smart Tap</a><a href={`${root}/blog/`}>{t.nav.blog}</a><a href={t.footer.privacyHref}>{t.footer.privacy}</a><a href={t.footer.termsHref}>{t.footer.terms}</a></div><p class="copyright">© {year} {t.footer.rights}</p></div></footer>
 
 <style>
-  footer{background:#050a18;color:#fff;padding:58px 0 30px}.footer-inner{width:min(1180px,calc(100% - 40px));margin-inline:auto;display:grid;grid-template-columns:1fr auto;gap:38px;align-items:start}.footer-inner img{width:180px;height:auto;display:block}.footer-inner>div>p{color:#9da8ba;font-size:14px}.footer-links{display:flex;gap:25px;color:#c6ceda;font-size:13px}.copyright{grid-column:1/-1;border-top:1px solid #263147;padding-top:22px;color:#7f8a9c;font-size:12px;margin:0}
-  @media(max-width:600px){.footer-inner{width:min(100% - 30px,1180px);grid-template-columns:1fr}.footer-links{flex-wrap:wrap}.copyright{grid-column:auto}.footer-inner img{width:160px}}
+  footer{background:#050a18;color:#fff;padding:58px 0 30px}.footer-inner{width:min(1180px,calc(100% - 40px));margin-inline:auto;display:grid;grid-template-columns:1fr auto;gap:24px 38px;align-items:start}.footer-inner img{width:180px;height:auto;display:block}.footer-inner>div>p{color:#9da8ba;font-size:14px}.footer-contact,.footer-links{display:flex;flex-wrap:wrap;gap:10px 18px;color:#c6ceda;font-size:13px}.footer-contact{justify-content:flex-end}.footer-contact a,.footer-links a{overflow-wrap:anywhere}.footer-links{grid-column:1/-1;gap:25px}.copyright{grid-column:1/-1;border-top:1px solid #263147;padding-top:22px;color:#7f8a9c;font-size:12px;margin:0}
+  @media(max-width:600px){.footer-inner{width:min(100% - 30px,1180px);grid-template-columns:1fr;gap:20px}.footer-contact{justify-content:flex-start}.footer-links{grid-column:auto;gap:16px}.copyright{grid-column:auto}.footer-inner img{width:160px}}
 </style>

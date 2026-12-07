@@ -43,18 +43,37 @@ try {
       }
     }
 
-    const hasSiteNavOrFooter = /logo-lockup-light\.webp|class=["'][^"']*\bsite-nav\b|\bfooter-inner\b/i.test(html);
-    if (!hasSiteNavOrFooter) continue;
+    const footers = [...html.matchAll(/<footer\b[^>]*>[\s\S]*?<\/footer>/gi)].map(([footer]) => footer);
+    const siteFooters = footers.filter((footer) => /footer-inner|logo-lockup-light\.webp/i.test(footer));
+    for (const footer of siteFooters) {
+      const footerLinks = [...footer.matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/gi)].map(([, attributes, inner]) => {
+        const href = decode(attributes.match(/\bhref\s*=\s*(["'])(.*?)\1/i)?.[2] ?? "");
+        const text = decode(inner.replace(/<[^>]*>/g, " ")).replace(/\s+/g, " ").trim();
+        return { href, text };
+      });
+      const hasLink = (href, text) => footerLinks.some((link) => link.href === href && link.text === text);
+      for (const required of [
+        ["tel:+14074049495", "(407) 404-9495"],
+        ["mailto:automateit@yourbizupgraded.com", "automateit@yourbizupgraded.com"],
+        ["https://smarttap.yourbizupgraded.com/inicio", "Smart Tap"],
+      ]) {
+        if (!hasLink(...required)) failures.push(`${relative}: footer missing link ${required[0]} (“${required[1]}”)`);
+      }
 
-    for (const [, attributes, inner] of links) {
-      const href = decode(attributes.match(/\bhref\s*=\s*(["'])(.*?)\1/i)?.[2] ?? "");
-      const text = decode(inner.replace(/<[^>]*>/g, " ")).replace(/\s+/g, " ").trim();
-      if (/^(agentes|agents)$/i.test(text)) failures.push(`${relative}: old menu/footer link “${text}” (${href})`);
-      if (/^(acceso de clientes|client login)$/i.test(text)) failures.push(`${relative}: old client login link`);
-    }
+      for (const { href, text } of footerLinks) {
+        if (/^\/(?:automatizacion\/(?:hvac-orlando|plomeria-orlando))\/?$/i.test(href)) {
+          failures.push(`${relative}: prohibited industry link in footer (${href})`);
+        }
+        if (/^(?:\/(?:en\/)?#(?:agentes|agents|para-quien|who-its-for)|\/(?:en\/)?#(?:como-funciona|how-it-works))$/i.test(href)
+          || /^(?:agentes|agents|para quién|para quien|who it's for)$/i.test(text)) {
+          failures.push(`${relative}: old footer link “${text}” (${href})`);
+        }
+        if (/^(acceso de clientes|client login)$/i.test(text)) failures.push(`${relative}: old footer client login link`);
+      }
 
-    if (/<h[1-6]\b[^>]*>\s*(?:Producto|Product)\s*<\/h[1-6]>/i.test(html)) {
-      failures.push(`${relative}: old footer heading “Producto”/“Product”`);
+      if (/<h[1-6]\b[^>]*>\s*(?:Producto|Product)\s*<\/h[1-6]>/i.test(footer)) {
+        failures.push(`${relative}: old footer heading “Producto”/“Product”`);
+      }
     }
   }
 } catch (error) {
