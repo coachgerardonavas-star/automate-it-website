@@ -52,12 +52,17 @@ try {
         return { href, text };
       });
       const hasLink = (href, text) => footerLinks.some((link) => link.href === href && link.text === text);
+      const isEnglishPage = relative === "en" || relative.startsWith(`en${path.sep}`);
+      const clientLoginText = isEnglishPage ? "Client login" : "Acceso de clientes";
       for (const required of [
         ["tel:+14074049495", "(407) 404-9495"],
         ["mailto:automateit@yourbizupgraded.com", "automateit@yourbizupgraded.com"],
         ["https://smarttap.yourbizupgraded.com/inicio", "Smart Tap"],
       ]) {
         if (!hasLink(...required)) failures.push(`${relative}: footer missing link ${required[0]} (“${required[1]}”)`);
+      }
+      if (!hasLink("/portal/login", clientLoginText)) {
+        failures.push(`${relative}: footer missing link /portal/login (“${clientLoginText}”)`);
       }
 
       for (const { href, text } of footerLinks) {
@@ -68,7 +73,6 @@ try {
           || /^(?:agentes|agents|para quién|para quien|who it's for)$/i.test(text)) {
           failures.push(`${relative}: old footer link “${text}” (${href})`);
         }
-        if (/^(acceso de clientes|client login)$/i.test(text)) failures.push(`${relative}: old footer client login link`);
       }
 
       if (/<h[1-6]\b[^>]*>\s*(?:Producto|Product)\s*<\/h[1-6]>/i.test(footer)) {
