@@ -11,7 +11,8 @@
     "preview": "astro preview",
     "astro": "astro",
     "check:links": "node scripts/check-links.mjs",
-    "check:season": "node scripts/check-season-calendar.ts"
+    "check:season": "node scripts/check-season-calendar.ts",
+    "check:nav-footer": "node scripts/check-nav-footer.mjs"
   },
   "dependencies": {
     "@fontsource/anton": "^5.2.7",

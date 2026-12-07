@@ -38,7 +38,7 @@ const faqs = [
 ---
 
 <BaseLayout lang={lang} title={title} description={description}>
-  <Nav lang={lang} omitLabels={["Agentes"]} />
+  <Nav lang={lang} />
   <main class="min-h-[60vh] pt-10 pb-24">
     <div class="max-w-2xl mx-auto px-5 lg:px-8">
       <a href="/" class="inline-block text-sm text-[var(--color-text-muted)] hover:text-[var(--color-navy)] transition-colors mb-8">← Volver a la home</a>
@@ -96,10 +96,5 @@ const faqs = [
       </section>
     </div>
   </main>
-  <Footer
-    lang={lang}
-    description="Automate IT ayuda a dueños de negocio a vender más y mejor: revisamos tu operación, encontramos dónde se pierden clientes o información y construimos la mejora."
-    location="Orlando, Florida. Atendemos en español en Orlando, Kissimmee, Meadow Woods y Hunter's Creek, y también a distancia. Horario: todos los días, de 9:00 a. m. a 6:00 p. m., hora de Nueva York."
-    omitProductLabels={["Agentes"]}
-  />
+  <Footer lang={lang} />
 </BaseLayout>
