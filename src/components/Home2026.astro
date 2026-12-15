@@ -79,6 +79,17 @@ const pageCopy = lang === "en"
     <div class="plans">{t.plans.items.map((plan, i) => <article class:list={["plan", {featured: i === 1}]}><div><span class="plan-tag">{plan.tag}</span><h3>{plan.name}</h3><p>{plan.body}</p></div><ul>{plan.bullets.map((bullet) => <li>{bullet}</li>)}</ul><a href={diagnostic}>{t.plans.cta}<span>→</span></a></article>)}</div>
   </section>
 
+  <section class="section shell" id="diseno-web" aria-labelledby="diseno-web-title">
+    <div class="portfolio-service">
+      <div>
+        <p class="eyebrow">{lang === "en" ? "WEB DESIGN" : "DISEÑO WEB"}</p>
+        <h2 id="diseno-web-title">{lang === "en" ? "A website that makes it easier to choose your business" : "Una web que le hace más fácil al cliente elegirte"}</h2>
+        <p>{lang === "en" ? "Help people find what they need and take the next step: call, visit, book, or request a quote." : "Ayuda a tus clientes a encontrar lo que buscan y a dar el siguiente paso: llamar, visitarte, reservar o pedir una cotización."}</p>
+      </div>
+      <a class="button primary" href="https://catalogo.yourbizupgraded.com/#disenos" hreflang="es">{lang === "en" ? "See web design projects" : "Ver proyectos de diseño web"} <span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+
   <section class="section shell fit">
     <article><h2>{t.fit.title}</h2><ul>{t.fit.good.map((item) => <li><span>✓</span>{item}</li>)}</ul></article>
     <article class="muted"><h2>{t.fit.avoidTitle}</h2><ul>{t.fit.avoid.map((item) => <li><span>—</span>{item}</li>)}</ul></article>
@@ -117,4 +128,9 @@ const pageCopy = lang === "en"
   .final-cta{padding:100px 0;background:#0052cc;color:#fff;text-align:center}.final-cta .eyebrow{color:#d7e6ff}.final-cta h2{max-width:820px;margin:auto}.final-cta p:not(.eyebrow){max-width:620px;margin:22px auto 30px;color:#e6efff;font-size:18px}.final-cta .button{margin:auto}
   @media(max-width:850px){.hero{padding-block:70px 30px}.hero :is(h1,h2){font-size:48px;line-height:1.16}.steps{grid-template-columns:1fr 1fr}.steps article:nth-child(2){border-right:0}.steps article:nth-child(-n+2){border-bottom:1px solid #dce2ea}.case-grid{grid-template-columns:1fr 1fr}.case-grid .case-card{grid-column:auto!important}.plan{grid-template-columns:1fr 1fr}.plan>a{grid-column:1/-1;justify-self:start}.about{gap:45px}.faq{grid-template-columns:1fr;gap:42px}}
   @media(max-width:600px){.shell{width:min(100% - 30px,1180px)}.hero{padding-block:54px 24px}.hero .eyebrow{margin-bottom:22px}.hero :is(h1,h2){font-size:38px;line-height:1.14;letter-spacing:-.025em}.lead{font-size:17px;max-width:34rem;margin:26px 0 28px}.hero-actions{align-items:stretch;flex-direction:column;gap:18px}.hero-actions .button{width:100%}.brand-statement{padding:58px 0}.brand-statement-copy{font-size:34px}.ticker{justify-content:flex-start}.section{padding-block:76px}.section.problem{padding-top:30px}.section-intro h2,.about h2,.final-cta h2{font-size:36px}.three-grid{grid-template-columns:1fr;margin-top:38px}.plain-card h3{margin-top:20px}.case-grid{grid-template-columns:1fr;margin-top:38px}.case-closing{font-size:17px;margin-top:38px;padding-top:28px}.steps{grid-template-columns:1fr;border-radius:18px}.steps article{min-height:auto;border-right:0!important;border-bottom:1px solid #dce2ea!important}.steps article:last-child{border-bottom:0!important}.steps h3{margin-top:24px}.plan{grid-template-columns:1fr;padding:28px 24px;gap:24px}.plan>a{grid-column:auto}.fit{grid-template-columns:1fr}.fit article{padding:32px 25px}.fit h2{font-size:29px}.about{grid-template-columns:1fr;gap:48px}.portrait{width:88%;margin:auto}.faq-list summary{font-size:16px}.final-cta{padding:76px 0}}
+
+  #diseno-web{scroll-margin-top:24px}
+  .portfolio-service{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:28px;padding:clamp(24px,5vw,54px);border:1px solid #dbe8f3;border-radius:24px;background:linear-gradient(120deg,#fff 20%,#edf8fb)}
+  .portfolio-service h2{max-width:25ch}.portfolio-service p:not(.eyebrow){max-width:50ch;margin-top:14px;line-height:1.55;color:#42546d}
+  @media(max-width:760px){.portfolio-service{grid-template-columns:1fr;gap:18px}.portfolio-service>a{justify-self:start}}
 </style>
