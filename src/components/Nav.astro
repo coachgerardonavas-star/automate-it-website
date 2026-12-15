@@ -17,7 +17,7 @@ const enHref = switchLangPath(currentPath, "en");
     <img src="/assets/logo-lockup.webp" width="1084" height="246" alt="Automate IT — Your Biz. Upgraded." />
   </a>
   <nav aria-label={lang === "en" ? "Main" : "Principal"}>
-    <a href={`${root}/#como-funciona`}>{t.nav.how}</a><a href={`${root}/#planes`}>{t.nav.plans}</a><a href={`${root}/#quienes-somos`}>{t.nav.about}</a><a href={`${root}/blog/`}>{t.nav.blog}</a>
+    <a href={`${root}/#como-funciona`}>{t.nav.how}</a><a href={`${root}/#planes`}>{t.nav.plans}</a><a href={`${root}/#quienes-somos`}>{t.nav.about}</a><a href="https://catalogo.yourbizupgraded.com/" hreflang="es">{lang === "en" ? "Portfolio" : "Portafolio"}</a><a href={`${root}/blog/`}>{t.nav.blog}</a>
   </nav>
   <div class="nav-actions">
     <div class="lang-toggle lang-toggle--bar" data-active={lang} role="group" aria-label={lang === "en" ? "Language switch" : "Selector de idioma"}>
@@ -31,7 +31,7 @@ const enHref = switchLangPath(currentPath, "en");
   <details class="mobile-menu">
     <summary aria-label={lang === "en" ? "Open menu" : "Abrir menú"}><span></span><span></span><span></span></summary>
     <nav aria-label={lang === "en" ? "Mobile navigation" : "Navegación móvil"}>
-      <a href={`${root}/#como-funciona`}>{t.nav.how}</a><a href={`${root}/#planes`}>{t.nav.plans}</a><a href={`${root}/#quienes-somos`}>{t.nav.about}</a><a href={`${root}/blog/`}>{t.nav.blog}</a>
+      <a href={`${root}/#como-funciona`}>{t.nav.how}</a><a href={`${root}/#planes`}>{t.nav.plans}</a><a href={`${root}/#quienes-somos`}>{t.nav.about}</a><a href="https://catalogo.yourbizupgraded.com/" hreflang="es">{lang === "en" ? "Portfolio" : "Portafolio"}</a><a href={`${root}/blog/`}>{t.nav.blog}</a>
       <div class="lang-toggle lang-toggle--menu" data-active={lang} role="group" aria-label={lang === "en" ? "Language switch" : "Selector de idioma"}>
         <span class="lang-toggle-pill" aria-hidden="true"></span>
         {lang === "es" ? <span class="lang-toggle-option is-active" aria-current="true"><img src="https://flagcdn.com/ve.svg" width="16" height="12" alt="VE" class="lang-toggle-flag" /><span>ES</span></span> : <a href={esHref} class="lang-toggle-option"><img src="https://flagcdn.com/ve.svg" width="16" height="12" alt="VE" class="lang-toggle-flag" /><span>ES</span></a>}
@@ -52,6 +52,6 @@ const enHref = switchLangPath(currentPath, "en");
   @keyframes langTipIn{to{opacity:1;transform:translateX(-50%) translateY(0)}}@keyframes langTipOut{0%{opacity:1;visibility:visible}99%{opacity:0;visibility:visible}100%{opacity:0;visibility:hidden}}.lang-toggle--menu{margin:10px 4px 2px}
   .button{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:14px;background:#0052cc;color:#fff;font-weight:700;font-size:15px;text-decoration:none;box-shadow:0 8px 22px rgba(0,82,204,.18);transition:transform .2s,background .2s}.button:hover{background:#003da5;transform:translateY(-2px)}.button-small{min-height:42px;padding:0 18px;border-radius:12px;font-size:13px;gap:16px}
   @media(prefers-reduced-motion:reduce){.lang-toggle::before{animation:none}.lang-toggle-tooltip{display:none}}
-  @media(max-width:850px){.site-nav{height:70px}.brand{width:155px}.site-nav>nav{display:none}.nav-actions{margin-left:auto}.mobile-menu{display:block}}
+  @media(max-width:940px){.site-nav{height:70px}.brand{width:155px}.site-nav>nav{display:none}.nav-actions{margin-left:auto}.mobile-menu{display:block}}
   @media(max-width:600px){.site-nav{width:calc(100% - 30px)}.brand{width:138px}.lang-toggle--bar{display:none}.button-small{min-height:40px;padding-inline:14px}}
 </style>
