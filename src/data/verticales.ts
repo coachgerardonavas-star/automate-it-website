@@ -9,6 +9,8 @@
  * Las dos primeras industrias no son un capricho: `Perfil_de_Cliente_Ideal.md`
  * §1-bis y el Manual Maestro §2.1 fijan HVAC y plomería / home services con
  * dispatch como el vertical inicial de aprendizaje de Operación Pulso.
+ * Restaurantes, limpieza y techos se añadieron el 21-dic-2026 para búsquedas
+ * locales sin marca en Orlando, Kissimmee y Osceola.
  *
  * **Regla al añadir una industria:** el contenido tiene que ser realmente
  * distinto, no esta misma página con los sustantivos cambiados. Un conjunto de
@@ -175,6 +177,210 @@ export const verticales: Vertical[] = [
       "No contestamos tus llamadas por ti ni reemplazamos a tu gente. Construimos el camino para que lo que entra no se pierda y llegue completo a quien tiene que actuar. Tampoco prometemos cobros más rápidos por sí solos: podemos hacer que la factura salga el mismo día, pero cuándo paga el cliente depende de él.",
     cierre:
       "El diagnóstico dura una sesión y no tiene costo. Salimos con el mapa de cómo entra y se entrega el trabajo hoy, cuáles son los puntos donde se traba, cuál conviene arreglar primero y qué número debería moverse si funciona. Ese mapa te lo llevas aunque no contrates nada.",
+  },
+  {
+    slug: "restaurantes-orlando",
+    titulo: "Automatización para restaurantes en Orlando y Kissimmee",
+    seoTitle: "Automatización para restaurantes en Orlando",
+    descripcion:
+      "Para dueños de restaurantes, cafés y panaderías en Orlando, Kissimmee y Osceola: dónde se pierde el cliente que ya vino. Diagnóstico sin costo.",
+    servicio: "Mejora operativa para restaurantes, cafés y panaderías",
+    intro:
+      "En un restaurante el trabajo no espera a que termines de cerrar la caja. Entran pedidos, reservas, mensajes de WhatsApp y clientes que ya vinieron y nadie volvió a contactar. El problema casi nunca es la receta: es que la información del salón, la cocina y el dueño viaja a mano, y el que ya te compró se va sin dejar rastro.",
+    fricciones: [
+      {
+        titulo: "El cliente que paga y se va sin que sepas quién es",
+        cuerpo:
+          "En hora pico el POS cobra y el ticket se va. Si nadie anota quién volvió, a fin de mes no sabes quién es habitual, quién dejó de venir ni a quién conviene invitar otra vez. Esa lista, cuando existe, vive en la memoria del dueño o de quien está en caja.",
+      },
+      {
+        titulo: "La reserva o el pedido que entra por WhatsApp y se enfría",
+        cuerpo:
+          "Un mensaje a las 7 de la noche compite con el salón lleno. Si nadie confirma, el cliente reserva en otro lado. Al día siguiente nadie sabe cuántos mensajes quedaron sin respuesta porque no hay un solo lugar donde mirarlos.",
+      },
+      {
+        titulo: "La tarjeta de sellos que se pierde o se olvida",
+        cuerpo:
+          "Muchos cafés y panaderías premian la vuelta con cartón. El cliente la deja en el carro, el sello se moja y el premio depende de que alguien se acuerde. El dueño paga el descuento y no se queda con el dato de quién regresó.",
+      },
+      {
+        titulo: "El cierre de caja que no dice qué se vendió de verdad",
+        cuerpo:
+          "Al final del turno hay números, pero no siempre hay claridad: qué plato se acabó, qué se tiró, qué mesa se quejó. Si eso no queda escrito, al día siguiente se decide por intuición.",
+      },
+      {
+        titulo: "El dueño como único punto de coordinación",
+        cuerpo:
+          "Cuando falta alguien, el dueño cubre caja, cocina y mensajes. El negocio sigue, pero cada decisión pasa por una persona que ya no da abasto. Eso no se arregla pidiendo más horas: se arregla viendo dónde se traba el flujo.",
+      },
+    ],
+    mecanismos: [
+      {
+        titulo: "Que cada visita deje un rastro útil para el dueño",
+        cuerpo:
+          "Saber quién vuelve, cada cuánto y qué se le ofreció. Smart Tap de Automate IT es una pieza para restaurantes, cafés y panaderías; no es todo lo que hacemos. El diagnóstico mira también reservas, pedidos, caja y seguimiento.",
+      },
+      {
+        titulo: "Que el mensaje de WhatsApp no dependa de un hueco en el servicio",
+        cuerpo:
+          "Lo que entra por WhatsApp, teléfono o formulario llega al mismo lugar, con hora y origen, para que se pueda confirmar o responder aunque el salón esté lleno.",
+      },
+      {
+        titulo: "Que el premio por volver no viva en un cartón",
+        cuerpo:
+          "Si el negocio quiere un programa de lealtad, el registro tiene que quedar en el sistema, no en un sello que el cliente puede perder. El dueño ve quién avanza y decide cómo vender más y mejor.",
+      },
+      {
+        titulo: "Que el cierre deje tres datos, no una intuición",
+        cuerpo:
+          "Qué se vendió, qué faltó y qué hay que revisar mañana. Un tablero simple basta cuando responde esas preguntas sin abrir cinco aplicaciones.",
+      },
+      {
+        titulo: "Que una ausencia no detenga el servicio",
+        cuerpo:
+          "Las notas de alérgenos, mesas habituales y pedidos especiales tienen que estar donde el equipo las encuentra, no solo en la cabeza de quien abrió el local.",
+      },
+    ],
+    limites:
+      "No somos el POS ni reemplazamos a tu equipo de salón o cocina. Tampoco prometemos mesas llenas: podemos hacer que el cliente que ya vino no se pierda y que un mensaje no se quede sin dueño, pero quién vuelve a sentarse lo decide esa persona. Automate IT es mucho más que Smart Tap; Smart Tap es el producto con tarifa publicada para negocios con clientes que regresan.",
+    cierre:
+      "El diagnóstico dura una sesión y no tiene costo. Un especialista de Automate IT revisa cómo entra el trabajo en tu restaurante, café o panadería en Orlando, Kissimmee u Osceola, dónde se traba y qué conviene mirar primero. Ese mapa te lo llevas aunque no contrates nada.",
+  },
+  {
+    slug: "limpieza-orlando",
+    titulo: "Automatización para empresas de limpieza en Orlando y Kissimmee",
+    seoTitle: "Automatización para empresas de limpieza en Orlando",
+    descripcion:
+      "Para dueños de empresas de limpieza en Orlando, Kissimmee y Osceola: cotizaciones, rutas y cobro que hoy dependen de un mensaje. Diagnóstico sin costo.",
+    servicio: "Mejora operativa para empresas de limpieza",
+    intro:
+      "Una empresa de limpieza vende confianza y puntualidad. El cliente entrega llaves, códigos y horarios, y espera que el equipo llegue sabiendo qué hay que hacer. Cuando la cotización, la ruta y el cobro viven en chats distintos, el dueño pasa el día reenviando lo que ya se había dicho.",
+    fricciones: [
+      {
+        titulo: "La cotización que se arma a partir de un audio",
+        cuerpo:
+          "El prospecto manda fotos, un audio y “más o menos el tamaño”. Quien cotiza pregunta otra vez lo mismo porque el primer mensaje no quedó en un expediente. Mientras tanto, otra empresa ya mandó número.",
+      },
+      {
+        titulo: "La ruta del día que se arma la noche anterior",
+        cuerpo:
+          "Casas, oficinas y locales no piden lo mismo ni duran lo mismo. Si el orden del día depende de que alguien recuerde llaves, alarmas y mascotas, un olvido se convierte en un viaje de vuelta o en un cliente molesto.",
+      },
+      {
+        titulo: "El servicio recurrente que nadie confirma",
+        cuerpo:
+          "La limpieza semanal o quincenal es el ingreso más estable y el más fácil de dar por sentado. Si el cliente cambia el día por WhatsApp y eso no llega a la ruta, el equipo llega a una casa vacía.",
+      },
+      {
+        titulo: "El trabajo hecho que se factura cuando hay tiempo",
+        cuerpo:
+          "El equipo termina, manda una foto al grupo y el cobro espera a que el dueño tenga un rato. El dinero existe, pero llega tarde, y reconstruir qué se hizo esa semana toma otra hora.",
+      },
+      {
+        titulo: "Las notas de acceso que viven en un teléfono",
+        cuerpo:
+          "Código de la alarma, dónde está el detergente, qué no se toca. Si esa información está solo en el chat de quien fue la última vez, el reemplazo llega a ciegas.",
+      },
+    ],
+    mecanismos: [
+      {
+        titulo: "Que la cotización pida lo que hace falta desde el primer mensaje",
+        cuerpo:
+          "Tipo de inmueble, frecuencia, acceso y fotos en un solo formulario o flujo. Quien cotiza deja de reconstruir el pedido a partir de audios sueltos.",
+      },
+      {
+        titulo: "Que la ruta del día salga de la agenda, no de la memoria",
+        cuerpo:
+          "Cada servicio lleva dirección, horario, notas de acceso y duración estimada. El equipo ve el día completo antes de salir.",
+      },
+      {
+        titulo: "Que un cambio de día avise a quien arma la ruta",
+        cuerpo:
+          "Si el cliente mueve la visita, el cambio queda registrado y visible. Nadie se entera el mismo día porque el mensaje se quedó en un chat personal.",
+      },
+      {
+        titulo: "Que terminar el trabajo dispare el cobro",
+        cuerpo:
+          "El cierre del servicio deja constancia y abre la factura. Lo cobrado y lo pendiente se ven en un solo lugar.",
+      },
+      {
+        titulo: "Que las notas de acceso viajen con el trabajo",
+        cuerpo:
+          "Códigos, restricciones y preferencias quedan ligados al cliente, no al teléfono de una persona. Un reemplazo puede entrar sabiendo qué hacer.",
+      },
+    ],
+    limites:
+      "No limpiamos por ti ni sustituimos a tu equipo. Tampoco prometemos más contratos por sí solos: podemos hacer que una cotización, una ruta o un cobro dejen de depender de un mensaje perdido, pero firmar el servicio lo decide el cliente.",
+    cierre:
+      "El diagnóstico dura una sesión y no tiene costo. Un especialista de Automate IT revisa cómo entran las cotizaciones, cómo se arma la ruta y dónde se atrasa el cobro en tu empresa de limpieza en Orlando, Kissimmee u Osceola. Ese mapa te lo llevas aunque no contrates nada.",
+  },
+  {
+    slug: "techos-orlando",
+    titulo: "Automatización para empresas de techos en Orlando y Kissimmee",
+    seoTitle: "Automatización para empresas de techos en Orlando",
+    descripcion:
+      "Para dueños de empresas de techos en Orlando, Kissimmee y Osceola: estimados, fotos de obra y seguimiento después de la tormenta. Diagnóstico sin costo.",
+    servicio: "Mejora operativa para empresas de techos",
+    intro:
+      "El techo se vende cuando hay daño, cuando hay inspección o cuando el seguro pide pruebas. En Orlando y Kissimmee una tormenta llena el teléfono en horas. Quien documenta, cotiza y da seguimiento con orden se queda con el trabajo; quien lo deja en fotos sueltas y en la memoria del estimador pierde el expediente a mitad de camino.",
+    fricciones: [
+      {
+        titulo: "La llamada de tormenta que entra cuando todos están en un techo",
+        cuerpo:
+          "Después de un temporal el teléfono no para. Si nadie registra quién llamó, de qué dirección y qué tan urgente es, al día siguiente hay una lista incompleta y clientes que ya contrataron a otro.",
+      },
+      {
+        titulo: "El estimado que sale sin las fotos del daño",
+        cuerpo:
+          "El seguro y el dueño de la casa piden evidencia. Si las fotos están en el rollo del teléfono del técnico y el estimado está en otro lado, armar el expediente se vuelve un trabajo aparte, y a veces llega tarde.",
+      },
+      {
+        titulo: "El seguimiento del estimado grande",
+        cuerpo:
+          "Un cambio de techo no se aprueba el mismo día. El cliente pide otro número, habla con el seguro y espera. Si nadie tiene a la vista qué estimado lleva días sin respuesta, el trabajo se enfría.",
+      },
+      {
+        titulo: "El material que se pide cuando el crew ya está arriba",
+        cuerpo:
+          "Medidas, color y accesorios tienen que estar cerrados antes de subir. Un dato que se quedó en la inspección obliga a bajar, esperar o improvisar, y el margen se va en ese viaje.",
+      },
+      {
+        titulo: "El cierre de obra que no deja expediente",
+        cuerpo:
+          "Fotos del antes y el después, garantía y lo que se le dijo al cliente. Si eso no queda ligado al trabajo, una reclamación meses después se discute de memoria.",
+      },
+    ],
+    mecanismos: [
+      {
+        titulo: "Que cada llamada de daño quede registrada con dirección y urgencia",
+        cuerpo:
+          "Teléfono, WhatsApp y formulario caen en el mismo lugar. Primero para devolver la llamada; después para ver cuántas entraron de verdad después de la tormenta.",
+      },
+      {
+        titulo: "Que las fotos viajen con el estimado",
+        cuerpo:
+          "La evidencia se sube desde la inspección y queda ligada al expediente. El estimador no tiene que pedir el rollo de fotos por mensaje.",
+      },
+      {
+        titulo: "Que el estimado enviado tenga dueño y fecha",
+        cuerpo:
+          "Quién lo mandó, cuándo y cuánto lleva sin respuesta. El seguimiento deja de depender de que alguien se acuerde el viernes.",
+      },
+      {
+        titulo: "Que el pedido de material salga de la inspección cerrada",
+        cuerpo:
+          "Medidas y especificaciones quedan en el trabajo antes de que el crew salga. Menos viajes de vuelta por un dato que ya se había visto.",
+      },
+      {
+        titulo: "Que el cierre deje el expediente completo",
+        cuerpo:
+          "Fotos finales, garantía y notas quedan con el cliente. Si hay una pregunta después, se responde con el registro, no reconstruyendo la obra.",
+      },
+    ],
+    limites:
+      "No sustituimos a tu estimador ni a tu crew, y no tramitamos el seguro por ti. Tampoco prometemos más techos vendidos: podemos hacer que una llamada, un estimado o un expediente no se pierdan, pero firmar el trabajo lo decide el cliente.",
+    cierre:
+      "El diagnóstico dura una sesión y no tiene costo. Un especialista de Automate IT revisa cómo entran las llamadas, cómo se arma el estimado y dónde se pierde el seguimiento en tu empresa de techos en Orlando, Kissimmee u Osceola. Ese mapa te lo llevas aunque no contrates nada.",
   },
 ];
 

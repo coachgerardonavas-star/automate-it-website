@@ -1,0 +1,223 @@
+---
+import type { Lang } from "../i18n/translations";
+import { jsonLd } from "../lib/jsonld";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const isEn = lang === "en";
+const canonical = isEn
+  ? "https://yourbizupgraded.com/en/smart-tap/"
+  : "https://yourbizupgraded.com/smart-tap/";
+const diagnostic = isEn ? "/en/diagnostic/" : "/diagnostico/";
+const productUrl = "https://smarttap.yourbizupgraded.com/inicio";
+
+const copy = isEn
+  ? {
+      eyebrow: "SMART TAP BY AUTOMATE IT",
+      h1: "Smart Tap by Automate IT: NFC rewards for restaurants in Orlando and Kissimmee",
+      lead: "Smart Tap by Automate IT is a rewards club with NFC for restaurants, cafés, bakeries, and food trucks. The customer identifies at checkout, the visit is recorded, and you see who comes back. Automate IT is much more than Smart Tap: the free diagnostic looks at the whole operation, not only the loyalty club.",
+      howTitle: "How it works",
+      steps: [
+        { title: "The customer identifies at checkout", body: "With the POS connected, the visit comes from the sale when the ticket meets the food minimum you set. The NFC counter disc is used only if the POS cannot connect that day." },
+        { title: "The visit is recorded", body: "The visit is saved without your team writing it by hand." },
+        { title: "You see who comes back", body: "In your panel you see who visits, the last visit, and how they move through the rewards. You also see what the club brought in." },
+        { title: "You decide how to sell more and better", body: "With that data you decide who to talk to, who gets a reward, and what to offer." },
+      ],
+      whoTitle: "Who it is for",
+      who: "Smart Tap is for owners of restaurants, cafés, bakeries with tables, and food trucks whose customers return. It is written for the owner, not for the diner. We serve owners in Orlando, Kissimmee, Meadow Woods, Hunter's Creek, and the rest of Osceola County.",
+      priceTitle: "Price",
+      priceLead: "One plan, with the amounts published on the Smart Tap site.",
+      price: "$79/month",
+      priceNote: "+ $199 installation + tax (one time). Initial commitment of 3 months.",
+      faqTitle: "Frequently asked questions",
+      faqs: [
+        { q: "What is Smart Tap?", a: "Smart Tap by Automate IT is an NFC rewards club for restaurants, cafés, and bakeries. The customer identifies with their phone at the sale. If the POS is connected, the visit comes from that sale and you see who comes back." },
+        { q: "Does the customer have to install an app?", a: "No. Everything happens at checkout, next to the POS. We do not ask the customer to install a new app." },
+        { q: "How does the customer identify?", a: "The customer identifies with their phone at the sale. If the POS is connected, the visit comes from that sale when it meets the food minimum set by the owner. The NFC counter disc is used only if the POS cannot connect that day." },
+        { q: "How much does it cost?", a: "$79 a month, plus $199 installation + tax one time, with an initial commitment of 3 months." },
+        { q: "Do you serve Orlando, Kissimmee, Meadow Woods, and Hunter's Creek?", a: "Yes. Smart Tap is for owners in those areas, including the rest of Osceola County. Automate IT hours are every day, 9:00 a.m. to 6:00 p.m., New York time." },
+        { q: "Does Smart Tap replace my POS?", a: "No. Smart Tap is not the POS. It works at checkout so you know who already walks in and can sell more and better." },
+        { q: "Is Automate IT only Smart Tap?", a: "No. Smart Tap is one product. Automate IT helps owners understand where work gets stuck and build the improvement: process, data, follow-up, or automation, according to the cause." },
+      ],
+      ctaDiag: "Start the free diagnostic",
+      ctaProduct: "See Smart Tap on its site",
+      more: "If you also want to review WhatsApp, follow-up, or cash closing, start with the diagnostic. A specialist from Automate IT or a specialist from Smart Tap can walk through the result with you.",
+    }
+  : {
+      eyebrow: "SMART TAP DE AUTOMATE IT",
+      h1: "Smart Tap de Automate IT: recompensas NFC para restaurantes en Orlando y Kissimmee",
+      lead: "Smart Tap de Automate IT es un club de recompensas con NFC para restaurantes, cafés, panaderías y food trucks. El cliente se identifica al pagar, la visita queda anotada y tú ves quién vuelve. Automate IT es mucho más que Smart Tap: el diagnóstico gratis mira toda la operación, no solo el club de lealtad.",
+      howTitle: "Cómo funciona",
+      steps: [
+        { title: "El cliente se identifica al pagar", body: "Con el POS conectado, la visita sale de la venta cuando el ticket llega al mínimo de comida que tú pusiste. El disco NFC de caja solo se usa si ese día no se puede conectar el POS." },
+        { title: "Queda la visita", body: "La visita queda anotada sola, sin que tu equipo la escriba a mano." },
+        { title: "Ves quién vuelve", body: "En tu panel ves quién viene, su última visita y cómo avanza en las recompensas. También ves lo que te dejó tu club." },
+        { title: "Decides cómo vender más y mejor", body: "Con esos datos decides a quién hablarle, a quién dar una recompensa y qué ofrecer." },
+      ],
+      whoTitle: "Para quién es",
+      who: "Smart Tap está pensado para dueños de restaurantes, cafés, panaderías con mesas y food trucks con clientes que vuelven. El texto le habla al dueño, no al comensal. Atendemos a dueños en Orlando, Kissimmee, Meadow Woods, Hunter's Creek y el resto de Osceola.",
+      priceTitle: "Precio",
+      priceLead: "Un solo plan, con los montos publicados en el sitio de Smart Tap.",
+      price: "$79/mes",
+      priceNote: "+ $199 de instalación + impuesto (una sola vez). Compromiso inicial de 3 meses.",
+      faqTitle: "Preguntas frecuentes",
+      faqs: [
+        { q: "¿Qué es Smart Tap?", a: "Smart Tap de Automate IT es un club de recompensas con NFC para restaurantes, cafés y panaderías. El cliente se identifica con su teléfono en la venta. Si el POS está conectado, la visita sale de esa venta y tú ves quién vuelve." },
+        { q: "¿El cliente tiene que instalar una app?", a: "No. Todo ocurre en el momento del pago, junto al POS. No pedimos que instale una app nueva." },
+        { q: "¿Cómo se identifica al cliente?", a: "El cliente se identifica con su teléfono en la venta. Si el POS está conectado, la visita sale de esa venta cuando cumple el mínimo de comida que puso el dueño. El disco NFC de caja solo se usa si ese día no se puede conectar el POS." },
+        { q: "¿Cuánto cuesta?", a: "$79 al mes, más $199 de instalación + impuesto una sola vez, con un compromiso inicial de 3 meses." },
+        { q: "¿Atienden en Orlando, Kissimmee, Meadow Woods y Hunter's Creek?", a: "Sí. Smart Tap está pensado para dueños en esas zonas, incluido el resto de Osceola. El horario de Automate IT es todos los días, de 9:00 a. m. a 6:00 p. m., hora de Nueva York." },
+        { q: "¿Smart Tap sustituye a mi POS?", a: "No. Smart Tap no es el POS. Trabaja en el momento del pago para que conozcas a quien ya entra y puedas vender más y mejor." },
+        { q: "¿Automate IT es solo Smart Tap?", a: "No. Smart Tap es un producto. Automate IT ayuda al dueño a entender dónde se traba el trabajo y a construir la mejora: proceso, datos, seguimiento o automatización, según la causa." },
+      ],
+      ctaDiag: "Empezar el diagnóstico gratis",
+      ctaProduct: "Ver Smart Tap en su sitio",
+      more: "Si también quieres revisar WhatsApp, el seguimiento o el cierre de caja, empieza por el diagnóstico. Un especialista de Automate IT o un especialista de Smart Tap puede recorrer el resultado contigo.",
+    };
+
+const productSchema = {
+  "@context": "https://schema.org",
+  "@type": "Product",
+  name: isEn ? "Smart Tap by Automate IT" : "Smart Tap de Automate IT",
+  description: copy.lead,
+  brand: { "@type": "Brand", name: "Automate IT" },
+  image: "https://yourbizupgraded.com/assets/smart-tap/smart-tap-logo.webp",
+  offers: {
+    "@type": "Offer",
+    url: canonical,
+    priceCurrency: "USD",
+    price: "79",
+    availability: "https://schema.org/InStock",
+    description: isEn
+      ? "$79/month + $199 installation + tax. Initial commitment of 3 months."
+      : "$79/mes + $199 de instalación + impuesto. Compromiso inicial de 3 meses.",
+    priceSpecification: [
+      {
+        "@type": "UnitPriceSpecification",
+        price: "79",
+        priceCurrency: "USD",
+        unitText: "MONTH",
+      },
+      {
+        "@type": "UnitPriceSpecification",
+        price: "199",
+        priceCurrency: "USD",
+        name: isEn ? "Installation" : "Instalación",
+      },
+    ],
+  },
+};
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: copy.faqs.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: { "@type": "Answer", text: item.a },
+  })),
+};
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    {
+      "@type": "ListItem",
+      position: 1,
+      name: isEn ? "Home" : "Inicio",
+      item: isEn ? "https://yourbizupgraded.com/en/" : "https://yourbizupgraded.com/",
+    },
+    {
+      "@type": "ListItem",
+      position: 2,
+      name: "Smart Tap",
+      item: canonical,
+    },
+  ],
+};
+---
+
+<script type="application/ld+json" is:inline set:html={jsonLd(productSchema)} />
+<script type="application/ld+json" is:inline set:html={jsonLd(faqSchema)} />
+<script type="application/ld+json" is:inline set:html={jsonLd(breadcrumbSchema)} />
+
+<main>
+  <article class="py-16 sm:py-24">
+    <div class="max-w-3xl mx-auto px-5 lg:px-8">
+      <p class="text-xs tracking-[0.28em] uppercase text-[var(--color-blue)] mb-4 font-semibold">
+        {copy.eyebrow}
+      </p>
+      <h1 class="font-heading text-3xl sm:text-5xl leading-tight mb-6">{copy.h1}</h1>
+      <p class="text-lg leading-relaxed text-[var(--color-text-secondary)] mb-8">{copy.lead}</p>
+      <img
+        src="/assets/smart-tap/smart-tap-logo-270.webp"
+        srcset="/assets/smart-tap/smart-tap-logo-270.webp 270w, /assets/smart-tap/smart-tap-logo.webp 540w"
+        sizes="(max-width: 640px) 210px, 270px"
+        alt={isEn ? "Smart Tap by Automate IT logo" : "Logo de Smart Tap de Automate IT"}
+        width="270"
+        height="157"
+        class="mb-10 h-auto w-[210px] sm:w-[270px]"
+        decoding="async"
+      />
+
+      <div class="flex flex-col sm:flex-row gap-3 mb-4">
+        <a
+          href={diagnostic}
+          class="inline-block rounded-md bg-[var(--color-blue)] text-white px-6 py-3 font-semibold text-center transition-colors duration-200 hover:bg-[var(--color-navy)]"
+        >
+          {copy.ctaDiag}
+        </a>
+        <a
+          href={productUrl}
+          class="inline-block rounded-md border border-[var(--color-blue)] text-[var(--color-blue)] px-6 py-3 font-semibold text-center transition-colors duration-200 hover:bg-[var(--color-bg-soft)]"
+        >
+          {copy.ctaProduct}
+        </a>
+      </div>
+      <p class="text-sm text-[var(--color-text-muted)] mb-12">{copy.more}</p>
+
+      <section class="mt-8">
+        <h2 class="font-heading text-2xl sm:text-3xl mb-8">{copy.howTitle}</h2>
+        <ol class="space-y-8">
+          {copy.steps.map((step, index) => (
+            <li class="border-l-2 border-[var(--color-cyan)] pl-5">
+              <h3 class="font-semibold mb-2">{index + 1}. {step.title}</h3>
+              <p class="text-[var(--color-text-secondary)] leading-relaxed">{step.body}</p>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section class="mt-16">
+        <h2 class="font-heading text-2xl sm:text-3xl mb-4">{copy.whoTitle}</h2>
+        <p class="text-[var(--color-text-secondary)] leading-relaxed">{copy.who}</p>
+      </section>
+
+      <section class="mt-16 rounded-lg border border-[var(--color-border)] p-6">
+        <h2 class="font-heading text-xl mb-3">{copy.priceTitle}</h2>
+        <p class="text-[var(--color-text-secondary)] leading-relaxed mb-3">{copy.priceLead}</p>
+        <p class="font-heading text-3xl mb-2">{copy.price}</p>
+        <p class="text-[var(--color-text-secondary)] leading-relaxed">{copy.priceNote}</p>
+      </section>
+
+      <section class="mt-16">
+        <h2 class="font-heading text-2xl sm:text-3xl mb-6">{copy.faqTitle}</h2>
+        <div class="divide-y divide-[var(--color-border)] border-y border-[var(--color-border)]">
+          {copy.faqs.map((item) => (
+            <details class="group py-4">
+              <summary class="cursor-pointer font-semibold text-base leading-snug list-none flex justify-between gap-4">
+                {item.q}
+                <span class="text-[var(--color-blue)]" aria-hidden="true">+</span>
+              </summary>
+              <p class="mt-3 text-base text-[var(--color-text-secondary)] leading-relaxed">{item.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+    </div>
+  </article>
+</main>

@@ -22,6 +22,7 @@
 const PAIRS: Array<[string, string]> = [
   ["/", "/en/"],
   ["/diagnostico", "/en/diagnostic"],
+  ["/smart-tap", "/en/smart-tap"],
   ["/quienes-somos", "/en/about"],
   ["/guia-operacion", "/en/operations-guide"],
   ["/blog", "/en/blog"],

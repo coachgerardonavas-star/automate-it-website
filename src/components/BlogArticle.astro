@@ -28,8 +28,7 @@ const blogPostingSchema = {
   headline: post.data.title,
   description: post.data.description,
   datePublished: post.data.pubDate.toISOString(),
-  // No hay fecha de revisión distinta: la única fecha del artículo es pubDate.
-  dateModified: post.data.pubDate.toISOString(),
+  dateModified: (post.data.dateModified ?? post.data.pubDate).toISOString(),
   inLanguage: post.data.lang === "en" ? "en-US" : "es-MX",
   author: {
     "@type": "Person",

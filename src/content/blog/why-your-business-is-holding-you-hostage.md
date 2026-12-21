@@ -1,6 +1,6 @@
 ---
 title: "Why your business is holding you hostage"
-description: "Your day starts putting out fires and ends putting out fires. It's not because you're a bad owner. It's because the work runs through you in places it shouldn't."
+description: "Your day starts putting out fires and ends the same way. The work still runs through you in places it shouldn't."
 pubDate: 2026-04-15
 lang: en
 author: Gerardo · Automate IT

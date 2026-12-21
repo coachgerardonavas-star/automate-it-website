@@ -3,6 +3,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import Nav from "../components/Nav.astro";
 import Footer from "../components/Footer.astro";
 import DiagnosticoForm from "../components/DiagnosticoForm.astro";
+import { jsonLd } from "../lib/jsonld";
 const lang = "es" as const;
 
 const title = "Diagnóstico gratis para tu negocio en Orlando | Automate IT";
@@ -24,7 +25,7 @@ const faqs = [
   },
   {
     q: "¿Atienden en español en Kissimmee, Meadow Woods y Hunter's Creek?",
-    a: "Sí, y también en Orlando. El horario es todos los días, de 9:00 a. m. a 6:00 p. m., hora de Nueva York. No publicamos una dirección de calle.",
+    a: "Sí, y también en Orlando y el resto de Osceola. El horario es todos los días, de 9:00 a. m. a 6:00 p. m., hora de Nueva York. No publicamos una dirección de calle.",
   },
   {
     q: "¿Tengo que contratar un plan después?",
@@ -35,16 +36,62 @@ const faqs = [
     a: "No. Hablamos de tu negocio en lenguaje claro. La tecnología, si hace falta, viene después y solo como medio.",
   },
 ];
+const canonical = "https://yourbizupgraded.com/diagnostico/";
+const orgRef = { "@id": "https://yourbizupgraded.com/#organization" };
+
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  name: "Diagnóstico gratuito de operaciones",
+  description,
+  provider: orgRef,
+  areaServed: [
+    { "@type": "City", name: "Orlando" },
+    { "@type": "City", name: "Kissimmee" },
+    { "@type": "AdministrativeArea", name: "Osceola County" },
+    { "@type": "State", name: "Florida" },
+  ],
+  serviceType: "Business Process Improvement",
+  offers: {
+    "@type": "Offer",
+    price: "0",
+    priceCurrency: "USD",
+    availability: "https://schema.org/InStock",
+    url: canonical,
+  },
+};
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: { "@type": "Answer", text: item.a },
+  })),
+};
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Inicio", item: "https://yourbizupgraded.com/" },
+    { "@type": "ListItem", position: 2, name: "Diagnóstico", item: canonical },
+  ],
+};
 ---
 
 <BaseLayout lang={lang} title={title} description={description}>
+  <script type="application/ld+json" is:inline set:html={jsonLd(serviceSchema)} />
+  <script type="application/ld+json" is:inline set:html={jsonLd(faqSchema)} />
+  <script type="application/ld+json" is:inline set:html={jsonLd(breadcrumbSchema)} />
   <Nav lang={lang} />
   <main class="min-h-[60vh] pt-10 pb-24">
     <div class="max-w-2xl mx-auto px-5 lg:px-8">
       <a href="/" class="inline-block text-sm text-[var(--color-text-muted)] hover:text-[var(--color-navy)] transition-colors mb-8">← Volver a la home</a>
       <header class="mb-8">
         <h1 class="font-heading text-3xl sm:text-5xl leading-tight mb-4">Diagnóstico gratuito para tu negocio en Orlando y Kissimmee</h1>
-        <p class="text-base sm:text-lg text-[var(--color-text-secondary)] leading-relaxed">Cuéntanos cómo trabaja hoy tu negocio y qué se complica cuando aumenta el trabajo. Revisamos el proceso, buscamos la causa y te decimos dónde se pierden clientes o información, y qué cambio convendría mirar primero para vender más y mejor. El diagnóstico es gratis y en español. Atendemos a dueños en Orlando, Kissimmee, Meadow Woods y Hunter's Creek, y también a distancia.</p>
+        <p class="text-base sm:text-lg text-[var(--color-text-secondary)] leading-relaxed">Cuéntanos cómo trabaja hoy tu negocio y qué se complica cuando aumenta el trabajo. Revisamos el proceso, buscamos la causa y te decimos dónde se pierden clientes o información, y qué cambio convendría mirar primero para vender más y mejor. El diagnóstico es gratis y en español. Atendemos a dueños en Orlando, Kissimmee, Meadow Woods, Hunter's Creek y el resto de Osceola, y también a distancia.</p>
       </header>
       <ul class="mb-6 space-y-3 text-base text-[var(--color-text-primary)] leading-relaxed">
         <li class="flex gap-3"><span class="text-[var(--color-blue)] font-semibold" aria-hidden="true">—</span><span>Sin costo.</span></li>

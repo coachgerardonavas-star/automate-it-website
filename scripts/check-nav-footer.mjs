@@ -57,7 +57,7 @@ try {
       for (const required of [
         ["tel:+14074049495", "(407) 404-9495"],
         ["mailto:automateit@yourbizupgraded.com", "automateit@yourbizupgraded.com"],
-        ["https://smarttap.yourbizupgraded.com/inicio", "Smart Tap"],
+        [isEnglishPage ? "/en/smart-tap/" : "/smart-tap/", "Smart Tap"],
       ]) {
         if (!hasLink(...required)) failures.push(`${relative}: footer missing link ${required[0]} (“${required[1]}”)`);
       }
@@ -66,9 +66,6 @@ try {
       }
 
       for (const { href, text } of footerLinks) {
-        if (/^\/(?:automatizacion\/(?:hvac-orlando|plomeria-orlando))\/?$/i.test(href)) {
-          failures.push(`${relative}: prohibited industry link in footer (${href})`);
-        }
         if (/^(?:\/(?:en\/)?#(?:agentes|agents|para-quien|who-its-for)|\/(?:en\/)?#(?:como-funciona|how-it-works))$/i.test(href)
           || /^(?:agentes|agents|para quién|para quien|who it's for)$/i.test(text)) {
           failures.push(`${relative}: old footer link “${text}” (${href})`);

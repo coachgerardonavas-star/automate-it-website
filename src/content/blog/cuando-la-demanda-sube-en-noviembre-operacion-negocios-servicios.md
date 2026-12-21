@@ -65,4 +65,4 @@ Antes de cambiar nada, vale la pena entender dónde está la fricción real en t
 
 Eso es exactamente lo que hacemos en el diagnóstico gratuito: miramos cómo se mueve el trabajo en tu negocio y encontramos dónde se pierde tiempo, información o dinero. Sin compromiso, sin propuesta de venta automática. Si hay algo que valga la pena resolver, te lo decimos. Si no lo hay, también.
 
-[Agenda tu diagnóstico gratuito en yourbizupgraded.com/diagnostico](https://yourbizupgraded.com/diagnostico)
+[Agenda tu diagnóstico gratuito en yourbizupgraded.com/diagnostico](/diagnostico/)

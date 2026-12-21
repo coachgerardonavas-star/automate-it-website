@@ -1,5 +1,7 @@
 ---
 import "../styles/global.css";
+import antonLatin400 from "@fontsource/anton/files/anton-latin-400-normal.woff2?url";
+import openSansLatin400 from "@fontsource/open-sans/files/open-sans-latin-400-normal.woff2?url";
 import { translations, type Lang } from "../i18n/translations";
 import { getAlternates } from "../i18n/alternates";
 import { jsonLd } from "../lib/jsonld";
@@ -153,6 +155,8 @@ const websiteSchema = {
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
     <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="preload" href={antonLatin400} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={openSansLatin400} as="font" type="font/woff2" crossorigin />
 
     {
       alternates && (
@@ -210,11 +214,15 @@ const websiteSchema = {
               s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
               document.head.appendChild(s);
             }
-            if (document.readyState === 'complete') {
-              setTimeout(loadGA, 2000);
-            } else {
-              window.addEventListener('load', function(){ setTimeout(loadGA, 2000); });
+            function scheduleGA(){
+              var start = function(){ setTimeout(loadGA, 4500); };
+              if (document.readyState === 'complete') start();
+              else window.addEventListener('load', start);
             }
+            scheduleGA();
+            ['pointerdown','keydown','touchstart'].forEach(function(evt){
+              window.addEventListener(evt, loadGA, { once: true, passive: true });
+            });
 
             // Único punto de envío de eventos de conversión del sitio.
             //
@@ -247,17 +255,49 @@ const websiteSchema = {
     {
       enableMetaPixel && (
         <script is:inline define:vars={{ META_PIXEL_ID }}>
-          // Cola oficial de Meta: queda disponible antes de cargar la librería.
-          (function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-          n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
-          n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
-          t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s);
-          })(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
-          try {
-            window.fbq('set', 'autoConfig', false, META_PIXEL_ID);
-            window.fbq('init', META_PIXEL_ID);
-            window.fbq('track', 'PageView');
-          } catch (_) {}
+          // El píxel (~214 KB) no entra en el camino crítico del LCP.
+          // La cola oficial queda armada al instante: PageView, Lead y Contact
+          // se encolan aunque fbevents.js todavía no haya llegado. La librería
+          // se pide después de load, en idle, o en la primera interacción
+          // (el mismo criterio que ya usa GA4), para no perder una conversión
+          // si alguien envía el diagnóstico y cierra la pestaña.
+          (function(){
+            if (window.fbq) return;
+            var n = window.fbq = function(){
+              n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
+            };
+            if (!window._fbq) window._fbq = n;
+            n.push = n;
+            n.loaded = !0;
+            n.version = '2.0';
+            n.queue = [];
+
+            var requested = false;
+            function loadPixel(){
+              if (requested) return;
+              requested = true;
+              var t = document.createElement('script');
+              t.async = true;
+              t.src = 'https://connect.facebook.net/en_US/fbevents.js';
+              var s = document.getElementsByTagName('script')[0];
+              s.parentNode.insertBefore(t, s);
+            }
+            function schedulePixel(){
+              var start = function(){ setTimeout(loadPixel, 5000); };
+              if (document.readyState === 'complete') start();
+              else window.addEventListener('load', start);
+            }
+            schedulePixel();
+            ['pointerdown','keydown','touchstart'].forEach(function(evt){
+              window.addEventListener(evt, loadPixel, { once: true, passive: true });
+            });
+
+            try {
+              window.fbq('set', 'autoConfig', false, META_PIXEL_ID);
+              window.fbq('init', META_PIXEL_ID);
+              window.fbq('track', 'PageView');
+            } catch (_) {}
+          })();
         </script>
       )
     }
