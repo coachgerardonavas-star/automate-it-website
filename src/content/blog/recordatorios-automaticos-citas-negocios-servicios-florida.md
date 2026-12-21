@@ -64,7 +64,7 @@ Con recordatorios automaticos que reducen la tasa al 5%:
 - Ingreso no capturado por semana: $160
 - Diferencia anual recuperada: **$24,960**
 
-Los recordatorios no se venden sueltos: son una de las cosas que hace un Asistente, que cuesta $200 al mes mas la incorporacion. Frente a los $24,960 de arriba, el sistema se paga con el primer mes recuperado.
+El diagnóstico permite comparar el ingreso que potencialmente puedes recuperar con la inversión necesaria para resolver los no-shows.
 
 Ese no es un numero de marketing. Es aritmetica.
 

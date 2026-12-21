@@ -73,7 +73,7 @@ Si contrataste personal temporal en enero, despídelo con respeto en abril. Si p
 
 ### 4. Considerar automatización como gasto fijo más bajo que personal adicional
 
-Un Asistente digital que se encarga de contestar y agendar cuesta $200/mes. Un recepcionista bilingüe de medio tiempo en Florida cuesta más de $1,500/mes. Cuando llega mayo y tienes que elegir qué gastos cortar, el sistema automatizado sigue funcionando — sin drama, sin indemnización, sin culpa.
+Cuando contestar y agendar consume buena parte de la jornada, conviene medir ese tiempo y compararlo con el costo de una solución a medida. En el diagnóstico definimos qué tareas resolver y cuánto valor puede recuperar el negocio, incluso en temporada baja.
 
 La automatización no solo te ayuda en temporada alta. Te salva en temporada baja.
 

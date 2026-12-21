@@ -23,8 +23,8 @@ cambios", "no cambies nada", "déjalo como está", "verbatim", "publícalo así"
 
 Automate IT: empresa Florida que vende automatización de comunicación con IA
 (agentes de voz, WhatsApp, CRM) a pequeños negocios hispanos.
-Planes: Asistente $1,000 + $200/mes · Estratega $2,000 + $400/mes · Manager $3,000 + $600/mes.
-No compras software — incorporas a alguien que hace el trabajo. El plan no es el SOW.
+Servicios a medida: cotización después del diagnóstico según alcance, tamaño del negocio y valor económico esperado. Smart Tap es el único producto con tarifa establecida.
+No compras software — incorporas a alguien que hace el trabajo. El SOW define alcance, inversión y condiciones.
 Sitio: yourbizupgraded.com
 
 POSICIONAMIENTO CENTRAL:

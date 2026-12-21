@@ -164,27 +164,14 @@ Reglas estrictas del verde lima `#AADD00`: solo en estados "En vivo", "Activo", 
 3. **Dolor** (`#el-dolor`, `SeccionDolor.astro`) — ⚠️ contiene el IntersectionObserver global.
 4. **Cómo funciona** (`#como-funciona`) — Timeline 4 pasos: Diagnóstico → Propuesta → Setup → Go-live.
 5. **Agentes en acción** (`#agentes`) — terminal con typewriter CSS-only.
-6. **Planes y canales** (`#planes`, `SeccionServicios.astro`) — único anchor de precios.
+6. **Propuesta a medida** (se conserva el anchor de compatibilidad #planes); sin catálogo de precios.
 7. **FAQ** (`#faq`, `SeccionPaquetes.astro` — conserva el nombre por histórico).
 8. **Para quién** (`#para-quien`).
 9. **CTA final** (`#cta-form`).
 10. **Footer** — email, switcher de idioma, links legales (noindex hasta revisión legal).
 
-### Catálogo — tres planes (fuente de verdad: `Manual_de_Pricing.md` en ADN/Drive)
-> ⚠️ Hasta el 20-sep-2026 esta sección describía un catálogo muerto (Starter $99/mes, Professional $179/mes y módulos de canal Voz/WhatsApp/Messenger/CRM). Ese catálogo no existe. Si algún archivo del repo todavía lo menciona, está desactualizado.
-
-| Plan | La frase | Incorporación | Mensual |
-|---|---|---|---|
-| **Asistente** | Hace por ti. | $1,000 | $200/mes |
-| **Estratega** | Piensa contigo. | $2,000 | $400/mes |
-| **Manager** | Coordina para ti. | $3,000 | $600/mes |
-
-- **Regla mnemotécnica:** la mensualidad es siempre el 20% de la incorporación. Cada escalón sube +$1,000 de instalación y +$200 de mensualidad.
-- **Compra sin mensualidad:** Asistente $2,500 · Estratega $5,000 · Manager $7,500. Deliberadamente por encima de incorporación + 3 meses.
-- **Condiciones:** 50% al firmar · 50% al pasar la Revisión de Aceptación · primera mensualidad a los 30 días del arranque · compromiso mínimo 3 meses · garantía 7 días o hasta el arranque en vivo.
-- **El plan no es el SOW.** El plan fija el nivel de intervención; el SOW fija el trabajo exacto. Nada es exigible hasta estar en el SOW firmado.
-- **El sitio ya no vende por autoservicio.** El CTA de cada plan lleva al diagnóstico (ver `SeccionServicios.astro`).
-- **Precios en el sitio:** `translations.ts` → `servicios.plans`. ES y EN juntos, siempre.
+### Propuestas personalizadas (vigente desde 21-dic-2026)
+El catálogo de servicios con precios fijos está retirado por decisión del CEO. El diagnóstico define qué se necesita, el tamaño y la situación económica del negocio, el valor esperado y el alcance; la propuesta y el SOW establecen la inversión y las condiciones. No se cotizan servicios generales con un precio preestablecido. Smart Tap es el único producto con tarifas establecidas. El sitio no vende servicios generales por autoservicio: ofrece el diagnóstico.
 
 ### Ofertas de entrada — una sola puerta por prospecto, elegida por origen
 | Puerta | Precio | Para quién |
@@ -241,3 +228,9 @@ Instalados bajo `.claude/skills/` como contexto de diseño del proyecto. Auto-de
 
 ## Fuente de verdad
 Antes de tocar el sitio, leer en orden: 1) `WEBSITE_BRIEF.md` · 2) Manual de Marca (PDF) · 3) este `CLAUDE.md`. Si el código contradice el brief, **el brief gana** salvo que el CEO lo actualice.
+
+## Comercialización vigente (21-dic-2026)
+El CEO retiró los paquetes de servicios con precio fijo. Cotizar los servicios a medida después de un diagnóstico del negocio, considerando alcance, tamaño y valor económico estimado. Smart Tap es el único producto con tarifas establecidas. Conservar contratos e integraciones históricas de cobro sin exponer las ofertas retiradas.
+
+## Glasswing Shield
+En cada cambio de superficie externa, leer docs/security/GLASSWING_SHIELD.md, mantener docs/security/CONTROL_MATRIX.md y ejecutar el Secure Build Gate aplicable antes de producción. No presentar controles no verificados como aprobados ni cambiar seguridad para obtener un resultado verde.

@@ -92,22 +92,7 @@ Paleta oficial:
 - Base: #FFFFFF
 - Fondo oscuro: #050A18
 
-Catálogo — tres planes, actualizado 20-sep-2026 (fuente de verdad: `Manual_de_Pricing.md` en ADN/Drive; en el repo, `src/i18n/translations.ts` → `servicios.plans`). El modelo viejo de "plan base + módulos de canal" (Starter/Professional + Voz Retell AI/WhatsApp/Messenger/CRM) **está muerto** — no lo menciones en ningún post, quedó retirado del sitio.
-
-No compras software. Incorporas a alguien que hace el trabajo — tres miembros, según cuánto quieras delegar.
-
-| Plan | La frase | Incorporación | Mensual |
-|---|---|---|---|
-| **Asistente** | Hace por ti. Se encarga de un proceso completo de tu negocio, de principio a fin. | $1,000 | $200/mes |
-| **Estratega** | Piensa contigo. Hasta tres procesos conectados, y ya toma decisiones repetitivas solo. | $2,000 | $400/mes |
-| **Manager** | Coordina para ti. Lleva una operación completa y sabe en qué punto va cada caso. | $3,000 | $600/mes |
-
-- Regla mnemotécnica: la mensualidad es siempre el 20% de la incorporación. Cada escalón sube +$1,000 de instalación y +$200 de mensualidad.
-- Compra sin mensualidad: Asistente $2,500 · Estratega $5,000 · Manager $7,500.
-- Condiciones: 50% al firmar · 50% al pasar la Revisión de Aceptación · primera mensualidad a los 30 días del arranque · compromiso mínimo 3 meses · garantía 7 días o hasta el arranque en vivo.
-- **El plan no es el SOW.** El plan fija el nivel de intervención; el SOW fija el trabajo exacto. No prometas alcance específico en un post — eso se define en el diagnóstico.
-- **El sitio ya no vende por autoservicio.** Nunca cierres un post con "compra aquí" — el CTA siempre es al diagnóstico gratuito (`/diagnostico`), nunca directo a un plan.
-- No existe HIPAA-compliance ni un plan específico para salud en el catálogo vigente — no lo menciones a menos que ADN lo confirme.
+Oferta vigente: se define una propuesta a medida después del diagnóstico. No hay paquetes de servicios ni tarifas fijas generales. Considera el alcance, el tamaño del negocio y el valor económico que la mejora puede aportar. Smart Tap es el único producto con precio establecido; omite precios de Smart Tap en correos de prospección. No prometas un alcance específico en un post ni uses compra directa para servicios generales: el CTA es el diagnóstico.
 
 PERFIL DEL FUNDADOR — MATERIAL AUTORIZADO
 Gerardo Navas. Venezolano. Más de 10 años en Florida. Llegó sin red ni contactos, construyendo desde cero. Se capacitó como Data Analyst y fundó Automate IT en vez de buscar empleo. La conversación que lo activó fue con su esposa — ella lo empujó a apostar por algo propio.
