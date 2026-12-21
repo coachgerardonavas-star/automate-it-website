@@ -27,6 +27,7 @@ interface Props {
 
 const { v } = Astro.props;
 const canonical = `https://yourbizupgraded.com/automatizacion/${v.slug}/`;
+const otherVerticals = verticales.filter((item) => item.slug !== v.slug);
 
 const orgRef = { "@id": "https://yourbizupgraded.com/#organization" };
 
@@ -41,6 +42,8 @@ const serviceSchema = {
   provider: orgRef,
   areaServed: [
     { "@type": "City", name: "Orlando" },
+    { "@type": "City", name: "Kissimmee" },
+    { "@type": "AdministrativeArea", name: "Osceola County" },
     { "@type": "State", name: "Florida" },
   ],
   serviceType: "Business Process Improvement",
@@ -157,6 +160,24 @@ const breadcrumbSchema = {
             Empezar el diagnóstico
           </a>
         </section>
+
+        <nav class="mt-16" aria-label="Otras industrias">
+          <h2 class="font-heading text-xl mb-4">Otras industrias</h2>
+          <ul class="space-y-2 text-[var(--color-text-secondary)]">
+            {
+              otherVerticals.map((item) => (
+                <li>
+                  <a
+                    href={`/automatizacion/${item.slug}/`}
+                    class="text-[var(--color-blue)] font-semibold hover:underline"
+                  >
+                    {item.titulo}
+                  </a>
+                </li>
+              ))
+            }
+          </ul>
+        </nav>
       </div>
     </article>
   </main>

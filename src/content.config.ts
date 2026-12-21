@@ -18,6 +18,8 @@ const blog = defineCollection({
     seoTitle: z.string().optional(),
     description: z.string(),
     pubDate: z.coerce.date(),
+    /** Fecha de revisión. Si no está, el schema usa pubDate. */
+    dateModified: z.coerce.date().optional(),
     lang: z.enum(["es", "en"]),
     author: z.string().default("Gerardo · Automate IT"),
     tags: z.array(z.string()).default([]),

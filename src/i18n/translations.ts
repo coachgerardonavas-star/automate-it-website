@@ -621,6 +621,10 @@ export const translations = {
         // páginas que solo existen en español.
         { label: "Para empresas de HVAC", href: "/automatizacion/hvac-orlando/" },
         { label: "Para plomeros", href: "/automatizacion/plomeria-orlando/" },
+        { label: "Para restaurantes", href: "/automatizacion/restaurantes-orlando/" },
+        { label: "Para empresas de limpieza", href: "/automatizacion/limpieza-orlando/" },
+        { label: "Para empresas de techos", href: "/automatizacion/techos-orlando/" },
+        { label: "Smart Tap", href: "/smart-tap/" },
         { label: "Privacidad", href: "/privacy-policy/" },
         { label: "Términos", href: "/terms/" },
       ],

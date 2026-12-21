@@ -37,13 +37,14 @@ function blogLastmodByPath() {
     if (/^draft:\s*true\s*$/m.test(fm)) continue;
     const pub = fm.match(/^pubDate:\s*(\d{4}-\d{2}-\d{2})/m)?.[1];
     if (!pub) continue;
+    const modified = fm.match(/^dateModified:\s*(\d{4}-\d{2}-\d{2})/m)?.[1] ?? pub;
     const lang = fm.match(/^lang:\s*([a-z]+)/m)?.[1] ?? "es";
     const slug = file.replace(/\.mdx?$/, "");
     const path = lang === "en" ? `/en/blog/${slug}/` : `/blog/${slug}/`;
-    byPath.set(path, pub);
+    byPath.set(path, modified);
     if (lang === "en") {
-      if (pub > newestEn) newestEn = pub;
-    } else if (pub > newestEs) newestEs = pub;
+      if (modified > newestEn) newestEn = modified;
+    } else if (modified > newestEs) newestEs = modified;
   }
   if (newestEs) byPath.set("/blog/", newestEs);
   if (newestEn) byPath.set("/en/blog/", newestEn);

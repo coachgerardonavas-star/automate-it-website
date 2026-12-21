@@ -90,6 +90,24 @@ const pageCopy = lang === "en"
     </div>
   </section>
 
+  {lang === "es" && (
+    <section class="section shell industries" aria-labelledby="industrias-titulo">
+      <div class="section-intro">
+        <p class="eyebrow">POR INDUSTRIA</p>
+        <h2 id="industrias-titulo">Dónde se traba el trabajo, según el oficio</h2>
+        <p>Páginas para dueños en Orlando, Kissimmee y Osceola. El diagnóstico es el mismo punto de partida; las fricciones cambian con el negocio.</p>
+      </div>
+      <ul class="industry-list">
+        <li><a href="/automatizacion/hvac-orlando/">HVAC</a></li>
+        <li><a href="/automatizacion/plomeria-orlando/">Plomería</a></li>
+        <li><a href="/automatizacion/restaurantes-orlando/">Restaurantes</a></li>
+        <li><a href="/automatizacion/limpieza-orlando/">Limpieza</a></li>
+        <li><a href="/automatizacion/techos-orlando/">Techos</a></li>
+        <li><a href="/smart-tap/">Smart Tap de Automate IT</a></li>
+      </ul>
+    </section>
+  )}
+
   <section class="section shell fit">
     <article><h2>{t.fit.title}</h2><ul>{t.fit.good.map((item) => <li><span>✓</span>{item}</li>)}</ul></article>
     <article class="muted"><h2>{t.fit.avoidTitle}</h2><ul>{t.fit.avoid.map((item) => <li><span>—</span>{item}</li>)}</ul></article>
@@ -129,6 +147,7 @@ const pageCopy = lang === "en"
   @media(max-width:850px){.hero{padding-block:70px 30px}.hero :is(h1,h2){font-size:48px;line-height:1.16}.steps{grid-template-columns:1fr 1fr}.steps article:nth-child(2){border-right:0}.steps article:nth-child(-n+2){border-bottom:1px solid #dce2ea}.case-grid{grid-template-columns:1fr 1fr}.case-grid .case-card{grid-column:auto!important}.plan{grid-template-columns:1fr 1fr}.plan>a{grid-column:1/-1;justify-self:start}.about{gap:45px}.faq{grid-template-columns:1fr;gap:42px}}
   @media(max-width:600px){.shell{width:min(100% - 30px,1180px)}.hero{padding-block:54px 24px}.hero .eyebrow{margin-bottom:22px}.hero :is(h1,h2){font-size:38px;line-height:1.14;letter-spacing:-.025em}.lead{font-size:17px;max-width:34rem;margin:26px 0 28px}.hero-actions{align-items:stretch;flex-direction:column;gap:18px}.hero-actions .button{width:100%}.brand-statement{padding:58px 0}.brand-statement-copy{font-size:34px}.ticker{justify-content:flex-start}.section{padding-block:76px}.section.problem{padding-top:30px}.section-intro h2,.about h2,.final-cta h2{font-size:36px}.three-grid{grid-template-columns:1fr;margin-top:38px}.plain-card h3{margin-top:20px}.case-grid{grid-template-columns:1fr;margin-top:38px}.case-closing{font-size:17px;margin-top:38px;padding-top:28px}.steps{grid-template-columns:1fr;border-radius:18px}.steps article{min-height:auto;border-right:0!important;border-bottom:1px solid #dce2ea!important}.steps article:last-child{border-bottom:0!important}.steps h3{margin-top:24px}.plan{grid-template-columns:1fr;padding:28px 24px;gap:24px}.plan>a{grid-column:auto}.fit{grid-template-columns:1fr}.fit article{padding:32px 25px}.fit h2{font-size:29px}.about{grid-template-columns:1fr;gap:48px}.portrait{width:88%;margin:auto}.faq-list summary{font-size:16px}.final-cta{padding:76px 0}}
 
+  .industries .industry-list{display:flex;flex-wrap:wrap;gap:12px;list-style:none;padding:0;margin:36px 0 0}.industries .industry-list a{display:inline-flex;align-items:center;min-height:44px;padding:10px 16px;border:1px solid #dbe8f3;border-radius:12px;color:#0052cc;font-weight:700;text-decoration:none}.industries .industry-list a:hover{border-color:#0052cc}
   #diseno-web{scroll-margin-top:24px}
   .portfolio-service{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:28px;padding:clamp(24px,5vw,54px);border:1px solid #dbe8f3;border-radius:24px;background:linear-gradient(120deg,#fff 20%,#edf8fb)}
   .portfolio-service h2{max-width:25ch}.portfolio-service p:not(.eyebrow){max-width:50ch;margin-top:14px;line-height:1.55;color:#42546d}

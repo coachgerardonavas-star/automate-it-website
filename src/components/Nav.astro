@@ -7,6 +7,7 @@ const { lang = "es" } = Astro.props;
 const t = translations[lang].home2026;
 const root = lang === "en" ? "/en" : "";
 const diagnostic = lang === "en" ? "/en/diagnostic/" : "/diagnostico/";
+const smartTap = lang === "en" ? "/en/smart-tap/" : "/smart-tap/";
 const currentPath = Astro.url.pathname;
 const esHref = switchLangPath(currentPath, "es");
 const enHref = switchLangPath(currentPath, "en");
@@ -14,10 +15,10 @@ const enHref = switchLangPath(currentPath, "en");
 
 <header class="site-nav">
   <a class="brand" href={`${root}/`} aria-label="Automate IT">
-    <img src="/assets/logo-lockup.webp" width="1084" height="246" alt="Automate IT — Your Biz. Upgraded." />
+    <img src="/assets/logo-lockup.webp" width="570" height="129" alt="Automate IT — Your Biz. Upgraded." decoding="async" />
   </a>
   <nav aria-label={lang === "en" ? "Main" : "Principal"}>
-    <a href={`${root}/#como-funciona`}>{t.nav.how}</a><a href={`${root}/#planes`}>{t.nav.plans}</a><a href={`${root}/#quienes-somos`}>{t.nav.about}</a><a href="https://catalogo.yourbizupgraded.com/" hreflang="es">{lang === "en" ? "Portfolio" : "Portafolio"}</a><a href={`${root}/blog/`}>{t.nav.blog}</a>
+    <a href={`${root}/#como-funciona`}>{t.nav.how}</a><a href={`${root}/#planes`}>{t.nav.plans}</a><a href={smartTap}>Smart Tap</a><a href={`${root}/#quienes-somos`}>{t.nav.about}</a><a href="https://catalogo.yourbizupgraded.com/" hreflang="es">{lang === "en" ? "Portfolio" : "Portafolio"}</a><a href={`${root}/blog/`}>{t.nav.blog}</a>
   </nav>
   <div class="nav-actions">
     <div class="lang-toggle lang-toggle--bar" data-active={lang} role="group" aria-label={lang === "en" ? "Language switch" : "Selector de idioma"}>
@@ -31,7 +32,7 @@ const enHref = switchLangPath(currentPath, "en");
   <details class="mobile-menu">
     <summary aria-label={lang === "en" ? "Open menu" : "Abrir menú"}><span></span><span></span><span></span></summary>
     <nav aria-label={lang === "en" ? "Mobile navigation" : "Navegación móvil"}>
-      <a href={`${root}/#como-funciona`}>{t.nav.how}</a><a href={`${root}/#planes`}>{t.nav.plans}</a><a href={`${root}/#quienes-somos`}>{t.nav.about}</a><a href="https://catalogo.yourbizupgraded.com/" hreflang="es">{lang === "en" ? "Portfolio" : "Portafolio"}</a><a href={`${root}/blog/`}>{t.nav.blog}</a>
+      <a href={`${root}/#como-funciona`}>{t.nav.how}</a><a href={`${root}/#planes`}>{t.nav.plans}</a><a href={smartTap}>Smart Tap</a><a href={`${root}/#quienes-somos`}>{t.nav.about}</a><a href="https://catalogo.yourbizupgraded.com/" hreflang="es">{lang === "en" ? "Portfolio" : "Portafolio"}</a><a href={`${root}/blog/`}>{t.nav.blog}</a>
       <div class="lang-toggle lang-toggle--menu" data-active={lang} role="group" aria-label={lang === "en" ? "Language switch" : "Selector de idioma"}>
         <span class="lang-toggle-pill" aria-hidden="true"></span>
         {lang === "es" ? <span class="lang-toggle-option is-active" aria-current="true"><img src="https://flagcdn.com/ve.svg" width="16" height="12" alt="VE" class="lang-toggle-flag" /><span>ES</span></span> : <a href={esHref} class="lang-toggle-option"><img src="https://flagcdn.com/ve.svg" width="16" height="12" alt="VE" class="lang-toggle-flag" /><span>ES</span></a>}
@@ -43,7 +44,7 @@ const enHref = switchLangPath(currentPath, "en");
 
 <style>
   .site-nav{height:82px;display:flex;align-items:center;gap:38px;width:min(1220px,calc(100% - 40px));margin:auto;border-bottom:1px solid #e5e8ee;background:#fff}
-  .brand{display:block;width:190px}.brand img{display:block;width:100%;height:auto}.site-nav>nav{display:flex;gap:28px;margin-left:auto;font-size:14px;font-weight:600;color:#344563}.site-nav>nav a:hover{color:#0052cc}.nav-actions{display:flex;align-items:center;gap:14px}
+  .brand{display:block;width:190px}.brand img{display:block;width:100%;height:auto}.site-nav>nav{display:flex;gap:20px;margin-left:auto;font-size:14px;font-weight:600;color:#344563}.site-nav>nav a:hover{color:#0052cc}.nav-actions{display:flex;align-items:center;gap:14px}
   .mobile-menu{display:none;position:relative}.mobile-menu summary{display:grid;gap:4px;padding:10px;cursor:pointer;list-style:none}.mobile-menu summary::-webkit-details-marker{display:none}.mobile-menu summary span{display:block;width:22px;height:2px;background:#0a0e1a;border-radius:2px}.mobile-menu nav{position:absolute;right:0;top:48px;z-index:20;display:grid!important;min-width:210px;padding:12px;background:#fff;border:1px solid #dfe5ee;border-radius:14px;box-shadow:0 16px 40px rgba(20,39,74,.16)}.mobile-menu nav>a{padding:11px 12px;border-radius:8px}.mobile-menu nav>a:hover{background:#f3f6fa}
   .lang-toggle{position:relative;display:inline-flex;align-items:center;background:rgba(0,82,204,.06);border:1px solid rgba(0,153,187,.3);border-radius:10px;overflow:hidden;cursor:pointer;transition:border-color .2s ease,box-shadow .2s ease}.lang-toggle:hover{border-color:#0099bb;box-shadow:0 0 16px rgba(0,153,187,.15)}.lang-toggle::before{content:"";position:absolute;top:0;left:-100%;width:50%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.12),transparent);animation:shineLoop 3s ease-in-out infinite;pointer-events:none;z-index:2}
   @keyframes shineLoop{0%{left:-80%}50%{left:120%}100%{left:120%}}.lang-toggle-pill{position:absolute;top:3px;left:3px;height:calc(100% - 6px);width:calc(50% - 3px);background:#0052cc;border-radius:7px;box-shadow:0 0 8px rgba(0,82,204,.6);transition:transform .28s cubic-bezier(.4,0,.2,1);z-index:0}.lang-toggle[data-active="en"] .lang-toggle-pill{transform:translateX(calc(100% + 3px))}
