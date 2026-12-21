@@ -18,7 +18,7 @@ export const translations = {
       "Automatización para dueños hispanos en Orlando, Kissimmee, Meadow Woods y Hunter's Creek. Vende más y mejor. Diagnóstico gratis, en español.",
 
     home2026: {
-      nav: { how: "Cómo funciona", plans: "Planes", about: "Quiénes somos", blog: "Blog", diagnostic: "Diagnóstico" },
+      nav: { how: "Cómo funciona", plans: "Propuesta", about: "Quiénes somos", blog: "Blog", diagnostic: "Diagnóstico" },
       hero: {
         eyebrow: "MEJORA OPERATIVA PARA NEGOCIOS EN CRECIMIENTO",
         h1Line1: "Creamos sistemas para que tomes el control de tu",
@@ -96,14 +96,10 @@ export const translations = {
         ],
       },
       plans: {
-        eyebrow: "FORMAS DE TRABAJAR JUNTOS",
-        title: "Elige cómo quieres que te acompañemos.",
-        items: [
-          { name: "Asistente", tag: "Un flujo esencial", body: "Para resolver una tarea repetitiva y liberar tiempo rápidamente.", bullets: ["Un proceso priorizado", "Implementación y pruebas", "Acompañamiento inicial"] },
-          { name: "Estratega", tag: "Varios puntos conectados", body: "Para ordenar una parte completa de la operación y conectar sus herramientas.", bullets: ["Mapa operativo", "Flujos coordinados", "Panel de seguimiento"] },
-          { name: "Manager", tag: "Mejora continua", body: "Para delegar la evolución de tus sistemas y procesos mes a mes.", bullets: ["Prioridades mensuales", "Optimización continua", "Soporte operativo"] },
-        ],
-        cta: "Hablar sobre mi operación",
+        eyebrow: "PROPUESTA A MEDIDA",
+        title: "Cada negocio necesita una solución distinta.",
+        items: [{ name: "Una propuesta para tu operación", tag: "A partir de tu diagnóstico", body: "Primero entendemos tu negocio, su tamaño y dónde pierde tiempo, dinero o clientes. Después definimos el alcance y la inversión según el valor que la mejora pueda aportar.", bullets: ["Alcance y entregables claros", "Inversión según los resultados esperados", "Resultados que podemos medir contigo"] }],
+        cta: "Comenzar diagnóstico",
       },
       fit: {
         title: "Esto funciona mejor cuando…",
@@ -141,7 +137,7 @@ export const translations = {
       links: [
         { label: "Cómo funciona", href: "/#como-funciona" },
         { label: "Agentes", href: "/#agentes" },
-        { label: "Planes", href: "/#planes" },
+        { label: "Propuesta", href: "/#planes" },
         { label: "Para quién", href: "/#para-quien" },
         { label: "Blog", href: "/blog/" },
       ],
@@ -149,7 +145,7 @@ export const translations = {
     },
 
     hero: {
-      eyebrow: "Un miembro digital para tu equipo · Desde $200/mes",
+      eyebrow: "Un miembro digital para tu equipo",
       h1Line1: "Creamos sistemas para que tomes el control de tu",
       h1Line2: "negocio.",
       // Frases del typewriter: la palabra final rota entre las áreas donde
@@ -353,89 +349,12 @@ export const translations = {
     },
 
     servicios: {
-      eyebrow: "Tu equipo digital",
-      titleLine1: "No compras software.",
-      titleLine2: "Incorporas a alguien que hace el trabajo.",
-      subtitle:
-        "Tres miembros, según cuánto quieras delegar. El primero hace. El segundo además decide. El tercero además coordina.",
-      planDiagnosticHint:
-        "¿No sabes cuál te toca? El diagnóstico te lo dice — es gratis.",
-      plans: [
-        {
-          sku: "ASISTENTE",
-          name: "Asistente",
-          badge: "",
-          price: "$200",
-          priceUnit: "/mes",
-          setup: "Incorporación: $1,000",
-          description: "Hace por ti. Se encarga de un proceso completo de tu negocio, de principio a fin.",
-          features: [
-            "Contesta cuando tú no puedes",
-            "Agenda sin que lo escribas dos veces",
-            "Guarda cada contacto donde debe quedar",
-            "Recuerda y da seguimiento por ti",
-            "Sigue tus reglas — no decide por su cuenta",
-          ],
-        },
-        {
-          sku: "ESTRATEGA",
-          name: "Estratega",
-          badge: "",
-          price: "$400",
-          priceUnit: "/mes",
-          setup: "Incorporación: $2,000",
-          description: "Piensa contigo. Hasta tres procesos conectados, y ya toma decisiones repetitivas solo.",
-          features: [
-            "Todo lo que hace el Asistente",
-            "Decide a quién atender primero",
-            "Manda cada caso a la persona correcta",
-            "Detecta lo que se sale de lo normal",
-            "Te avisa cuando algo necesita tu criterio",
-          ],
-        },
-        {
-          sku: "MANAGER",
-          name: "Manager",
-          badge: "",
-          price: "$600",
-          priceUnit: "/mes",
-          setup: "Incorporación: $3,000",
-          description: "Coordina para ti. Lleva una operación completa y sabe en qué punto va cada caso.",
-          features: [
-            "Todo lo que hace el Estratega",
-            "Lleva cada caso de principio a fin",
-            "Coordina entre personas, zonas o sedes",
-            "Vigila plazos y actúa antes de que venzan",
-            "Te reporta el estado sin que se lo pidas",
-          ],
-        },
-      ],
-      examplesEyebrow: "¿Cuál me toca?",
-      examples: [
-        {
-          label: "«Hay cosas que solo puedo hacer yo»",
-          detail: "Trabajo repetitivo que depende de que estés disponible",
-          total: "Asistente",
-        },
-        {
-          label: "«No sé a quién atender primero»",
-          detail: "Te llegan más contactos de los que puedes priorizar a mano",
-          total: "Estratega",
-        },
-        {
-          label: "«Se me descoordina la operación»",
-          detail: "Varios procesos y varias personas, y nadie ve el estado completo",
-          total: "Manager",
-        },
-      ],
+      eyebrow: "Tu propuesta a medida",
+      titleLine1: "Primero entendemos tu negocio.",
+      titleLine2: "Después diseñamos la solución.",
+      subtitle: "El alcance y la inversión se definen a partir del diagnóstico, el tamaño de tu negocio y el valor que podemos aportar.",
       cta: "Agenda tu diagnóstico gratuito",
-      ctaHint: "El diagnóstico te dice cuál necesitas primero — lo hagas con nosotros o no.",
-      checkoutLabel: "Empezar por aquí",
-      // checkoutLoading/checkoutError quedan sin uso desde el 5-ago-2026: el
-      // botón dejó de disparar checkout y ahora lleva al diagnóstico. Se
-      // conservan por si vuelve el autoservicio.
-      checkoutLoading: "Procesando...",
-      checkoutError: "Hubo un problema. Intenta de nuevo.",
+      ctaHint: "Conoce qué mejora tiene sentido para tu operación.",
     },
 
     bit: {
@@ -474,50 +393,8 @@ export const translations = {
       eyebrow: "Preguntas frecuentes",
       title: "Lo que siempre preguntan",
       faqs: [
-        {
-          q: "¿Puedo empezar por lo más chico?",
-          a: "Sí, y es lo normal. Casi todos empiezan con un Asistente ($1,000 de incorporación + $200/mes) encargándose de un solo proceso. Cuando el negocio pide más, se sube de nivel — no se compran piezas sueltas.",
-        },
-        {
-          q: "¿Qué pasa si supero los 300 minutos o mensajes?",
-          a: "Se facturan bloques adicionales de 300 unidades. Voz: $35. WhatsApp: $25. CRM: $20. Siempre bloque completo, nunca fracciones.",
-        },
-        {
-          q: "¿El setup fee es reembolsable?",
-          a: "No. Cubre la configuración, la conexión a tus herramientas y las pruebas hasta dejarlo funcionando. Se paga 50% al firmar y 50% cuando la instalación termina.",
-        },
-        {
-          q: "¿Puedo cancelar cuando quiera?",
-          a: "Los primeros 90 días no son cancelables. Del día 91 en adelante, cancelas con 30 días de aviso escrito sin penalidad.",
-        },
-        {
-          q: "¿Trabajan con consultorios o negocios que manejan información de pacientes?",
-          a: "No es lo que vendemos por defecto, pero sí se puede. Un negocio que maneja información de salud necesita acuerdos firmados (BAA) con cada proveedor que toque esos datos, así que el sistema se monta sobre herramientas que los firmen y los firmamos antes de tocar un solo dato de pacientes. Eso cambia qué plataformas usamos, no el precio. Si es tu caso, escríbenos y lo evaluamos contigo antes de proponerte nada.",
-        },
-        {
-          q: "¿Puedo subir de nivel después?",
-          a: "Sí, cuando quieras. Se sube de nivel cuando el sistema tiene que empezar a decidir o a coordinar algo que hoy no hace — no cuando quieres más herramientas. La diferencia de incorporación se cotiza aparte y la mensualidad nueva arranca en el siguiente ciclo.",
-        },
-        {
-          q: "¿El sistema de IA escucha o guarda mis conversaciones con clientes?",
-          a: "No. Automate IT no almacena ni tiene acceso al contenido de las conversaciones. Los datos de llamadas y mensajes quedan en los sistemas de los proveedores (Retell AI, Twilio) bajo sus propios términos de privacidad, y las cuentas son tuyas.",
-        },
-        {
-          q: "¿Puedo usar este servicio si soy abogado o manejo información confidencial de clientes?",
-          a: "Sí. Los abogados en Florida están sujetos a las Reglas de Conducta Profesional del Florida Bar (Rule 1.6 — Confidencialidad), que exigen medidas razonables para proteger información del cliente — pero no requieren un compliance tecnológico específico como HIPAA. Un Asistente es suficiente para firmas legales. Si deseas, podemos configurar el agente para que no grabe conversaciones y para que los datos de leads vayan únicamente a tu CRM privado.",
-        },
-        {
-          q: "¿Qué pasa si el agente falla o da información incorrecta?",
-          a: "El sistema se revisa solo cada 5 minutos y nos llega una alerta si algo deja de responder. Si el agente comete un error, lo corregimos en 24 horas hábiles. Detrás del sistema siempre hay una persona, no un ticket automático.",
-        },
-        {
-          q: "¿Cuánto tiempo tarda el setup?",
-          a: "El sistema está operativo en 2 semanas desde la firma del contrato. La primera semana es configuración y la segunda es pruebas con datos reales antes del go-live.",
-        },
-        {
-          q: "¿Qué necesito tener para empezar?",
-          a: "Solo un número de teléfono o línea de WhatsApp activa, y 1 hora de tu tiempo para la sesión de onboarding. Nosotros configuramos todo lo demás.",
-        },
+        { q: "¿Cuánto cuesta el trabajo?", a: "Cada propuesta se cotiza después del diagnóstico según el alcance, el tamaño del negocio y el valor de la mejora. Las condiciones se acuerdan antes de empezar." },
+        { q: "¿Puedo empezar por una sola necesidad?", a: "Sí. Priorizamos la mejora que más sentido tenga para tu operación y definimos contigo cómo medirla." },
       ],
     },
 
@@ -538,28 +415,28 @@ export const translations = {
           pain: "Las llamadas y los WhatsApp llegan mientras estás atendiendo. O contestas tarde o se quedan sin respuesta.",
           solution:
             "Recepción 24/7 que contesta de inmediato, califica al cliente y agenda en tu calendario.",
-          tier: "Asistente",
+          tier: "Revisar en diagnóstico",
         },
         {
           name: "Eres el dueño y el recepcionista",
           pain: "Cada lead nuevo pasa por ti. Pierdes horas del día contestando antes de cobrar la primera factura.",
           solution:
             "Un agente toma el primer contacto, filtra curiosos y solo te pasa los clientes listos para hablar.",
-          tier: "Asistente",
+          tier: "Revisar en diagnóstico",
         },
         {
           name: "Te llaman en inglés y respondes a medias",
           pain: "Tus clientes angloparlantes cuelgan o se van con la competencia porque la primera conversación se siente forzada.",
           solution:
             "Atención bilingüe que detecta el idioma y responde con la misma claridad en inglés que en español.",
-          tier: "Asistente",
+          tier: "Revisar en diagnóstico",
         },
         {
           name: "Pierdes clientes que nunca supiste que existieron",
           pain: "No tienes registro de cuántas llamadas o mensajes se quedaron sin contestar mientras trabajabas.",
           solution:
             "Cada interacción queda registrada con quién, cuándo y qué pidió, y un follow-up automático cierra el lazo.",
-          tier: "Asistente",
+          tier: "Revisar en diagnóstico",
         },
       ],
     },
@@ -618,11 +495,11 @@ export const translations = {
         "No te preocupes: no se cobró nada y tus datos están a salvo.",
       bodyIntro: "Puedes:",
       bullets: [
-        "Volver a intentarlo desde la página de planes.",
+        "Volver a intentarlo desde la página de propuesta.",
         "Escribirnos a automateit@yourbizupgraded.com y resolvemos manual.",
       ],
       backLink: "← Volver a la home",
-      retryLink: "Ver planes",
+      retryLink: "Ver propuesta",
     },
 
     diagnosticoPage: {
@@ -731,7 +608,7 @@ export const translations = {
       productLinks: [
         { label: "Cómo funciona", href: "/#como-funciona" },
         { label: "Agentes", href: "/#agentes" },
-        { label: "Planes", href: "/#planes" },
+        { label: "Propuesta", href: "/#planes" },
         { label: "Para quién", href: "/#para-quien" },
       ],
       empresaLinks: [
@@ -861,7 +738,7 @@ export const translations = {
       "We map how work flows through your business, find where time or information gets lost, and build the fix. Free diagnostic.",
 
     home2026: {
-      nav: { how: "How it works", plans: "Plans", about: "About", blog: "Blog", diagnostic: "Diagnostic" },
+      nav: { how: "How it works", plans: "Proposal", about: "About", blog: "Blog", diagnostic: "Diagnostic" },
       hero: { eyebrow: "OPERATIONAL IMPROVEMENT FOR SMALL BUSINESSES", h1Line1: "We build systems so you take control of your", heroPhrases: ["business.", "time.", "money.", "operations."], heroPhraseColors: ["#0052CC", "#F2A93B", "#AADD00", "#00D9FF"], body: "You regain control. We make sure information arrives on time and repetitive work moves forward inside the tools you already use.", primary: "Find the friction in my operation", secondary: "How we work", note: "Diagnostic · No cost" },
       dashboard: { label: "Illustrative example", title: "Operations pulse", live: "System active", metric: "Operations status", metricValue: "Visible", rows: [{ name: "Inquiries organized", status: "Up to date" }, { name: "Follow-ups scheduled", status: "In progress" }, { name: "Invoices to review", status: "2 pending" }] },
       ticker: ["FEWER MANUAL TASKS", "MORE VISIBILITY", "CONSISTENT FOLLOW-UP", "CONNECTED TOOLS"],
@@ -907,7 +784,7 @@ export const translations = {
         closing: "Some business owners don't realize what they're dealing with is a problem. Others know and resign themselves to living with it. And others don't know who could help. That's where Automate IT runs an \"operations X-ray\" to identify and fix the bottlenecks creating friction.",
       },
       process: { eyebrow: "HOW WE WORK", title: "We understand your operation and build from there.", steps: [{ number: "01", title: "Map", body: "We see how work flows today, including the tools and real-world exceptions." }, { number: "02", title: "Prioritize", body: "We choose the point where one practical improvement creates the most relief and control." }, { number: "03", title: "Build", body: "We connect the pieces and put the new workflow into use with your team." }, { number: "04", title: "Measure", body: "We review adoption, remove friction, and make progress visible." }] },
-      plans: { eyebrow: "WAYS TO WORK TOGETHER", title: "Choose how much work you want to delegate.", items: [{ name: "Assistant", tag: "One essential workflow", body: "Solve one repetitive task and free up time quickly.", bullets: ["One prioritized process", "Implementation and testing", "Initial guidance"] }, { name: "Strategist", tag: "Several connected points", body: "Organize a complete part of the operation and connect its tools.", bullets: ["Operations map", "Coordinated workflows", "Tracking dashboard"] }, { name: "Manager", tag: "Continuous improvement", body: "Delegate the evolution of your systems and processes month by month.", bullets: ["Monthly priorities", "Continuous optimization", "Operational support"] }], cta: "Talk about my operation" },
+      plans: { eyebrow: "TAILORED PROPOSAL", title: "Every business needs a different solution.", items: [{ name: "A proposal for your operation", tag: "Based on your diagnostic", body: "First we understand your business, its size, and where it loses time, money, or customers. Then we define the scope and investment based on the value the improvement can deliver.", bullets: ["Clear scope and deliverables", "Investment based on expected results", "Results we can measure together"] }], cta: "Start your diagnostic" },
       fit: { title: "This works best when…", good: ["You already have a recurring process", "Your team uses several tools", "You want to improve step by step", "You can participate in key decisions"], avoidTitle: "It may not fit if…", avoid: ["You want an instant solution without reviewing the process", "You want to replace every system at once", "There is no owner for the project"] },
       about: { eyebrow: "PEOPLE BEHIND THE SYSTEM", title: "Technology should support the way you work.", quote: "We work inside your operation, find where time, information, or money is being lost, and leave the improvement running with you.", name: "Gerardo Navas", role: "Founder of Automate IT" },
       faq: { eyebrow: "FREQUENTLY ASKED QUESTIONS", title: "What to know before we start.", items: [{ q: "Do I need to replace the tools I already use?", a: "In many cases, no. We first assess your current operation and look for ways to build on what already works." }, { q: "Where do we begin?", a: "With a short diagnostic. We identify the most costly friction and propose a concrete first scope." }, { q: "How long does implementation take?", a: "It depends on the process and integrations. Before starting, we define scope, stages, and dates so you know what to expect." }, { q: "Do I need technical knowledge?", a: "No. We discuss your operation in plain language and handle the technical work." }] },
@@ -920,7 +797,7 @@ export const translations = {
       links: [
         { label: "How it works", href: "/en/#como-funciona" },
         { label: "Agents", href: "/en/#agentes" },
-        { label: "Plans", href: "/en/#planes" },
+        { label: "Proposal", href: "/en/#planes" },
         { label: "Who it's for", href: "/en/#para-quien" },
         { label: "Blog", href: "/en/blog/" },
       ],
@@ -928,7 +805,7 @@ export const translations = {
     },
 
     hero: {
-      eyebrow: "A digital team member · From $200/mo",
+      eyebrow: "A digital team member",
       h1Line1: "We build systems so you take control of your",
       h1Line2: "business.",
       // Rotating final word: same colors and order as the Spanish version
@@ -1129,86 +1006,12 @@ export const translations = {
     },
 
     servicios: {
-      eyebrow: "Your digital team",
-      titleLine1: "You're not buying software.",
-      titleLine2: "You're adding someone who does the work.",
-      subtitle:
-        "Three members, depending on how much you want to hand off. The first one does. The second also decides. The third also coordinates.",
-      planDiagnosticHint:
-        "Not sure which one you need? The diagnostic will tell you — it's free.",
-      plans: [
-        {
-          sku: "ASISTENTE",
-          name: "Assistant",
-          badge: "",
-          price: "$200",
-          priceUnit: "/mo",
-          setup: "Onboarding: $1,000",
-          description: "Does it for you. Takes over one full process in your business, start to finish.",
-          features: [
-            "Answers when you can't",
-            "Books appointments without double entry",
-            "Saves every contact where it belongs",
-            "Remembers and follows up for you",
-            "Follows your rules — doesn't decide on its own",
-          ],
-        },
-        {
-          sku: "ESTRATEGA",
-          name: "Strategist",
-          badge: "",
-          price: "$400",
-          priceUnit: "/mo",
-          setup: "Onboarding: $2,000",
-          description: "Thinks with you. Up to three connected processes, and makes the repetitive calls on its own.",
-          features: [
-            "Everything the Assistant does",
-            "Decides who to attend to first",
-            "Routes each case to the right person",
-            "Flags whatever falls outside the norm",
-            "Tells you when something needs your judgment",
-          ],
-        },
-        {
-          sku: "MANAGER",
-          name: "Manager",
-          badge: "",
-          price: "$600",
-          priceUnit: "/mo",
-          setup: "Onboarding: $3,000",
-          description: "Coordinates for you. Runs a full operation and knows where every case stands.",
-          features: [
-            "Everything the Strategist does",
-            "Carries each case from start to finish",
-            "Coordinates across people, areas or locations",
-            "Watches deadlines and acts before they hit",
-            "Reports the status without being asked",
-          ],
-        },
-      ],
-      examplesEyebrow: "Which one do I need?",
-      examples: [
-        {
-          label: "“There are things only I can do”",
-          detail: "Repetitive work that depends on you being available",
-          total: "Assistant",
-        },
-        {
-          label: "“I don't know who to attend to first”",
-          detail: "More contacts coming in than you can prioritize by hand",
-          total: "Strategist",
-        },
-        {
-          label: "“The operation falls out of sync”",
-          detail: "Several processes and several people, and nobody sees the whole picture",
-          total: "Manager",
-        },
-      ],
-      cta: "Book your free diagnosis",
-      ctaHint: "The diagnosis tells you which one you need first — whether you do it with us or not.",
-      checkoutLabel: "Start here",
-      checkoutLoading: "Processing...",
-      checkoutError: "Something went wrong. Please try again.",
+      eyebrow: "Your tailored proposal",
+      titleLine1: "First we understand your business.",
+      titleLine2: "Then we design the solution.",
+      subtitle: "Scope and investment are defined after the diagnostic, based on the size of your business and the value we can deliver.",
+      cta: "Schedule your free diagnostic",
+      ctaHint: "Find out which improvement makes sense for your operation.",
     },
 
     bit: {
@@ -1241,53 +1044,11 @@ export const translations = {
     },
 
     faqPrecios: {
-      eyebrow: "Pricing FAQ",
-      title: "What people always ask",
+      eyebrow: "Frequently asked questions",
+      title: "What people ask",
       faqs: [
-        {
-          q: "Can I start with the smallest one?",
-          a: "Yes, and that's the norm. Almost everyone starts with an Assistant ($1,000 onboarding + $200/mo) handling a single process. When the business asks for more, you move up a level — you don't buy loose pieces.",
-        },
-        {
-          q: "What happens if I exceed 300 minutes or messages?",
-          a: "Additional 300-unit blocks are billed. Voice: $35. WhatsApp: $25. CRM: $20. Always full block, never fractions.",
-        },
-        {
-          q: "Is the setup fee refundable?",
-          a: "No. It covers configuration, connecting your tools, and testing until it's working. You pay 50% at signing and 50% when the installation is done.",
-        },
-        {
-          q: "Can I cancel anytime?",
-          a: "The first 90 days are non-cancellable. From day 91 onward, you cancel with 30 days written notice — no penalty.",
-        },
-        {
-          q: "Do you work with medical practices or businesses that handle patient information?",
-          a: "It isn't what we sell by default, but it can be done. A business handling health information needs signed agreements (BAA) with every provider that touches that data, so the system gets built on tools that will sign one — and we sign before touching a single patient record. That changes which platforms we use, not the price. If that's your case, write to us and we'll work through it with you before proposing anything.",
-        },
-        {
-          q: "Can I move up a level later?",
-          a: "Yes, anytime. You move up a level when the system has to start deciding or coordinating something it doesn't do today — not when you want more tools. The onboarding difference is quoted separately and the new monthly starts on the next cycle.",
-        },
-        {
-          q: "Does the AI system listen to or store my conversations with clients?",
-          a: "No. Automate IT doesn't store or have access to the content of conversations. Call and message data stays in the providers' systems (Retell AI, Twilio) under their own privacy terms, and the accounts are yours.",
-        },
-        {
-          q: "Can I use this service if I'm a lawyer or handle confidential client information?",
-          a: "Yes. Florida attorneys are subject to the Florida Bar Rules of Professional Conduct (Rule 1.6 — Confidentiality), which require reasonable measures to protect client information — but don't require specific technical compliance like HIPAA. An Assistant is sufficient for law firms. If you wish, we can configure the agent not to record conversations and to send lead data only to your private CRM.",
-        },
-        {
-          q: "What happens if the agent fails or gives wrong information?",
-          a: "The system checks itself every 5 minutes and alerts us if anything stops responding. If the agent makes a mistake, we fix it within 24 business hours. There's always a person behind the system, not an automated ticket.",
-        },
-        {
-          q: "How long does setup take?",
-          a: "The system is live within 2 weeks of signing. Week one is configuration, week two is testing with real data before go-live.",
-        },
-        {
-          q: "What do I need to get started?",
-          a: "Just an active phone number or WhatsApp line, and 1 hour of your time for the onboarding session. We handle everything else.",
-        },
+        { q: "How much does the work cost?", a: "Every proposal is quoted after the diagnostic, based on scope, business size and the value of the improvement. Terms are agreed before work begins." },
+        { q: "Can I start with one need?", a: "Yes. We prioritize the improvement that makes the most sense for your operation and agree on how to measure it." },
       ],
     },
 
@@ -1308,28 +1069,28 @@ export const translations = {
           pain: "Calls and WhatsApp come in while you're with a customer. Either you reply late or they go unanswered.",
           solution:
             "24/7 reception that answers instantly, qualifies the customer, and books in your calendar.",
-          tier: "Assistant",
+          tier: "Assess in diagnostic",
         },
         {
           name: "You're the owner and the receptionist",
           pain: "Every new lead runs through you. Hours of the day go to first contact before you bill a single client.",
           solution:
             "An agent handles the first touch, filters out tire-kickers, and only routes customers ready to talk.",
-          tier: "Assistant",
+          tier: "Assess in diagnostic",
         },
         {
           name: "They call in English and you answer halfway",
           pain: "Your English-speaking customers hang up or go to a competitor because the first conversation feels forced.",
           solution:
             "Bilingual reception that detects the language and responds with the same clarity in English as in Spanish.",
-          tier: "Assistant",
+          tier: "Assess in diagnostic",
         },
         {
           name: "You're losing customers you never knew about",
           pain: "You have no record of how many calls or messages went unanswered while you were working.",
           solution:
             "Every interaction is logged with who, when, and what they asked, and an automatic follow-up closes the loop.",
-          tier: "Assistant",
+          tier: "Assess in diagnostic",
         },
       ],
     },
@@ -1387,11 +1148,11 @@ export const translations = {
         "Don't worry — nothing was charged and your data is safe.",
       bodyIntro: "You can:",
       bullets: [
-        "Try again from the plans page.",
+        "Try again from the proposal page.",
         "Email us at automateit@yourbizupgraded.com and we'll resolve it manually.",
       ],
       backLink: "← Back to home",
-      retryLink: "See plans",
+      retryLink: "See proposal",
     },
 
     diagnosticoPage: {
@@ -1495,7 +1256,7 @@ export const translations = {
       productLinks: [
         { label: "How it works", href: "/en/#como-funciona" },
         { label: "Agents", href: "/en/#agentes" },
-        { label: "Plans", href: "/en/#planes" },
+        { label: "Proposal", href: "/en/#planes" },
         { label: "Who it's for", href: "/en/#para-quien" },
       ],
       empresaLinks: [

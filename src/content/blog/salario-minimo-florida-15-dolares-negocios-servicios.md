@@ -63,13 +63,7 @@ No todas las funciones en tu negocio requieren una persona a tiempo completo. La
 
 Si la respuesta es sí, esa función puede migrar fuera de la nómina. No porque la función no importe, sino porque hay sistemas que la ejecutan a una fracción del costo.
 
-Incorporar un miembro digital que se encargue de esa función cuesta entre **$200 y $600 al mes**, según cuánto tenga que decidir y coordinar por su cuenta. Eso es entre $2,400 y $7,200 al año.
-
-El costo real de un empleado a $15/hora está entre $39,000 y $43,700 al año.
-
-El diferencial, incluso en el escenario más caro del sistema, es de más de **$31,000 al año**. Sin ausentismo. Sin rotación. Sin capacitación cada vez que alguien renuncia.
-
-Eso no es una proyección optimista. Es el cálculo con los números que ya tienes en la mano.
+El costo real de un empleado a $15/hora está entre $39,000 y $43,700 al año. En el diagnóstico, calculamos el alcance y comparamos la inversión en una solución a medida con el valor que podría recuperar el negocio.
 
 ### 3. Concentra tu equipo donde genera más ingreso
 

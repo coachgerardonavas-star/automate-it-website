@@ -76,7 +76,7 @@ El calculo es mas claro cuando el negocio cumple dos condiciones:
 
 Para negocios de servicios en Florida — salones, clinicas, contratistas, realtors, entrenadores personales, consultores — ambas condiciones son frecuentes.
 
-El umbral para que el sistema se pague solo es bajo: si automatizar la comunicacion cierra una sola cita adicional por semana que de otro modo se habria perdido, el costo mensual del sistema queda cubierto en la mayoria de los planes.
+El diagnóstico permite calcular cuánto ingreso podría recuperar el negocio y compararlo con la inversión necesaria para su caso.
 
 ## El primer paso es medir lo que ya gastas
 
