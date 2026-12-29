@@ -1,6 +1,6 @@
 # Glasswing Shield — matriz de alcance
 
-Retiro del catálogo comercial fijo y ajuste de contenido público y prompt BIT. No se modifican autenticación, cobros, secretos, datos, herramientas de agentes, permisos, apis ni políticas de borde. El alcance no acredita una auditoría histórica de portal o worker.
+Mejoras SEO de contenido público: metadatos de About, enlaces internos, página `/soluciones-a-medida/` y artículo `/blog/negocio-automatizado/`. No se modifican autenticación, cobros, secretos, datos, herramientas de agentes, permisos, APIs ni políticas de borde. El sitio público sigue siendo estático, sin cuentas ni base de datos en estas páginas. El alcance no acredita una auditoría histórica de portal o worker.
 
 | Control | Aplicabilidad | Evidencia y estado |
 |---|---|---|
