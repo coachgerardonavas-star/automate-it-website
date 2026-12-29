@@ -1,0 +1,291 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Nav from "../components/Nav.astro";
+import Footer from "../components/Footer.astro";
+import { jsonLd } from "../lib/jsonld";
+
+const lang = "es" as const;
+const title = "Soluciones a medida para tu negocio | Automate IT";
+const description =
+  "Soluciones a medida para negocios en Orlando y Kissimmee: vemos dónde se traba el trabajo y construimos la mejora. Diagnóstico gratis, en español.";
+
+const canonical = "https://yourbizupgraded.com/soluciones-a-medida/";
+const orgRef = { "@id": "https://yourbizupgraded.com/#organization" };
+
+const problems = [
+  {
+    title: "El mensaje que se queda en el teléfono del dueño",
+    body: "WhatsApp, una llamada o un formulario entran mientras atiendes a alguien. Si el nombre, el pedido y el siguiente paso no quedan en un solo lugar, al día siguiente nadie sabe qué se prometió.",
+  },
+  {
+    title: "El seguimiento que depende de la memoria",
+    body: "Un estimado, una cita o un cliente que dijo “lo pienso” se enfría cuando nadie tiene a la vista qué hay que retomar y para cuándo.",
+  },
+  {
+    title: "El dato que no llega al siguiente paso",
+    body: "La cotización vive en un chat, la ruta en otro y el cobro espera a que haya un rato. El trabajo se hizo; la información no viajó con él.",
+  },
+  {
+    title: "El dueño como único punto de coordinación",
+    body: "Cuando falta alguien, o cuando sube la demanda, todo vuelve a pasar por la misma persona. Eso no se arregla pidiendo más horas: se arregla viendo dónde se traba el flujo.",
+  },
+];
+
+const steps = [
+  {
+    title: "Diagnóstico",
+    body: "Revisamos cómo entra el trabajo, cómo avanza y dónde se pierde tiempo, información o dinero. El diagnóstico es gratis. Te llevas el mapa aunque no contrates.",
+  },
+  {
+    title: "Propuesta",
+    body: "Si hay algo que valga la pena cambiar, te proponemos el alcance, qué se construye y cómo se va a notar en la operación. El resto de los servicios se cotiza después de ver tu caso. Smart Tap es el único producto con tarifa publicada.",
+  },
+  {
+    title: "Implementación",
+    body: "Construimos la mejora acordada: un proceso más simple, un formulario, una conexión entre herramientas, un control o una automatización puntual. Después revisamos si el cambio se sostiene en el día a día.",
+  },
+];
+
+const examples = [
+  {
+    title: "WhatsApp que no se muere en el chat",
+    body: "Ordenar qué se responde siempre igual, dónde queda el nombre y el pedido, y en qué momento entra una persona. Sirve para un restaurante que confirma, una empresa de limpieza que cotiza o un técnico que agenda una visita.",
+    href: "/blog/automatizacion-whatsapp-negocios-orlando-kissimmee/",
+    label: "Leer la nota de WhatsApp",
+  },
+  {
+    title: "Smart Tap de Automate IT",
+    body: "Club de recompensas con NFC para restaurantes, cafés, panaderías y food trucks. El cliente se identifica en caja, la visita queda registrada y tú ves quién vuelve. No sustituye el resto de la operación.",
+    href: "/smart-tap/",
+    label: "Ver Smart Tap",
+  },
+  {
+    title: "Restaurantes, limpieza y techos",
+    body: "Las fricciones cambian con el oficio: mesas y pedidos, cotizaciones y rutas, o estimados después de una tormenta. El punto de partida sigue siendo el mismo diagnóstico.",
+    href: "/automatizacion/restaurantes-orlando/",
+    label: "Ver páginas por industria",
+  },
+];
+
+const faqs = [
+  {
+    q: "¿Qué son las soluciones a medida para negocios?",
+    a: "Son mejoras hechas para tu operación, no un paquete cerrado. Primero vemos dónde se traba el trabajo. Después se decide si conviene simplificar un proceso, conectar herramientas, ordenar datos o automatizar un paso concreto.",
+  },
+  {
+    q: "¿Tienen un precio fijo para soluciones para empresas?",
+    a: "No. Los servicios generales se cotizan después del diagnóstico, según el alcance y la situación del negocio. Smart Tap de Automate IT es el único producto con tarifa publicada.",
+  },
+  {
+    q: "¿Tengo que cambiar todas las herramientas que ya uso?",
+    a: "En muchos casos, no. Primero se aprovecha lo que ya funciona. Una herramienta nueva entra solo si el diagnóstico muestra que hace falta.",
+  },
+  {
+    q: "¿Atienden en español en Orlando y Kissimmee?",
+    a: "Sí. También en Meadow Woods, Hunter's Creek y el resto de Osceola. El horario es todos los días, de 9:00 a. m. a 6:00 p. m., hora de Nueva York.",
+  },
+  {
+    q: "¿Por dónde empiezo?",
+    a: "Por el diagnóstico gratuito. Cuentas cómo trabaja hoy tu negocio y te decimos qué conviene mirar primero, lo hagas con nosotros o no.",
+  },
+];
+
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  name: "Soluciones a medida para negocios",
+  description,
+  provider: orgRef,
+  areaServed: [
+    { "@type": "City", name: "Orlando" },
+    { "@type": "City", name: "Kissimmee" },
+    { "@type": "AdministrativeArea", name: "Osceola County" },
+    { "@type": "State", name: "Florida" },
+  ],
+  serviceType: "Business Process Improvement",
+  url: canonical,
+};
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: { "@type": "Answer", text: item.a },
+  })),
+};
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    {
+      "@type": "ListItem",
+      position: 1,
+      name: "Inicio",
+      item: "https://yourbizupgraded.com/",
+    },
+    {
+      "@type": "ListItem",
+      position: 2,
+      name: "Soluciones a medida",
+      item: canonical,
+    },
+  ],
+};
+---
+
+<BaseLayout lang={lang} title={title} description={description}>
+  <script type="application/ld+json" is:inline set:html={jsonLd(serviceSchema)} />
+  <script type="application/ld+json" is:inline set:html={jsonLd(faqSchema)} />
+  <script type="application/ld+json" is:inline set:html={jsonLd(breadcrumbSchema)} />
+  <Nav lang={lang} />
+  <main>
+    <article class="py-16 sm:py-24">
+      <div class="max-w-3xl mx-auto px-5 lg:px-8">
+        <p class="text-xs tracking-[0.28em] uppercase text-[var(--color-blue)] mb-4 font-semibold">
+          Soluciones para tu negocio
+        </p>
+        <h1 class="font-heading text-3xl sm:text-5xl leading-tight mb-6">
+          Soluciones a medida para negocios en Orlando y Kissimmee
+        </h1>
+        <p class="text-lg leading-relaxed text-[var(--color-text-secondary)] mb-6">
+          Si buscas soluciones para tu negocio, el primer paso no es comprar otra herramienta.
+          Es ver dónde se te escapan clientes, información o tiempo. En Automate IT entramos
+          en la operación, encontramos la causa y construimos solo la mejora que hace falta.
+        </p>
+        <p class="text-base leading-relaxed text-[var(--color-text-secondary)] mb-10">
+          Trabajamos con dueños hispanos en Orlando, Kissimmee, Meadow Woods, Hunter's Creek
+          y el resto de Osceola. El diagnóstico es gratis y en español. Las soluciones para
+          empresas se arman después de ver tu caso, no antes.
+        </p>
+
+        <a
+          href="/diagnostico/"
+          class="inline-block rounded-md bg-[var(--color-blue)] text-white px-6 py-3 font-semibold transition-colors duration-200 hover:bg-[var(--color-navy)]"
+        >
+          Ver dónde se traba mi operación
+        </a>
+        <p class="text-sm text-[var(--color-text-muted)] mt-3">
+          Diagnóstico sin costo · Te llevas el mapa aunque no contrates
+        </p>
+
+        <section class="mt-16">
+          <h2 class="font-heading text-2xl sm:text-3xl mb-8">Qué problemas resolvemos</h2>
+          <div class="space-y-8">
+            {
+              problems.map((item) => (
+                <div class="border-l-2 border-[var(--color-cyan)] pl-5">
+                  <h3 class="font-semibold mb-2">{item.title}</h3>
+                  <p class="text-[var(--color-text-secondary)] leading-relaxed">{item.body}</p>
+                </div>
+              ))
+            }
+          </div>
+        </section>
+
+        <section class="mt-16">
+          <h2 class="font-heading text-2xl sm:text-3xl mb-8">Cómo funciona</h2>
+          <ol class="space-y-8">
+            {
+              steps.map((step, index) => (
+                <li>
+                  <p class="text-xs tracking-[0.18em] uppercase text-[var(--color-blue)] font-semibold mb-2">
+                    Paso {index + 1}
+                  </p>
+                  <h3 class="font-semibold mb-2">{step.title}</h3>
+                  <p class="text-[var(--color-text-secondary)] leading-relaxed">{step.body}</p>
+                </li>
+              ))
+            }
+          </ol>
+        </section>
+
+        <section class="mt-16">
+          <h2 class="font-heading text-2xl sm:text-3xl mb-8">Ejemplos de lo que ya hacemos</h2>
+          <div class="space-y-8">
+            {
+              examples.map((item) => (
+                <div>
+                  <h3 class="font-semibold mb-2">{item.title}</h3>
+                  <p class="text-[var(--color-text-secondary)] leading-relaxed mb-3">{item.body}</p>
+                  <a href={item.href} class="text-[var(--color-blue)] font-semibold hover:underline">
+                    {item.label} →
+                  </a>
+                </div>
+              ))
+            }
+          </div>
+          <ul class="mt-8 space-y-2 text-[var(--color-text-secondary)]">
+            <li>
+              <a href="/automatizacion/restaurantes-orlando/" class="text-[var(--color-blue)] font-semibold hover:underline">
+                Restaurantes en Orlando y Kissimmee
+              </a>
+            </li>
+            <li>
+              <a href="/automatizacion/limpieza-orlando/" class="text-[var(--color-blue)] font-semibold hover:underline">
+                Empresas de limpieza en Orlando y Kissimmee
+              </a>
+            </li>
+            <li>
+              <a href="/automatizacion/techos-orlando/" class="text-[var(--color-blue)] font-semibold hover:underline">
+                Empresas de techos en Orlando y Kissimmee
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="mt-16 rounded-lg border border-[var(--color-border)] p-6">
+          <h2 class="font-heading text-xl mb-3">Lo que no hacemos</h2>
+          <p class="text-[var(--color-text-secondary)] leading-relaxed">
+            No vendemos un catálogo de paquetes con precio fijo. Tampoco prometemos que el
+            negocio va a funcionar solo. Si el diagnóstico muestra que no hace falta
+            automatizar, o que conviene un cambio simple, lo decimos.
+          </p>
+        </section>
+
+        <section class="mt-16">
+          <h2 class="font-heading text-2xl sm:text-3xl mb-4">Preguntas frecuentes</h2>
+          <div class="divide-y divide-[var(--color-border)] border-y border-[var(--color-border)]">
+            {
+              faqs.map((item) => (
+                <details class="group py-4">
+                  <summary class="cursor-pointer font-semibold text-base leading-snug list-none flex justify-between gap-4">
+                    {item.q}
+                    <span class="text-[var(--color-blue)]" aria-hidden="true">+</span>
+                  </summary>
+                  <p class="mt-3 text-base text-[var(--color-text-secondary)] leading-relaxed">{item.a}</p>
+                </details>
+              ))
+            }
+          </div>
+        </section>
+
+        <section class="mt-16 pt-10 border-t border-[var(--color-border)]">
+          <h2 class="font-heading text-2xl sm:text-3xl mb-4">Empieza por el diagnóstico</h2>
+          <p class="text-[var(--color-text-secondary)] leading-relaxed mb-8">
+            Cuéntanos cómo trabaja hoy tu negocio. Un especialista de Automate IT te dice
+            qué conviene mirar primero. Si después hace falta una solución a medida, la
+            propuesta sale de ese mapa, no de un paquete armado de antemano.
+          </p>
+          <a
+            href="/diagnostico/"
+            class="inline-block rounded-md bg-[var(--color-blue)] text-white px-6 py-3 font-semibold transition-colors duration-200 hover:bg-[var(--color-navy)]"
+          >
+            Pedir el diagnóstico gratis
+          </a>
+          <p class="mt-6 text-sm text-[var(--color-text-secondary)]">
+            También puedes leer
+            <a href="/blog/negocio-automatizado/" class="text-[var(--color-blue)] font-semibold hover:underline">
+              qué es un negocio automatizado y por dónde empezar
+            </a>
+            o volver al
+            <a href="/" class="text-[var(--color-blue)] font-semibold hover:underline">inicio</a>.
+          </p>
+        </section>
+      </div>
+    </article>
+  </main>
+  <Footer lang={lang} />
+</BaseLayout>

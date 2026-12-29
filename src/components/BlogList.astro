@@ -36,6 +36,12 @@ const posts = all.sort(
 
 const blogBase = lang === "en" ? "/en/blog" : "/blog";
 const dateLocale = lang === "en" ? "en-US" : "es-ES";
+const gbpSlug =
+  "google-business-profile-2026-como-proteger-tu-perfil-y-seguir-apareciendo-en-busquedas-locales";
+const featuredGbp =
+  lang === "es"
+    ? posts.find((post) => post.id.replace(/\.(md|mdx)$/i, "") === gbpSlug)
+    : undefined;
 
 function fmtDate(d: Date) {
   return new Intl.DateTimeFormat(dateLocale, {
@@ -62,6 +68,33 @@ function fmtDate(d: Date) {
         {intro.guideLabel} →
       </a>
     </header>
+
+    {
+      featuredGbp && (
+        <aside class="mb-10 sm:mb-12 p-7 sm:p-8 rounded-md border border-[var(--color-blue)]/25 bg-[var(--color-bg-soft)]">
+          <p class="text-[11px] tracking-[0.22em] uppercase text-[var(--color-blue)] font-semibold mb-3">
+            Lectura destacada
+          </p>
+          <h2 class="font-heading text-2xl sm:text-3xl leading-snug mb-3">
+            <a
+              href={`${blogBase}/${gbpSlug}/`}
+              class="hover:text-[var(--color-navy)] transition-colors duration-200 ease-brand"
+            >
+              {featuredGbp.data.title}
+            </a>
+          </h2>
+          <p class="text-sm sm:text-base text-[var(--color-text-secondary)] leading-relaxed mb-5">
+            {featuredGbp.data.description}
+          </p>
+          <a
+            href={`${blogBase}/${gbpSlug}/`}
+            class="text-sm sm:text-base text-[var(--color-blue)] font-semibold hover:underline"
+          >
+            Leer la guía de Google Business Profile →
+          </a>
+        </aside>
+      )
+    }
 
     {
       posts.length === 0 ? (

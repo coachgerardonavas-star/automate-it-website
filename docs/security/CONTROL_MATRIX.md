@@ -1,6 +1,6 @@
 # Glasswing Shield — matriz de alcance
 
-Actualización de Astro a 7.5.4 y overrides transitivos (`domutils`, `css-select`, `css-what`, `semver`) para cerrar avisos de `npm audit`. No se modifican autenticación, cobros, secretos, datos, herramientas de agentes, permisos, APIs ni políticas de borde. El alcance no acredita una auditoría histórica de portal o worker.
+Mejoras SEO de contenido público sobre `main` con Astro 7.5.4: metadatos de About, enlaces internos, página `/soluciones-a-medida/` y artículo `/blog/negocio-automatizado/`. Las dependencias (`package.json` y lockfile) quedan como en `main`. No se modifican autenticación, cobros, secretos, datos, herramientas de agentes, permisos, APIs ni políticas de borde. El sitio público sigue siendo estático, sin cuentas ni base de datos en estas páginas. El alcance no acredita una auditoría histórica de portal o worker.
 
 | Control | Aplicabilidad | Evidencia y estado |
 |---|---|---|
