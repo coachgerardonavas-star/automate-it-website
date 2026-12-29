@@ -4,7 +4,7 @@
 Sitio web one-page en Astro de Automate IT (yourbizupgraded.com): genera leads orgánicos de dueños de pequeños y medianos negocios (foco de mensaje: hispanos en Florida) para servicios de mejora operativa: entender la operación, encontrar dónde se pierde tiempo, información o dinero, y construir la mejora. La solución puede ser automatización, integración, simplificación de proceso, captura de datos, reporting o dashboard. **La IA es capacidad de entrega, no el posicionamiento** (Manual Maestro §2). Bilingüe ES/EN, sin scroll cinematográfico, foco en claridad, performance y deploy continuo.
 
 ## Stack
-- **Framework:** Astro 7.3.5 vía `@astrojs/cloudflare` 14.3.3
+- **Framework:** Astro 7.5.4 vía `@astrojs/cloudflare` 14.3.3
 - **Preview de seguridad:** entorno `security_preview`, Worker `automate-it-website-security-verify`, con `workers.dev` habilitado y sin dominio propio. Seleccionar `CLOUDFLARE_ENV=security_preview` durante el build; el deploy toma la configuración generada. Evidencia y reversa: `docs/security/astro-upgrade-verification.md`. La configuración de producción conserva `workers_dev=false` y `preview_urls=false`.
 - **Estilos:** Tailwind CSS 3.4 vía PostCSS (`postcss.config.cjs`)
 - **UI/islas:** React 18.3.1 (`@astrojs/react` 7.0.0) — uso puntual
