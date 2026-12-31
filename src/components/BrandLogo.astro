@@ -1,0 +1,22 @@
+---
+interface Props {
+  variant: 'horizontal' | 'icon';
+  alt: string;
+  class?: string;
+  width?: number;
+  height?: number;
+}
+
+const { variant, alt, class: className, width, height } = Astro.props;
+const horizontal = variant === 'horizontal';
+// Transparent wordmark and icon, trimmed for their home-page uses.
+---
+<img
+  src={horizontal ? '/assets/home-v3c/logo-horizontal.webp' : '/assets/home-v3c/logo-icono.webp'}
+  alt={alt}
+  width={width ?? (horizontal ? 800 : 192)}
+  height={height ?? (horizontal ? 134 : 139)}
+  class:list={[horizontal && 'brand-luz-cian', className]}
+  loading={horizontal ? 'eager' : 'lazy'}
+  decoding={horizontal ? undefined : 'async'}
+>

@@ -8,9 +8,18 @@
  * inlines in <head> (the one that really decides what visitors see). If
  * somebody edits one and forgets the other, this fails.
  */
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
+import { checkSeasonHome } from "./check-season-home.mjs";
 import vm from "node:vm";
 import { activeSeason } from "../src/lib/season-calendar.ts";
+
+const homeSource = readFileSync(new URL("../src/components/HomeV3c.astro", import.meta.url), "utf8");
+if (!/import\s+SeasonRibbon\s+from\s+["']\.\/SeasonRibbon\.astro["']/.test(homeSource) ||
+    !/<SeasonRibbon\s*\/>\s*<header\s+class="site-nav"/.test(homeSource)) {
+  throw new Error("HomeV3c must render SeasonRibbon immediately before the header");
+}
+const builtHome = new URL("../dist/client/index.html", import.meta.url);
+if (existsSync(builtHome)) checkSeasonHome(readFileSync(builtHome, "utf8"));
 
 type Expected = "otono" | "navidad" | null;
 // [instant (UTC), expected season]. Noon UTC = 07:00/08:00 NY, safely inside the NY day,
