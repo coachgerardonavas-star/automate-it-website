@@ -1074,3 +1074,41 @@
 .home-v3c .ind-grid { grid-template-columns: minmax(0, 650px); justify-content: center; }
 
 .home-v3c h1, .home-v3c h2, .home-v3c h3, .home-v3c h4, .home-v3c h5, .home-v3c h6 { font-family: Poppins, sans-serif; font-weight: revert; line-height: normal; margin: revert; }
+
+/* Keep the canvas black at the page edges without painting a second grid. */
+html:has(> body > .home-v3c), body:has(> .home-v3c) { background: #000; }
+
+/* Seasonal Smart Tap accents leave the prototype's grid untouched. */
+.home-v3c #smart-tap { position: relative; }
+html[data-season="navidad"] .home-v3c #smart-tap::before {
+  content: ""; position: absolute; pointer-events: none; top: 12px; right: 28px;
+  width: 150px; height: 46px; z-index: 2;
+  background: url(/assets/smart-tap/navidad/esfera-roja.svg) left top/32px 40px no-repeat,
+    url(/assets/smart-tap/navidad/estrella-dorada.svg) center top/35px 35px no-repeat,
+    url(/assets/smart-tap/navidad/esfera-dorada.svg) right top/32px 40px no-repeat;
+}
+html[data-season="navidad"] .home-v3c #smart-tap .st3-stage::before {
+  content: ""; position: absolute; pointer-events: none; width: 80px; height: 50px;
+  top: -25px; left: 24px; z-index: 4;
+  background: url(/assets/smart-tap/navidad/mono-rojo.svg) center/contain no-repeat;
+}
+html[data-season="otono"] .home-v3c #smart-tap::before {
+  content: ""; position: absolute; pointer-events: none; top: 0; left: 0; right: 0;
+  height: 46px; z-index: 2;
+  background: url(/assets/smart-tap/fall/guirnalda-hojas.svg) repeat-x center/575px 46px;
+}
+html[data-season="otono"] .home-v3c #smart-tap .st3-stage::before {
+  content: ""; position: absolute; pointer-events: none; width: 104px; height: 70px;
+  top: -35px; left: 24px; z-index: 4;
+  background: url(/assets/smart-tap/fall/ramillete-otono.svg) center/contain no-repeat;
+}
+html[data-season="otono"] .home-v3c #smart-tap .st3-stage::after {
+  content: ""; position: absolute; pointer-events: none; width: 92px; height: 52px;
+  bottom: -15px; right: 8px; z-index: 4;
+  background: url(/assets/smart-tap/fall/calabaza.svg) left bottom/62px 52px no-repeat,
+    url(/assets/smart-tap/fall/bellota.svg) right bottom/30px 38px no-repeat;
+}
+@media (max-width: 700px) {
+  html[data-season="navidad"] .home-v3c #smart-tap::before { right: 16px; }
+  html[data-season="otono"] .home-v3c #smart-tap::before { height: 34px; background-size: 425px 34px; }
+}

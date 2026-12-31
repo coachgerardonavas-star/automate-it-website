@@ -18,6 +18,7 @@
  */
 import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
+import { checkSeasonHome } from "./check-season-home.mjs";
 
 const DIST = "dist/client";
 
@@ -65,6 +66,8 @@ function normalize(href) {
   // Si el último segmento no tiene extensión, es una página: lleva barra final.
   return !clean.endsWith("/") && !last.includes(".") ? clean + "/" : clean;
 }
+
+checkSeasonHome(await readFile(path.join(DIST, "index.html"), "utf8"));
 
 const files = await walk(DIST);
 const served = new Set();
