@@ -9,13 +9,13 @@ interface Props {
 
 const { variant, alt, class: className, width, height } = Astro.props;
 const horizontal = variant === 'horizontal';
-// WebP assets use the final full horizontal lockup and the cropped profile icon.
+// Transparent wordmark and icon, trimmed for their home-page uses.
 ---
 <img
   src={horizontal ? '/assets/home-v3c/logo-horizontal.webp' : '/assets/home-v3c/logo-icono.webp'}
   alt={alt}
-  width={width ?? (horizontal ? 750 : 192)}
-  height={height ?? (horizontal ? 221 : 192)}
+  width={width ?? (horizontal ? 800 : 192)}
+  height={height ?? (horizontal ? 134 : 139)}
   class:list={[horizontal && 'brand-luz-cian', className]}
   loading={horizontal ? 'eager' : 'lazy'}
   decoding={horizontal ? undefined : 'async'}

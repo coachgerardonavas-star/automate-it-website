@@ -70,7 +70,7 @@
   white-space: nowrap;
 }
 .home-v3c .brand img { width: 34px; height: auto; }
-.home-v3c .brand-name { font-size: 16px; color: #fff; }
+.home-v3c .brand-name { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 .home-v3c .brand-handle { font-size: 13px; color: var(--dim); font-weight: 500; }
 .home-v3c .nav-links {
   display: flex;
