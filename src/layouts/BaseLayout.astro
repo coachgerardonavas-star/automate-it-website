@@ -23,6 +23,7 @@ interface Props {
   chatbot?: boolean;
   analytics?: boolean;
   season?: boolean;
+  preloadLegacyFonts?: boolean;
 }
 
 const {
@@ -33,6 +34,7 @@ const {
   chatbot = true,
   analytics = true,
   season = false,
+  preloadLegacyFonts = true,
 } = Astro.props;
 const t = translations[lang];
 const pageTitle = title ?? t.siteTitle;
@@ -155,8 +157,10 @@ const websiteSchema = {
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
     <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-    <link rel="preload" href={antonLatin400} as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href={openSansLatin400} as="font" type="font/woff2" crossorigin />
+    {preloadLegacyFonts && <>
+      <link rel="preload" href={antonLatin400} as="font" type="font/woff2" crossorigin />
+      <link rel="preload" href={openSansLatin400} as="font" type="font/woff2" crossorigin />
+    </>}
 
     {
       alternates && (

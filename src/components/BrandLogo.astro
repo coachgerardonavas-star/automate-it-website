@@ -1,0 +1,22 @@
+---
+interface Props {
+  variant: 'horizontal' | 'icon';
+  alt: string;
+  class?: string;
+  width?: number;
+  height?: number;
+}
+
+const { variant, alt, class: className, width, height } = Astro.props;
+const horizontal = variant === 'horizontal';
+// WebP assets use the final full horizontal lockup and the cropped profile icon.
+---
+<img
+  src={horizontal ? '/assets/home-v3c/logo-horizontal.webp' : '/assets/home-v3c/logo-icono.webp'}
+  alt={alt}
+  width={width ?? (horizontal ? 750 : 192)}
+  height={height ?? (horizontal ? 221 : 192)}
+  class:list={[horizontal && 'brand-luz-cian', className]}
+  loading={horizontal ? 'eager' : 'lazy'}
+  decoding={horizontal ? undefined : 'async'}
+>

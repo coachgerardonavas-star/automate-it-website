@@ -1,25 +1,8 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import Home2026 from "../components/Home2026.astro";
-import SeoFaq from "../components/SeoFaq.astro";
-import { translations } from "../i18n/translations";
-
-const lang = "es";
-const t = translations[lang];
+import HomeV3c from "../components/HomeV3c.astro";
 ---
 
-<BaseLayout lang={lang} title={t.homeTitle} description={t.homeDescription} season={true}>
-  <div class="home-with-seo-faq">
-    <Home2026 lang={lang} />
-    <SeoFaq lang={lang} />
-  </div>
+<BaseLayout lang="es" title="Automatiza tu negocio en Orlando y vende más | Automate IT" description="Automate IT ayuda a negocios hispanos en Orlando y Kissimmee con página web, logo y automatizaciones para atraer clientes, hacerlos volver y ganar más." season={true} preloadLegacyFonts={false}>
+  <HomeV3c />
 </BaseLayout>
-
-<style is:global>
-  .home-with-seo-faq { display: flex; flex-direction: column; }
-  .home-with-seo-faq > header { order: 0; }
-  .home-with-seo-faq > main { order: 1; }
-  .home-with-seo-faq > .seo-faq { order: 2; }
-  .home-with-seo-faq > footer { order: 3; }
-  .home-with-seo-faq > main .faq { display: none; }
-</style>
